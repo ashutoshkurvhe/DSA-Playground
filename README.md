@@ -60,7 +60,7 @@ Every relevant data structure will be covered, including its introduction, inter
 
 ### 1.1 Linear Data Structures
 
-- Arrays
+- Arrays 
 - Dynamic Arrays
 - Strings
 - Linked Lists
@@ -749,6 +749,17 @@ The real objective is to:
 - Write efficient and maintainable code.
 - Analyze algorithmic complexity correctly.
 - Solve problems confidently without external assistance.
+
+---
+
+## 🎲 coverage 
+
+1 All Data Structures 
+2 All Patterns
+3 All Sub Patterns
+4 All Problem Types
+5 All Problems
+6 All Algorithms
 
 ---
 
