@@ -1,0 +1,442 @@
+[
+  {
+    "structure": "String",
+    "pattern": "Frequency Counting",
+    "problem": "Valid Anagram",
+    "sampleInput": "s = \"anagram\", t = \"nagaram\"",
+    "sampleOutput": "true",
+    "description": "Check whether the two strings contain the same characters with the same frequencies."
+  },
+  {
+    "structure": "String",
+    "pattern": "Frequency Counting",
+    "problem": "Ransom Note",
+    "sampleInput": "ransomNote = \"aa\", magazine = \"aab\"",
+    "sampleOutput": "true",
+    "description": "Determine whether the magazine letters can supply every character needed for the note."
+  },
+  {
+    "structure": "String",
+    "pattern": "Frequency Counting",
+    "problem": "First Unique Character",
+    "sampleInput": "s = \"leetcode\"",
+    "sampleOutput": "0",
+    "description": "Return the index of the first character that occurs exactly once, or -1 if none exists."
+  },
+  {
+    "structure": "String",
+    "pattern": "Frequency Counting",
+    "problem": "Group Anagrams",
+    "sampleInput": "strs = [\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]",
+    "sampleOutput": "[[\"bat\"],[\"nat\",\"tan\"],[\"ate\",\"eat\",\"tea\"]]",
+    "description": "Partition the words so that words made from the same letters appear together."
+  },
+  {
+    "structure": "String",
+    "pattern": "Frequency Counting",
+    "problem": "Find Words That Can Be Formed by Characters",
+    "sampleInput": "words = [\"cat\",\"bt\",\"hat\",\"tree\"], chars = \"atach\"",
+    "sampleOutput": "6",
+    "description": "Sum the lengths of words that can each be assembled from the available character counts."
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problem": "Valid Palindrome",
+    "sampleInput": "s = \"A man, a plan, a canal: Panama\"",
+    "sampleOutput": "true",
+    "description": "Ignore punctuation and letter case, then test whether the remaining characters read the same both ways."
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problem": "Valid Palindrome II",
+    "sampleInput": "s = \"abca\"",
+    "sampleOutput": "true",
+    "description": "Check whether the string can become a palindrome after deleting at most one character."
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problem": "Reverse String",
+    "sampleInput": "s = [\"h\",\"e\",\"l\",\"l\",\"o\"]",
+    "sampleOutput": "[\"o\",\"l\",\"l\",\"e\",\"h\"]",
+    "description": "Reverse the character array in place."
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problem": "Longest Palindromic Substring",
+    "sampleInput": "s = \"babad\"",
+    "sampleOutput": "\"bab\"",
+    "description": "Return a longest contiguous substring that is a palindrome."
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problem": "Reverse Words in a String",
+    "sampleInput": "s = \"the sky is blue\"",
+    "sampleOutput": "\"blue is sky the\"",
+    "description": "Reverse the order of words and return them separated by single spaces."
+  },
+  {
+    "structure": "String",
+    "pattern": "Sliding Window",
+    "problem": "Longest Substring Without Repeating Characters",
+    "sampleInput": "s = \"abcabcbb\"",
+    "sampleOutput": "3",
+    "description": "Find the maximum length of a contiguous substring with no repeated characters."
+  },
+  {
+    "structure": "String",
+    "pattern": "Sliding Window",
+    "problem": "Longest Repeating Character Replacement",
+    "sampleInput": "s = \"AABABBA\", k = 1",
+    "sampleOutput": "4",
+    "description": "Find the longest substring that can be made of one repeated letter by changing at most k characters."
+  },
+  {
+    "structure": "String",
+    "pattern": "Sliding Window",
+    "problem": "Permutation in String",
+    "sampleInput": "s1 = \"ab\", s2 = \"eidbaooo\"",
+    "sampleOutput": "true",
+    "description": "Check whether s2 contains a contiguous substring that is a permutation of s1."
+  },
+  {
+    "structure": "String",
+    "pattern": "Sliding Window",
+    "problem": "Find All Anagrams in a String",
+    "sampleInput": "s = \"cbaebabacd\", p = \"abc\"",
+    "sampleOutput": "[0, 6]",
+    "description": "Return the starting indices of substrings of s that are anagrams of p."
+  },
+  {
+    "structure": "String",
+    "pattern": "Sliding Window",
+    "problem": "Minimum Window Substring",
+    "sampleInput": "s = \"ADOBECODEBANC\", t = \"ABC\"",
+    "sampleOutput": "\"BANC\"",
+    "description": "Find the shortest substring of s containing every character in t, including required multiplicities."
+  },
+  {
+    "structure": "String",
+    "pattern": "Character Mapping",
+    "problem": "Isomorphic Strings",
+    "sampleInput": "s = \"egg\", t = \"add\"",
+    "sampleOutput": "true",
+    "description": "Determine whether a consistent one-to-one character mapping transforms s into t."
+  },
+  {
+    "structure": "String",
+    "pattern": "Character Mapping",
+    "problem": "Word Pattern",
+    "sampleInput": "pattern = \"abba\", s = \"dog cat cat dog\"",
+    "sampleOutput": "true",
+    "description": "Check that each pattern symbol maps consistently and uniquely to one word."
+  },
+  {
+    "structure": "String",
+    "pattern": "Character Mapping",
+    "problem": "Roman to Integer",
+    "sampleInput": "s = \"MCMXCIV\"",
+    "sampleOutput": "1994",
+    "description": "Convert a valid Roman numeral to its integer value, applying subtraction before larger symbols where needed."
+  },
+  {
+    "structure": "String",
+    "pattern": "Character Mapping",
+    "problem": "Integer to Roman",
+    "sampleInput": "num = 58",
+    "sampleOutput": "\"LVIII\"",
+    "description": "Represent the given positive integer as a Roman numeral."
+  },
+  {
+    "structure": "String",
+    "pattern": "String Matching",
+    "problem": "Find the Index of First Occurrence",
+    "sampleInput": "haystack = \"sadbutsad\", needle = \"sad\"",
+    "sampleOutput": "0",
+    "description": "Return the first index where needle begins in haystack, or -1 when it is absent."
+  },
+  {
+    "structure": "String",
+    "pattern": "String Matching",
+    "problem": "Longest Common Prefix",
+    "sampleInput": "strs = [\"flower\",\"flow\",\"flight\"]",
+    "sampleOutput": "\"fl\"",
+    "description": "Find the longest prefix shared by every string in the list."
+  },
+  {
+    "structure": "String",
+    "pattern": "String Matching",
+    "problem": "Repeated String Match",
+    "sampleInput": "a = \"abcd\", b = \"cdabcdab\"",
+    "sampleOutput": "3",
+    "description": "Return the fewest repetitions of a needed for b to occur contiguously, or -1 if impossible."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Transpose Matrix",
+    "sampleInput": "matrix = [[1,2,3],[4,5,6]]",
+    "sampleOutput": "[[1,4],[2,5],[3,6]]",
+    "description": "Create a matrix whose rows and columns are swapped from the input."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Lucky Numbers in a Matrix",
+    "sampleInput": "matrix = [[3,7,8],[9,11,13],[15,16,17]]",
+    "sampleOutput": "[15]",
+    "description": "Return values that are minimum in their row and maximum in their column."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Check if Every Row and Column Contains All Numbers",
+    "sampleInput": "matrix = [[1,2,3],[3,1,2],[2,3,1]]",
+    "sampleOutput": "true",
+    "description": "Check that each row and each column contains every integer from 1 through n exactly once."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Convert 1D Array Into 2D Array",
+    "sampleInput": "original = [1,2,3,4], m = 2, n = 2",
+    "sampleOutput": "[[1,2],[3,4]]",
+    "description": "Fill an m-by-n matrix row by row from the array, or return an empty matrix if the sizes do not match."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Determine Whether Matrix Can Be Obtained By Rotation",
+    "sampleInput": "mat = [[0,1],[1,0]], target = [[1,0],[0,1]]",
+    "sampleOutput": "true",
+    "description": "Check whether rotating the square matrix clockwise zero or more times produces the target."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Spiral Matrix",
+    "sampleInput": "matrix = [[1,2,3],[4,5,6],[7,8,9]]",
+    "sampleOutput": "[1,2,3,6,9,8,7,4,5]",
+    "description": "List the matrix entries in clockwise spiral order, moving inward layer by layer."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "In-place Transform",
+    "problem": "Rotate Image",
+    "sampleInput": "matrix = [[1,2,3],[4,5,6],[7,8,9]]",
+    "sampleOutput": "[[7,4,1],[8,5,2],[9,6,3]]",
+    "description": "Rotate the square image 90 degrees clockwise in place."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "In-place Transform",
+    "problem": "Set Matrix Zeroes",
+    "sampleInput": "matrix = [[1,1,1],[1,0,1],[1,1,1]]",
+    "sampleOutput": "[[1,0,1],[0,0,0],[1,0,1]]",
+    "description": "If a cell is zero, set its entire row and column to zero while modifying the matrix in place."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "In-place Transform",
+    "problem": "Game of Life",
+    "sampleInput": "board = [[0,1,0],[0,0,1],[1,1,1],[0,0,0]]",
+    "sampleOutput": "[[0,0,0],[1,0,1],[0,1,1],[0,1,0]]",
+    "description": "Advance the board by one generation using the standard eight-neighbor birth and survival rules."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Matrix Search",
+    "problem": "Search a 2D Matrix",
+    "sampleInput": "matrix = [[1,3,5],[7,9,11]], target = 9",
+    "sampleOutput": "true",
+    "description": "Search a matrix whose rows are sorted and whose first value in each row exceeds the previous row's last value."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Matrix Search",
+    "problem": "Search a 2D Matrix II",
+    "sampleInput": "matrix = [[1,4,7],[2,5,8],[3,6,9]], target = 6",
+    "sampleOutput": "true",
+    "description": "Find a target in a matrix sorted ascending across each row and down each column."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Matrix Search",
+    "problem": "Kth Smallest in Sorted Matrix",
+    "sampleInput": "matrix = [[1,5,9],[10,11,13],[12,13,15]], k = 8",
+    "sampleOutput": "13",
+    "description": "Return the k-th smallest matrix value when entries are ordered by value, counting duplicates."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "2D Prefix Sum",
+    "problem": "Range Sum Query 2D - Immutable",
+    "sampleInput": "matrix = [[1,2,3],[4,5,6],[7,8,9]], query = [1,1,2,2]",
+    "sampleOutput": "28",
+    "description": "Return the sum inside the inclusive rectangle from top-left (1,1) to bottom-right (2,2)."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "2D Prefix Sum",
+    "problem": "Matrix Block Sum",
+    "sampleInput": "mat = [[1,2,3],[4,5,6],[7,8,9]], k = 1",
+    "sampleOutput": "[[12,21,16],[27,45,33],[24,39,28]]",
+    "description": "For every cell, sum all values within k rows and columns, clipped to the matrix boundaries."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid BFS / DFS",
+    "problem": "Flood Fill",
+    "sampleInput": "image = [[1,1,1],[1,1,0],[1,0,1]], sr = 1, sc = 1, color = 2",
+    "sampleOutput": "[[2,2,2],[2,2,0],[2,0,1]]",
+    "description": "Recolor the four-directionally connected region containing the starting pixel, limited to its original color."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid BFS / DFS",
+    "problem": "Number of Islands",
+    "sampleInput": "grid = [[\"1\",\"1\",\"0\"],[\"0\",\"1\",\"0\"],[\"0\",\"0\",\"1\"]]",
+    "sampleOutput": "2",
+    "description": "Count connected groups of land cells, where adjacency is horizontal or vertical."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid BFS / DFS",
+    "problem": "Max Area of Island",
+    "sampleInput": "grid = [[0,0,1,0],[1,1,1,0],[0,1,0,0]]",
+    "sampleOutput": "5",
+    "description": "Return the number of cells in the largest four-directionally connected land region."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid BFS / DFS",
+    "problem": "Rotting Oranges",
+    "sampleInput": "grid = [[2,1,1],[1,1,0],[0,1,1]]",
+    "sampleOutput": "4",
+    "description": "Return the minutes for all reachable fresh oranges to rot as rot spreads to adjacent cells each minute, or -1 if some remain fresh."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Complement Lookup",
+    "problem": "Two Sum",
+    "sampleInput": "nums = [2,7,11,15], target = 9",
+    "sampleOutput": "[0,1]",
+    "description": "Return the two distinct indices whose values add to the target; exactly one answer is guaranteed."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Complement Lookup",
+    "problem": "4Sum II",
+    "sampleInput": "A = [1,2], B = [-2,-1], C = [-1,2], D = [0,2]",
+    "sampleOutput": "2",
+    "description": "Count index quadruples, one from each array, whose four values sum to zero."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Duplicate Detection",
+    "problem": "Contains Duplicate",
+    "sampleInput": "nums = [1,2,3,1]",
+    "sampleOutput": "true",
+    "description": "Determine whether any value appears at least twice in the array."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Duplicate Detection",
+    "problem": "Contains Duplicate II",
+    "sampleInput": "nums = [1,2,3,1], k = 3",
+    "sampleOutput": "true",
+    "description": "Check whether equal values occur at two indices no more than k positions apart."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Duplicate Detection",
+    "problem": "Intersection of Two Arrays",
+    "sampleInput": "nums1 = [1,2,2,1], nums2 = [2,2]",
+    "sampleOutput": "[2]",
+    "description": "Return the distinct values present in both arrays."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Check if the Sentence Is Pangram",
+    "sampleInput": "sentence = \"thequickbrownfoxjumpsoverthelazydog\"",
+    "sampleOutput": "true",
+    "description": "Check whether the sentence includes every lowercase English letter at least once."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Count Common Words With One Occurrence",
+    "sampleInput": "words1 = [\"leetcode\",\"is\",\"amazing\",\"as\",\"is\"], words2 = [\"amazing\",\"leetcode\",\"is\"]",
+    "sampleOutput": "2",
+    "description": "Count words that occur exactly once in each of the two lists."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Group Anagrams",
+    "sampleInput": "strs = [\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]",
+    "sampleOutput": "[[\"bat\"],[\"nat\",\"tan\"],[\"ate\",\"eat\",\"tea\"]]",
+    "description": "Group together words that contain the same multiset of letters."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Group Shifted Strings",
+    "sampleInput": "strings = [\"abc\",\"bcd\",\"acef\",\"xyz\",\"az\",\"ba\",\"a\",\"z\"]",
+    "sampleOutput": "[[\"abc\",\"bcd\",\"xyz\"],[\"az\",\"ba\"],[\"acef\"],[\"a\",\"z\"]]",
+    "description": "Group strings that share the same sequence of cyclic alphabet shifts."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Prefix Sum + HashMap",
+    "problem": "Subarray Sums Divisible by K",
+    "sampleInput": "nums = [4,5,0,-2,-3,1], k = 5",
+    "sampleOutput": "7",
+    "description": "Count contiguous subarrays whose sum is divisible by k."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Prefix Sum + HashMap",
+    "problem": "Contiguous Array",
+    "sampleInput": "nums = [0,1,0]",
+    "sampleOutput": "2",
+    "description": "Find the longest contiguous region containing an equal number of zeroes and ones."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Prefix Sum + HashMap",
+    "problem": "Subarray Sum Equals K",
+    "sampleInput": "nums = [1,1,1], k = 2",
+    "sampleOutput": "2",
+    "description": "Count contiguous subarrays whose elements sum to k."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Top-K Frequency",
+    "problem": "Top K Frequent Elements",
+    "sampleInput": "nums = [1,1,1,2,2,3], k = 2",
+    "sampleOutput": "[1,2]",
+    "description": "Return the k values with the highest occurrence counts."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Top-K Frequency",
+    "problem": "Top K Frequent Words",
+    "sampleInput": "words = [\"i\",\"love\",\"leetcode\",\"i\",\"love\",\"coding\"], k = 2",
+    "sampleOutput": "[\"i\",\"love\"]",
+    "description": "Return the k most common words, ordering tied frequencies lexicographically."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Custom Hashing / Design",
+    "problem": "Design HashMap",
+    "sampleInput": "put(1,10), put(2,20), get(1), get(3), remove(2), get(2)",
+    "sampleOutput": "null, null, 10, -1, null, -1",
+    "description": "Implement integer-key put, get, and remove operations without relying on a built-in hash map; absent keys return -1."
+  }
+]

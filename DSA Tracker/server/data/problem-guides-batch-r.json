@@ -1,0 +1,386 @@
+[
+  {
+    "structure": "String",
+    "pattern": "Frequency Counting",
+    "problem": "Custom Sort String",
+    "sampleInput": "order = \"cba\", s = \"abcd\"",
+    "sampleOutput": "\"cbad\"",
+    "description": "Rearrange s so its characters follow the order in order; characters absent from order may appear afterward in any order."
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problem": "Compare Version Numbers",
+    "sampleInput": "version1 = \"1.01\", version2 = \"1.001\"",
+    "sampleOutput": "0",
+    "description": "Compare dot-separated numeric version components, treating leading zeroes as insignificant, and return -1, 0, or 1."
+  },
+  {
+    "structure": "String",
+    "pattern": "Sliding Window",
+    "problem": "Count Substrings That Satisfy K-Constraint I",
+    "sampleInput": "s = \"101\", k = 1",
+    "sampleOutput": "6",
+    "description": "Count substrings of this binary string for which the number of zeroes is at most k or the number of ones is at most k."
+  },
+  {
+    "structure": "String",
+    "pattern": "Sliding Window",
+    "problem": "Longest Substring with At Most K Distinct Characters",
+    "sampleInput": "s = \"eceba\", k = 2",
+    "sampleOutput": "3",
+    "description": "Return the maximum length of a substring containing no more than k distinct characters."
+  },
+  {
+    "structure": "String",
+    "pattern": "KMP / Z / Rabin-Karp",
+    "problem": "Repeated String Match",
+    "sampleInput": "a = \"abcd\", b = \"cdabcdab\"",
+    "sampleOutput": "3",
+    "description": "Find the fewest copies of a that must be concatenated so b is a substring; return -1 if impossible."
+  },
+  {
+    "structure": "String",
+    "pattern": "KMP / Z / Rabin-Karp",
+    "problem": "Shortest Palindrome",
+    "sampleInput": "s = \"aacecaaa\"",
+    "sampleOutput": "\"aaacecaaa\"",
+    "description": "Add the fewest characters to the front of s to make the entire result a palindrome."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Check Adjacent Digit Differences",
+    "sampleInput": "s = \"1234\"",
+    "sampleOutput": "true",
+    "description": "Check whether every neighboring pair of digits in the string differs by exactly one."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Find Valid Pair of Adjacent Digits in String",
+    "sampleInput": "s = \"2523533\"",
+    "sampleOutput": "\"23\"",
+    "description": "Return the first adjacent pair of different digits for which each digit occurs in the string exactly that many times; return an empty string if none exists."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Generate Tag for Video Caption",
+    "sampleInput": "caption = \"Leetcode daily challenge\"",
+    "sampleOutput": "\"#leetcodeDailyChallenge\"",
+    "description": "Convert the caption words into a lowercase-first camel-case hashtag prefixed with #."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Reverse Words in a String",
+    "sampleInput": "s = \"the sky is blue\"",
+    "sampleOutput": "\"blue is sky the\"",
+    "description": "Reverse the order of words, remove leading and trailing spaces, and separate output words by one space."
+  },
+  {
+    "structure": "String",
+    "pattern": "Subsequence & Palindromes",
+    "problem": "Palindromic Substrings",
+    "sampleInput": "s = \"aaa\"",
+    "sampleOutput": "6",
+    "description": "Count all contiguous substrings that are palindromes, including repeated occurrences at different positions."
+  },
+  {
+    "structure": "String",
+    "pattern": "Subsequence & Palindromes",
+    "problem": "Valid Palindrome III",
+    "sampleInput": "s = \"abcdeca\", k = 2",
+    "sampleOutput": "true",
+    "description": "Return whether deleting at most k characters can leave a palindrome."
+  },
+  {
+    "structure": "String",
+    "pattern": "Subsequence & Palindromes",
+    "problem": "Count Different Palindromic Subsequences",
+    "sampleInput": "s = \"bccb\"",
+    "sampleOutput": "6",
+    "description": "Count distinct nonempty palindromic subsequences of s; subsequences with identical text count once."
+  },
+  {
+    "structure": "String",
+    "pattern": "Window Variants",
+    "problem": "Find All Anagrams in a String",
+    "sampleInput": "s = \"cbaebabacd\", p = \"abc\"",
+    "sampleOutput": "[0, 6]",
+    "description": "Return the starting indices of substrings of s that are anagrams of p."
+  },
+  {
+    "structure": "String",
+    "pattern": "Window Variants",
+    "problem": "Longest Substring with At Most Two Distinct Characters",
+    "sampleInput": "s = \"eceba\"",
+    "sampleOutput": "3",
+    "description": "Return the maximum length of a substring containing at most two distinct characters."
+  },
+  {
+    "structure": "String",
+    "pattern": "Window Variants",
+    "problem": "Get Equal Substrings Within Budget",
+    "sampleInput": "s = \"abcd\", t = \"bcdf\", maxCost = 3",
+    "sampleOutput": "3",
+    "description": "Find the longest same-length window whose total absolute character-code conversion cost from s to t is at most maxCost."
+  },
+  {
+    "structure": "String",
+    "pattern": "Advanced Strings",
+    "problem": "Longest Duplicate Substring",
+    "sampleInput": "s = \"banana\"",
+    "sampleOutput": "\"ana\"",
+    "description": "Return any longest substring that occurs at least twice in s; overlapping occurrences are allowed."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Flip Square Submatrix Vertically",
+    "sampleInput": "grid = [[1,2],[3,4]], x = 0, y = 0, k = 2",
+    "sampleOutput": "[[3,4],[1,2]]",
+    "description": "Vertically flip the k-by-k square submatrix whose top-left cell is (x,y), swapping its top and bottom rows toward the center."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "2D Prefix Sum",
+    "problem": "Number of Submatrices That Sum to Target",
+    "sampleInput": "matrix = [[0,1,0],[1,1,1],[0,1,0]], target = 0",
+    "sampleOutput": "4",
+    "description": "Count nonempty rectangular submatrices whose entries sum to target."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid BFS / DFS",
+    "problem": "Surrounded Regions",
+    "sampleInput": "board = [[\"X\",\"X\",\"X\",\"X\"],[\"X\",\"O\",\"O\",\"X\"],[\"X\",\"X\",\"O\",\"X\"],[\"X\",\"O\",\"X\",\"X\"]]",
+    "sampleOutput": "[[\"X\",\"X\",\"X\",\"X\"],[\"X\",\"X\",\"X\",\"X\"],[\"X\",\"X\",\"X\",\"X\"],[\"X\",\"O\",\"X\",\"X\"]]",
+    "description": "Capture each O-region not connected to the board border by changing its cells to X."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Simulation",
+    "problem": "Lucky Numbers in a Matrix",
+    "sampleInput": "matrix = [[3,7,8],[9,11,13],[15,16,17]]",
+    "sampleOutput": "[15]",
+    "description": "Return entries that are the minimum in their row and the maximum in their column."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Islands & Regions",
+    "problem": "Flood Fill",
+    "sampleInput": "image = [[1,1,1],[1,1,0],[1,0,1]], sr = 1, sc = 1, color = 2",
+    "sampleOutput": "[[2,2,2],[2,2,0],[2,0,1]]",
+    "description": "Recolor the 4-directionally connected component containing (sr,sc) with color."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Islands & Regions",
+    "problem": "Number of Islands",
+    "sampleInput": "grid = [[\"1\",\"1\",\"0\"],[\"0\",\"1\",\"0\"],[\"1\",\"0\",\"1\"]]",
+    "sampleOutput": "3",
+    "description": "Count connected components of land cells, where adjacency is horizontal or vertical."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Hard Matrix",
+    "problem": "Cherry Pickup",
+    "sampleInput": "grid = [[0,1,-1],[1,0,-1],[1,1,1]]",
+    "sampleOutput": "5",
+    "description": "Find the maximum cherries collected on a valid top-left-to-bottom-right trip and its return along valid grid moves; blocked cells cannot be entered."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Coupon Code Validator",
+    "sampleInput": "code = [\"SAVE10\",\"\"], businessLine = [\"electronics\",\"grocery\"], isActive = [true,true]",
+    "sampleOutput": "[\"SAVE10\"]",
+    "description": "Keep active coupons with nonempty alphanumeric-or-underscore codes and an allowed business line, then return their codes in the specified business-line and lexicographic order."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Existence of a Substring in a String and Its Reverse",
+    "sampleInput": "s = \"abcd\"",
+    "sampleOutput": "false",
+    "description": "Return true if a length-two substring of s also occurs in reverse order within s."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Prefix Sum + HashMap",
+    "problem": "Make Sum Divisible by P",
+    "sampleInput": "nums = [3,1,4,2], p = 6",
+    "sampleOutput": "1",
+    "description": "Remove the shortest contiguous subarray so the sum of the remaining elements is divisible by p; return -1 if the whole array would need removal."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Custom Hashing / Design",
+    "problem": "LRU Cache",
+    "sampleInput": "capacity = 2; ops = [\"put(1,1)\",\"put(2,2)\",\"get(1)\",\"put(3,3)\",\"get(2)\"]",
+    "sampleOutput": "[null,null,1,null,-1]",
+    "description": "Implement a least-recently-used cache whose get and put operations run in constant time; evict the least recently used key when full."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Custom Hashing / Design",
+    "problem": "Insert Delete GetRandom O(1)",
+    "sampleInput": "ops = [\"insert(1)\",\"remove(2)\",\"insert(2)\",\"getRandom()\"]",
+    "sampleOutput": "[true,false,true,1]",
+    "description": "Support insertion, removal, and a uniformly random choice from current distinct values, each in average constant time."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Custom Hashing / Design",
+    "problem": "Time Based Key-Value Store",
+    "sampleInput": "ops = [\"set(foo,bar,1)\",\"get(foo,1)\",\"get(foo,3)\"]",
+    "sampleOutput": "[null,\"bar\",\"bar\"]",
+    "description": "Store timestamped values by key and return the value with the greatest timestamp not exceeding a requested time, or an empty string."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Custom Hashing / Design",
+    "problem": "LFU Cache",
+    "sampleInput": "capacity = 2; ops = [\"put(1,1)\",\"put(2,2)\",\"get(1)\",\"put(3,3)\",\"get(2)\"]",
+    "sampleOutput": "[null,null,1,null,-1]",
+    "description": "Implement a cache that evicts the least-frequently-used key, breaking frequency ties by least-recent use."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Design Basics",
+    "problem": "Encode and Decode TinyURL",
+    "sampleInput": "url = \"https://example.com/page\"; short = encode(url); result = decode(short)",
+    "sampleOutput": "\"https://example.com/page\"",
+    "description": "Design an encoder and decoder such that decoding an encoded URL restores the original URL."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Count Distinct Numbers on Board",
+    "sampleInput": "n = 5",
+    "sampleOutput": "5",
+    "description": "Starting with n on a board, repeatedly add x-1 for every present x greater than 1; return the eventual number of distinct values."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Find Common Elements Between Two Arrays",
+    "sampleInput": "nums1 = [4,3,2,3,1], nums2 = [2,2,5,2,3,6]",
+    "sampleOutput": "[3,4]",
+    "description": "Return two counts: how many elements of nums1 occur in nums2, and how many elements of nums2 occur in nums1; repeated elements are counted."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Pairs & Triplets",
+    "problem": "Brick Wall",
+    "sampleInput": "wall = [[1,2,2,1],[3,1,2],[1,3,2],[2,4],[3,1,2],[1,3,1,1]]",
+    "sampleOutput": "2",
+    "description": "Choose a vertical line through the wall that crosses the fewest bricks; do not count the wall?s outer edges."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Pairs & Triplets",
+    "problem": "Number of Boomerangs",
+    "sampleInput": "points = [[0,0],[1,0],[2,0]]",
+    "sampleOutput": "2",
+    "description": "Count ordered triples of distinct points whose first and second points are equally distant from the third."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Pairs & Triplets",
+    "problem": "Max Number of K-Sum Pairs",
+    "sampleInput": "nums = [1,2,3,4], k = 5",
+    "sampleOutput": "2",
+    "description": "Remove the maximum number of disjoint pairs whose elements sum to k."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Pairs & Triplets",
+    "problem": "Four Sum",
+    "sampleInput": "nums = [1,0,-1,0,-2,2], target = 0",
+    "sampleOutput": "[[-2,-1,1,2],[-2,0,0,2],[-1,0,0,1]]",
+    "description": "Return each distinct value quadruplet whose four elements sum to target."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Pairs & Triplets",
+    "problem": "Number of Good Pairs",
+    "sampleInput": "nums = [1,2,3,1,1,3]",
+    "sampleOutput": "4",
+    "description": "Count index pairs (i,j) with i less than j and nums[i] equal to nums[j]."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Pairs & Triplets",
+    "problem": "Pairs of Songs With Total Durations Divisible by 60",
+    "sampleInput": "time = [30,20,150,100,40]",
+    "sampleOutput": "3",
+    "description": "Count index pairs whose song durations add to a multiple of 60."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Pairs & Triplets",
+    "problem": "Count Pairs Whose Sum Is Less than Target",
+    "sampleInput": "nums = [-1,1,2,3,1], target = 2",
+    "sampleOutput": "3",
+    "description": "Count index pairs i less than j whose values sum to less than target."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Hard Hashing",
+    "problem": "Design Twitter",
+    "sampleInput": "ops = [\"post(1,5)\",\"getNewsFeed(1)\",\"follow(1,2)\",\"post(2,6)\",\"getNewsFeed(1)\"]",
+    "sampleOutput": "[null,[5],null,null,[6,5]]",
+    "description": "Design a microblog that supports posting, following, unfollowing, and returning up to ten most recent tweets from a user and followed accounts."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Hard Hashing",
+    "problem": "Max Points on a Line",
+    "sampleInput": "points = [[1,1],[2,2],[3,3]]",
+    "sampleOutput": "3",
+    "description": "Return the largest number of input points lying on one straight line."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Hard Hashing",
+    "problem": "All O’one Data Structure",
+    "sampleInput": "ops = [\"inc(hello)\",\"inc(hello)\",\"inc(leet)\",\"getMaxKey()\",\"getMinKey()\"]",
+    "sampleOutput": "[null,null,null,\"hello\",\"leet\"]",
+    "description": "Maintain string counts with increment, decrement, and retrieval of any key having the minimum or maximum count, all in constant time."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Hard Hashing",
+    "problem": "Find Duplicate Subtrees",
+    "sampleInput": "root = [1,2,3,4,null,2,4,null,null,4]",
+    "sampleOutput": "[[2,4],[4]]",
+    "description": "Return one root for every distinct subtree structure and value pattern that occurs more than once."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Reservoir Sampling & Randomization",
+    "problem": "Linked List Random Node",
+    "sampleInput": "head = [1,2,3]; calls = [\"getRandom()\"]",
+    "sampleOutput": "one of [1,2,3]",
+    "description": "Return a node value chosen uniformly at random from a linked list of unknown length."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Reservoir Sampling & Randomization",
+    "problem": "Random Pick Index",
+    "sampleInput": "nums = [1,2,3,3]; target = 3; call = \"pick(3)\"",
+    "sampleOutput": "one of [2,3]",
+    "description": "Return an index chosen uniformly from the positions containing the requested target."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Reservoir Sampling & Randomization",
+    "problem": "Random Pick with Weight",
+    "sampleInput": "w = [1,3]; calls = [\"pickIndex()\"]",
+    "sampleOutput": "one of [0,1]",
+    "description": "Choose an index randomly with probability proportional to its positive weight."
+  }
+]

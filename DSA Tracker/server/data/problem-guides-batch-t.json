@@ -1,0 +1,202 @@
+[
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Longest Unequal Adjacent Groups Subsequence I",
+    "sampleInput": "words = [\"e\", \"a\", \"b\"], groups = [0, 0, 1]",
+    "sampleOutput": "[\"e\", \"b\"]",
+    "description": "Choose the longest subsequence of words, keeping their original order, such that every pair of consecutive chosen words has different group values."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Apply Operations to Make Two Strings Equal",
+    "sampleInput": "s1 = \"1100011000\", s2 = \"0101001010\", x = 2",
+    "sampleOutput": "4",
+    "description": "Make two equal-length binary strings identical at minimum cost. An operation flips two adjacent bits for cost 1, or flips any two positions for cost x."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Bomb Enemy",
+    "sampleInput": "grid = [[\"0\",\"E\",\"0\",\"0\"],[\"E\",\"0\",\"W\",\"E\"],[\"0\",\"E\",\"0\",\"0\"]]",
+    "sampleOutput": "3",
+    "description": "Place one bomb in an empty cell to kill the greatest number of enemies in its row and column; walls stop the blast in either direction."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Check if There is a Path With Equal Number of 0's And 1's",
+    "sampleInput": "grid = [[0,1,0],[1,0,1]]",
+    "sampleOutput": "true",
+    "description": "Determine whether a path from the top-left to bottom-right, moving only right or down, visits the same number of zeroes and ones."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Construct the Longest New String",
+    "sampleInput": "x = 1, y = 1, z = 0",
+    "sampleOutput": "4",
+    "description": "Use at most x copies of \"AA\", y copies of \"BB\", and z copies of \"AB\" to form the longest string possible without three identical consecutive letters."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Count Beautiful Splits in an Array",
+    "sampleInput": "nums = [1,1,2,1]",
+    "sampleOutput": "2",
+    "description": "Split the array into three nonempty contiguous parts. Count splits where the first part is a prefix of the second or the second is a prefix of the third."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Count Distinct Integers After Removing Zeros",
+    "sampleInput": "n = 10",
+    "sampleOutput": "9",
+    "description": "For every integer from 1 through n, remove all zero digits and count how many distinct resulting integers there are."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Count Paths With the Given XOR Value",
+    "sampleInput": "grid = [[1,2],[3,4]], k = 7",
+    "sampleOutput": "1",
+    "description": "Count top-left to bottom-right paths that move only right or down and whose visited cell values have bitwise XOR equal to k."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Count Strictly Increasing Subarrays",
+    "sampleInput": "nums = [1,3,5,4]",
+    "sampleOutput": "7",
+    "description": "Count contiguous subarrays whose values are strictly increasing; every single-element subarray is included."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Count Submatrices With All Ones",
+    "sampleInput": "mat = [[1,0,1],[1,1,0],[1,1,0]]",
+    "sampleOutput": "13",
+    "description": "Count all nonempty rectangular submatrices whose entries are all 1."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Count the Number of K-Free Subsets",
+    "sampleInput": "nums = [2,3,4], k = 2",
+    "sampleOutput": "7",
+    "description": "Count subsets that contain no pair of elements whose difference is exactly k."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Count the Number of Square-Free Subsets",
+    "sampleInput": "nums = [3,4,4,5]",
+    "sampleOutput": "3",
+    "description": "Count nonempty subsets whose product is not divisible by the square of any prime."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Decremental String Concatenation",
+    "sampleInput": "words = [\"aa\",\"ab\",\"bc\"]",
+    "sampleOutput": "4",
+    "description": "Process the words in order, joining each new word to either end of the current string. If the adjoining characters match, overlap that one character; return the minimum possible final length."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Egg Drop With 2 Eggs and N Floors",
+    "sampleInput": "n = 100",
+    "sampleOutput": "14",
+    "description": "Find the fewest drops needed in the worst case to determine the critical floor using two eggs and a building with n floors."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Filling Bookcase Shelves",
+    "sampleInput": "books = [[1,1],[2,3],[2,3]], shelfWidth = 4",
+    "sampleOutput": "4",
+    "description": "Place books in their given order on shelves of width shelfWidth, choosing where each shelf ends to minimize the total stack height."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Find All Possible Stable Binary Arrays I",
+    "sampleInput": "zero = 1, one = 1, limit = 1",
+    "sampleOutput": "2",
+    "description": "Count binary arrays containing exactly zero zeroes and one ones in which no run of identical values is longer than limit."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Find Maximum Number of Non Intersecting Substrings",
+    "sampleInput": "s = \"adefaddaccc\"",
+    "sampleOutput": "[\"e\",\"f\",\"ccc\"]",
+    "description": "Select the largest possible collection of non-overlapping substrings such that every occurrence in the string of each character in a selected substring lies inside that substring."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Find Maximum Removals From Source String",
+    "sampleInput": "source = \"abcacb\", pattern = \"ab\", targetIndices = [3,1,0]",
+    "sampleOutput": "2",
+    "description": "Remove as many characters as possible from the allowed indices while keeping pattern as a subsequence of source."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Find the Derangement of An Array",
+    "sampleInput": "n = 4",
+    "sampleOutput": "9",
+    "description": "Count permutations of the integers from 1 to n in which no value remains at its original index."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "String DP",
+    "problem": "Scramble String",
+    "sampleInput": "s1 = \"great\", s2 = \"rgeat\"",
+    "sampleOutput": "true",
+    "description": "Check whether one string can be transformed into the other by repeatedly splitting a substring into two nonempty parts and optionally swapping those parts."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Knapsack Variants",
+    "problem": "Tallest Billboard",
+    "sampleInput": "rods = [1,2,3,6]",
+    "sampleOutput": "6",
+    "description": "Partition some rods into two groups with equal total height and return the greatest height either group can reach."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Interval DP",
+    "problem": "Remove Boxes",
+    "sampleInput": "boxes = [1,3,2,2,2,3,4,3,1]",
+    "sampleOutput": "23",
+    "description": "Remove groups of adjacent boxes of the same color, earning k squared points for removing a group of k, and maximize the total score."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Digit & Subset DP",
+    "problem": "Numbers With Repeated Digits",
+    "sampleInput": "n = 20",
+    "sampleOutput": "1",
+    "description": "Count positive integers less than or equal to n that contain at least one repeated digit."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Digit & Subset DP",
+    "problem": "Count Numbers with Unique Digits",
+    "sampleInput": "n = 2",
+    "sampleOutput": "91",
+    "description": "Count integers in the range from 0 to 10^n - 1 whose decimal digits are all distinct."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Digit & Subset DP",
+    "problem": "Count Special Integers",
+    "sampleInput": "n = 20",
+    "sampleOutput": "19",
+    "description": "Count positive integers less than or equal to n whose decimal digits are all distinct."
+  }
+]

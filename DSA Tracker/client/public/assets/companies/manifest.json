@@ -1,0 +1,666 @@
+{
+  "Accenture": {
+    "file": "/assets/companies/accenture.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Accenture"
+  },
+  "Activision": {
+    "file": "/assets/companies/activision.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Activision"
+  },
+  "Adobe": {
+    "file": "/assets/companies/adobe.png",
+    "kind": "favicon"
+  },
+  "Affirm": {
+    "file": "/assets/companies/affirm.png",
+    "kind": "favicon"
+  },
+  "Airbnb": {
+    "file": "/assets/companies/airbnb.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Airbnb"
+  },
+  "Alation": {
+    "file": "/assets/companies/alation.png",
+    "kind": "favicon"
+  },
+  "Alibaba": {
+    "file": "/assets/companies/alibaba.png",
+    "kind": "favicon"
+  },
+  "Amazon": {
+    "file": "/assets/companies/amazon.svg",
+    "kind": "brand",
+    "source": "Font Awesome Free Brands",
+    "icon": "amazon"
+  },
+  "American Express": {
+    "file": "/assets/companies/american-express.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "American Express"
+  },
+  "Apple": {
+    "file": "/assets/companies/apple.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Apple"
+  },
+  "Arcesium": {
+    "file": "/assets/companies/arcesium.png",
+    "kind": "favicon"
+  },
+  "Arista Networks": {
+    "file": "/assets/companies/arista-networks.png",
+    "kind": "favicon"
+  },
+  "Asana": {
+    "file": "/assets/companies/asana.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Asana"
+  },
+  "Athenahealth": {
+    "file": "/assets/companies/athenahealth.png",
+    "kind": "favicon"
+  },
+  "Atlassian": {
+    "file": "/assets/companies/atlassian.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Atlassian"
+  },
+  "Baidu": {
+    "file": "/assets/companies/baidu.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Baidu"
+  },
+  "Barclays": {
+    "file": "/assets/companies/barclays.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Barclays"
+  },
+  "BlackRock": {
+    "file": "/assets/companies/blackrock.png",
+    "kind": "favicon"
+  },
+  "Bloomberg": {
+    "file": "/assets/companies/bloomberg.png",
+    "kind": "favicon"
+  },
+  "Bolt": {
+    "file": "/assets/companies/bolt.png",
+    "kind": "favicon"
+  },
+  "Booking.com": {
+    "file": "/assets/companies/booking-com.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Booking.com"
+  },
+  "Box": {
+    "file": "/assets/companies/box.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Box"
+  },
+  "ByteDance": {
+    "file": "/assets/companies/bytedance.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "ByteDance"
+  },
+  "C3 IoT": {
+    "file": "/assets/companies/c3-iot.png",
+    "kind": "favicon"
+  },
+  "Capital One": {
+    "file": "/assets/companies/capital-one.png",
+    "kind": "favicon"
+  },
+  "Cashfree": {
+    "file": "/assets/companies/cashfree.png",
+    "kind": "favicon"
+  },
+  "Cisco": {
+    "file": "/assets/companies/cisco.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Cisco"
+  },
+  "Citadel": {
+    "file": "/assets/companies/citadel.png",
+    "kind": "favicon"
+  },
+  "Cohesity": {
+    "file": "/assets/companies/cohesity.png",
+    "kind": "favicon"
+  },
+  "Coursera": {
+    "file": "/assets/companies/coursera.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Coursera"
+  },
+  "Cruise Automation": {
+    "file": "/assets/companies/cruise-automation.png",
+    "kind": "favicon"
+  },
+  "Databricks": {
+    "file": "/assets/companies/databricks.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Databricks"
+  },
+  "Dataminr": {
+    "file": "/assets/companies/dataminr.png",
+    "kind": "favicon"
+  },
+  "DE Shaw": {
+    "file": "/assets/companies/de-shaw.png",
+    "kind": "favicon"
+  },
+  "Dell": {
+    "file": "/assets/companies/dell.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Dell"
+  },
+  "DocuSign": {
+    "file": "/assets/companies/docusign.png",
+    "kind": "favicon"
+  },
+  "DoorDash": {
+    "file": "/assets/companies/doordash.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "DoorDash"
+  },
+  "Dropbox": {
+    "file": "/assets/companies/dropbox.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Dropbox"
+  },
+  "DRW": {
+    "file": "/assets/companies/drw.png",
+    "kind": "favicon"
+  },
+  "Dunzo": {
+    "file": "/assets/companies/dunzo.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Dunzo"
+  },
+  "eBay": {
+    "file": "/assets/companies/ebay.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "eBay"
+  },
+  "Epic Systems": {
+    "file": "/assets/companies/epic-systems.png",
+    "kind": "favicon"
+  },
+  "Expedia": {
+    "file": "/assets/companies/expedia.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Expedia"
+  },
+  "Facebook": {
+    "file": "/assets/companies/facebook.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Facebook"
+  },
+  "FactSet": {
+    "file": "/assets/companies/factset.png",
+    "kind": "favicon"
+  },
+  "Flipkart": {
+    "file": "/assets/companies/flipkart.png",
+    "kind": "favicon"
+  },
+  "GoDaddy": {
+    "file": "/assets/companies/godaddy.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "GoDaddy"
+  },
+  "Goldman Sachs": {
+    "file": "/assets/companies/goldman-sachs.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Goldman Sachs"
+  },
+  "Google": {
+    "file": "/assets/companies/google.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Google"
+  },
+  "Grab": {
+    "file": "/assets/companies/grab.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Grab"
+  },
+  "HBO": {
+    "file": "/assets/companies/hbo.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "HBO"
+  },
+  "Hotstar": {
+    "file": "/assets/companies/hotstar.png",
+    "kind": "favicon"
+  },
+  "HRT": {
+    "file": "/assets/companies/hrt.png",
+    "kind": "favicon"
+  },
+  "Huawei": {
+    "file": "/assets/companies/huawei.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Huawei"
+  },
+  "IBM": {
+    "file": "/assets/companies/ibm.png",
+    "kind": "favicon"
+  },
+  "Indeed": {
+    "file": "/assets/companies/indeed.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Indeed"
+  },
+  "Infosys": {
+    "file": "/assets/companies/infosys.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Infosys"
+  },
+  "Intel": {
+    "file": "/assets/companies/intel.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Intel"
+  },
+  "Intuit": {
+    "file": "/assets/companies/intuit.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Intuit"
+  },
+  "IXL": {
+    "file": "/assets/companies/ixl.png",
+    "kind": "favicon"
+  },
+  "JPMorgan": {
+    "file": "/assets/companies/jpmorgan.jpg",
+    "kind": "favicon"
+  },
+  "Karat": {
+    "file": "/assets/companies/karat.png",
+    "kind": "favicon"
+  },
+  "Leap Motion": {
+    "file": "/assets/companies/leap-motion.png",
+    "kind": "favicon"
+  },
+  "LinkedIn": {
+    "file": "/assets/companies/linkedin.svg",
+    "kind": "brand",
+    "source": "Font Awesome Free Brands",
+    "icon": "linkedin"
+  },
+  "LiveRamp": {
+    "file": "/assets/companies/liveramp.png",
+    "kind": "favicon"
+  },
+  "Lyft": {
+    "file": "/assets/companies/lyft.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Lyft"
+  },
+  "MakeMyTrip": {
+    "file": "/assets/companies/makemytrip.png",
+    "kind": "favicon"
+  },
+  "Mathworks": {
+    "file": "/assets/companies/mathworks.png",
+    "kind": "favicon"
+  },
+  "Mercari": {
+    "file": "/assets/companies/mercari.png",
+    "kind": "favicon"
+  },
+  "Microsoft": {
+    "file": "/assets/companies/microsoft.svg",
+    "kind": "brand",
+    "source": "Font Awesome Free Brands",
+    "icon": "microsoft"
+  },
+  "MindTickle": {
+    "file": "/assets/companies/mindtickle.png",
+    "kind": "favicon"
+  },
+  "Morgan Stanley": {
+    "file": "/assets/companies/morgan-stanley.jpg",
+    "kind": "favicon"
+  },
+  "National Instruments": {
+    "file": "/assets/companies/national-instruments.png",
+    "kind": "favicon"
+  },
+  "Netflix": {
+    "file": "/assets/companies/netflix.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Netflix"
+  },
+  "Nutanix": {
+    "file": "/assets/companies/nutanix.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Nutanix"
+  },
+  "Nvidia": {
+    "file": "/assets/companies/nvidia.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "NVIDIA"
+  },
+  "Opendoor": {
+    "file": "/assets/companies/opendoor.png",
+    "kind": "favicon"
+  },
+  "Oracle": {
+    "file": "/assets/companies/oracle.png",
+    "kind": "favicon"
+  },
+  "PayPal": {
+    "file": "/assets/companies/paypal.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "PayPal"
+  },
+  "Paytm": {
+    "file": "/assets/companies/paytm.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Paytm"
+  },
+  "PayU": {
+    "file": "/assets/companies/payu.png",
+    "kind": "favicon"
+  },
+  "PhonePe": {
+    "file": "/assets/companies/phonepe.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "PhonePe"
+  },
+  "Pinterest": {
+    "file": "/assets/companies/pinterest.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Pinterest"
+  },
+  "Pocket Gems": {
+    "file": "/assets/companies/pocket-gems.png",
+    "kind": "favicon"
+  },
+  "Pure Storage": {
+    "file": "/assets/companies/pure-storage.png",
+    "kind": "favicon"
+  },
+  "Qualcomm": {
+    "file": "/assets/companies/qualcomm.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Qualcomm"
+  },
+  "Qualtrics": {
+    "file": "/assets/companies/qualtrics.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Qualtrics"
+  },
+  "Quora": {
+    "file": "/assets/companies/quora.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Quora"
+  },
+  "Reddit": {
+    "file": "/assets/companies/reddit.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Reddit"
+  },
+  "Redfin": {
+    "file": "/assets/companies/redfin.png",
+    "kind": "favicon"
+  },
+  "Robinhood": {
+    "file": "/assets/companies/robinhood.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Robinhood"
+  },
+  "Roblox": {
+    "file": "/assets/companies/roblox.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Roblox"
+  },
+  "Rubrik": {
+    "file": "/assets/companies/rubrik.png",
+    "kind": "favicon"
+  },
+  "Salesforce": {
+    "file": "/assets/companies/salesforce.svg",
+    "kind": "brand",
+    "source": "Font Awesome Free Brands",
+    "icon": "salesforce"
+  },
+  "Samsung": {
+    "file": "/assets/companies/samsung.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Samsung"
+  },
+  "SAP": {
+    "file": "/assets/companies/sap.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "SAP"
+  },
+  "Sapient": {
+    "file": "/assets/companies/sapient.png",
+    "kind": "favicon"
+  },
+  "ServiceNow": {
+    "file": "/assets/companies/servicenow.png",
+    "kind": "favicon"
+  },
+  "Shopee": {
+    "file": "/assets/companies/shopee.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Shopee"
+  },
+  "Snapchat": {
+    "file": "/assets/companies/snapchat.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Snapchat"
+  },
+  "Splunk": {
+    "file": "/assets/companies/splunk.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Splunk"
+  },
+  "Spotify": {
+    "file": "/assets/companies/spotify.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Spotify"
+  },
+  "Sprinklr": {
+    "file": "/assets/companies/sprinklr.png",
+    "kind": "favicon"
+  },
+  "Square": {
+    "file": "/assets/companies/square.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Square"
+  },
+  "Sumologic": {
+    "file": "/assets/companies/sumologic.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Sumo Logic"
+  },
+  "Swiggy": {
+    "file": "/assets/companies/swiggy.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Swiggy"
+  },
+  "TCS": {
+    "file": "/assets/companies/tcs.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Tata Consultancy Services"
+  },
+  "Tesla": {
+    "file": "/assets/companies/tesla.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Tesla"
+  },
+  "TikTok": {
+    "file": "/assets/companies/tiktok.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "TikTok"
+  },
+  "TripleByte": {
+    "file": "/assets/companies/triplebyte.png",
+    "kind": "favicon"
+  },
+  "TuSimple": {
+    "file": "/assets/companies/tusimple.png",
+    "kind": "favicon"
+  },
+  "Twilio": {
+    "file": "/assets/companies/twilio.png",
+    "kind": "favicon"
+  },
+  "Twitch": {
+    "file": "/assets/companies/twitch.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Twitch"
+  },
+  "Twitter": {
+    "file": "/assets/companies/twitter.svg",
+    "kind": "brand",
+    "source": "Font Awesome Free Brands",
+    "icon": "twitter"
+  },
+  "Two Sigma": {
+    "file": "/assets/companies/two-sigma.png",
+    "kind": "favicon"
+  },
+  "Uber": {
+    "file": "/assets/companies/uber.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Uber"
+  },
+  "Visa": {
+    "file": "/assets/companies/visa.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Visa"
+  },
+  "VMware": {
+    "file": "/assets/companies/vmware.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "VMware"
+  },
+  "Walmart Global Tech": {
+    "file": "/assets/companies/walmart-global-tech.png",
+    "kind": "favicon"
+  },
+  "Wayfair": {
+    "file": "/assets/companies/wayfair.png",
+    "kind": "favicon"
+  },
+  "Yahoo": {
+    "file": "/assets/companies/yahoo.svg",
+    "kind": "brand",
+    "source": "Font Awesome Free Brands",
+    "icon": "yahoo"
+  },
+  "Yandex": {
+    "file": "/assets/companies/yandex.svg",
+    "kind": "brand",
+    "source": "Font Awesome Free Brands",
+    "icon": "yandex"
+  },
+  "Yelp": {
+    "file": "/assets/companies/yelp.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Yelp"
+  },
+  "Zenefits": {
+    "file": "/assets/companies/zenefits.png",
+    "kind": "favicon"
+  },
+  "Zillow": {
+    "file": "/assets/companies/zillow.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Zillow"
+  },
+  "Zoho": {
+    "file": "/assets/companies/zoho.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Zoho"
+  },
+  "Zomato": {
+    "file": "/assets/companies/zomato.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Zomato"
+  },
+  "Zoom": {
+    "file": "/assets/companies/zoom.svg",
+    "kind": "brand",
+    "source": "Simple Icons",
+    "icon": "Zoom"
+  },
+  "Zopsmart": {
+    "file": "/assets/companies/zopsmart.png",
+    "kind": "favicon"
+  }
+}

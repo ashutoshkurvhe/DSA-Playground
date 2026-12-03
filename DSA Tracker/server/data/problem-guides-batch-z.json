@@ -1,0 +1,18 @@
+[
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Geometry & Sampling",
+    "problem": "Random Pick with Weight",
+    "sampleInput": "w = [1, 3]; call = \"pickIndex()\"",
+    "sampleOutput": "0 with probability 1/4; 1 with probability 3/4",
+    "description": "Design a picker that returns each index with probability proportional to its positive weight."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Geometry & Sampling",
+    "problem": "Random Pick Index",
+    "sampleInput": "nums = [1, 2, 3, 3]; target = 3; call = \"pick(3)\"",
+    "sampleOutput": "2 or 3, each with probability 1/2",
+    "description": "Given a target value, return one of its matching array indices uniformly at random."
+  }
+]

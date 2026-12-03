@@ -1,0 +1,1234 @@
+[
+  {
+    "structure": "Linked List",
+    "pattern": "Reversal",
+    "problem": "Palindrome Linked List",
+    "sampleInput": "head = [1,2,2,1]",
+    "sampleOutput": "true",
+    "description": "Check whether values read from head to tail equal those read from tail to head."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Reversal",
+    "problem": "Reverse Linked List II",
+    "sampleInput": "head = [1,2,3,4,5], left = 2, right = 4",
+    "sampleOutput": "[1,4,3,2,5]",
+    "description": "Reverse nodes from positions left through right while preserving the rest of the list."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Reversal",
+    "problem": "Swap Nodes in Pairs",
+    "sampleInput": "head = [1,2,3,4]",
+    "sampleOutput": "[2,1,4,3]",
+    "description": "Exchange adjacent nodes and leave an unpaired final node in place."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Reversal",
+    "problem": "Reverse Nodes in k-Group",
+    "sampleInput": "head = [1,2,3,4,5], k = 2",
+    "sampleOutput": "[2,1,4,3,5]",
+    "description": "Reverse full groups of k nodes; keep any shorter final group unchanged."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Fast & Slow Pointers",
+    "problem": "Remove Nth Node From End",
+    "sampleInput": "head = [1,2,3,4,5], n = 2",
+    "sampleOutput": "[1,2,3,5]",
+    "description": "Remove the node n positions from the tail and return the updated list."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Dummy Node",
+    "problem": "Remove Duplicates from Sorted List II",
+    "sampleInput": "head = [1,2,3,3,4,4,5]",
+    "sampleOutput": "[1,2,5]",
+    "description": "Remove every value occurring more than once from a sorted list."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Dummy Node",
+    "problem": "Partition List",
+    "sampleInput": "head = [1,4,3,2,5,2], x = 3",
+    "sampleOutput": "[1,2,2,4,3,5]",
+    "description": "Put nodes below x before the others, preserving relative order within each group."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Dummy Node",
+    "problem": "Add Two Numbers",
+    "sampleInput": "l1 = [2,4,3], l2 = [5,6,4]",
+    "sampleOutput": "[7,0,8]",
+    "description": "Add integers stored as reversed digit lists, with the ones digit at each list head."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Arithmetic & Greedy",
+    "problem": "Add Two Numbers II",
+    "sampleInput": "l1 = [7,2,4,3], l2 = [5,6,4]",
+    "sampleOutput": "[7,8,0,7]",
+    "description": "Add integers represented by linked lists with the most significant digit first."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Reordering",
+    "problem": "Maximum Twin Sum of a Linked List",
+    "sampleInput": "head = [5,4,2,1]",
+    "sampleOutput": "6",
+    "description": "Pair nodes symmetrically from the two ends and return the largest pair sum."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Sort & Copy",
+    "problem": "Flatten a Multilevel Doubly Linked List",
+    "sampleInput": "head = [1,2,3,7,8,11,12] (3.child=[7,8], 8.child=[11,12])",
+    "sampleOutput": "[1,2,3,7,8,11,12]",
+    "description": "Place each child list directly after its parent in the flattened next-pointer order."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Merge K / Design",
+    "problem": "Merge k Sorted Lists",
+    "sampleInput": "lists = [[1,4,5],[1,3,4],[2,6]]",
+    "sampleOutput": "[1,1,2,3,4,4,5,6]",
+    "description": "Combine sorted linked lists into one sorted list."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Merge K / Design",
+    "problem": "Design Browser History",
+    "sampleInput": "visit(a.com), visit(b.com), back(1), forward(1)",
+    "sampleOutput": "[ a.com, b.com, a.com, b.com ]",
+    "description": "Model visits and backward/forward navigation; visiting a new page discards forward history."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Merge K / Design",
+    "problem": "Design Linked List",
+    "sampleInput": "addAtHead(1), addAtTail(3), addAtIndex(1,2), get(1), deleteAtIndex(1), get(1)",
+    "sampleOutput": "[null,null,null,2,null,3]",
+    "description": "Support indexed reads, insertions, and deletions in a mutable linked list."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Basics",
+    "problem": "Convert Binary Number in a Linked List to Integer",
+    "sampleInput": "head = [1,0,1]",
+    "sampleOutput": "5",
+    "description": "Read list values as binary digits from most significant to least significant."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Arithmetic & Greedy",
+    "problem": "Plus One Linked List",
+    "sampleInput": "head = [1,2,9]",
+    "sampleOutput": "[1,3,0]",
+    "description": "Add one to the decimal number whose most significant digit is at the head."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Arithmetic & Greedy",
+    "problem": "Next Greater Node In Linked List",
+    "sampleInput": "head = [2,1,5]",
+    "sampleOutput": "[5,5,0]",
+    "description": "For each node, find the first greater value later in the list, or zero if absent."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Arithmetic & Greedy",
+    "problem": "Remove Zero Sum Consecutive Nodes from Linked List",
+    "sampleInput": "head = [1,2,-3,3,1]",
+    "sampleOutput": "[3,1]",
+    "description": "Remove consecutive ranges summing to zero until no such range remains."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Circular & Doubly",
+    "problem": "Insert into a Sorted Circular Linked List",
+    "sampleInput": "head = [3,4,1], insertVal = 2",
+    "sampleOutput": "[3,4,1,2] circular",
+    "description": "Insert the value while preserving sorted cyclic order, including at the maximum-to-minimum boundary."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Hard Linked List",
+    "problem": "Insertion Sort List",
+    "sampleInput": "head = [4,2,1,3]",
+    "sampleOutput": "[1,2,3,4]",
+    "description": "Sort a linked list by inserting nodes into their correct positions in a sorted prefix."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Hard Linked List",
+    "problem": "Linked List Components",
+    "sampleInput": "head = [0,1,2,3], nums = [0,1,3]",
+    "sampleOutput": "2",
+    "description": "Count maximal contiguous list segments whose values belong to the supplied set."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Hard Linked List",
+    "problem": "Double a Number Represented as a Linked List",
+    "sampleInput": "head = [1,8,9]",
+    "sampleOutput": "[3,7,8]",
+    "description": "Double the integer represented by a most-significant-digit-first list."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Traversal & Basics",
+    "problem": "Find the Minimum and Maximum Number of Nodes Between Critical Points",
+    "sampleInput": "head = [5,3,1,2,5,1,2]",
+    "sampleOutput": "[1,3]",
+    "description": "Return minimum and maximum gaps between interior local extrema; return [-1,-1] if fewer than two exist."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Fast & Slow Pointers",
+    "problem": "Add Two Polynomials Represented as Linked Lists",
+    "sampleInput": "poly1=[[1,2],[2,1]], poly2=[[1,1],[3,0]]",
+    "sampleOutput": "[[1,2],[3,1],[3,0]]",
+    "description": "Add coefficient-exponent terms and combine terms sharing an exponent."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Traversal & Basics",
+    "problem": "Winner of the Linked List Game",
+    "sampleInput": "head = [2,1,4,5]",
+    "sampleOutput": "Tie",
+    "description": "Compare adjacent pairs and identify which position wins more often, or report a tie."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Expression",
+    "problem": "Basic Calculator II",
+    "sampleInput": "s = \"3+2*2\"",
+    "sampleOutput": "7",
+    "description": "Evaluate nonnegative integer arithmetic with +, -, *, and /, honoring precedence and truncating division toward zero."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Expression",
+    "problem": "Basic Calculator",
+    "sampleInput": "s = \"(1+(4+5+2)-3)+(6+8)\"",
+    "sampleOutput": "23",
+    "description": "Evaluate an integer expression with parentheses, addition, subtraction, spaces, and unary signs."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problem": "Next Greater Element I",
+    "sampleInput": "nums1=[4,1,2], nums2=[1,3,4,2]",
+    "sampleOutput": "[-1,3,-1]",
+    "description": "For each nums1 value, find the first greater value to its right in nums2 or -1."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problem": "Next Greater Element II",
+    "sampleInput": "nums = [1,2,1]",
+    "sampleOutput": "[2,-1,2]",
+    "description": "Find each next greater value while treating the array as circular."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problem": "Online Stock Span",
+    "sampleInput": "prices=[100,80,60,70,60,75,85]",
+    "sampleOutput": "[1,1,1,2,1,4,6]",
+    "description": "For each price, count consecutive days ending today with price no greater than today's."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problem": "132 Pattern",
+    "sampleInput": "nums = [3,1,4,2]",
+    "sampleOutput": "true",
+    "description": "Check for i<j<k with nums[i] < nums[k] < nums[j]."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problem": "Maximum Width Ramp",
+    "sampleInput": "nums = [6,0,8,2,1,5]",
+    "sampleOutput": "4",
+    "description": "Find the largest j-i for i<=j and nums[i]<=nums[j]."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problem": "Number of Visible People in a Queue",
+    "sampleInput": "heights=[10,6,8,5,11,9]",
+    "sampleOutput": "[3,1,2,1,1,0]",
+    "description": "For each person facing right, count visible people until the first at least as tall blocks the view."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problem": "Steps to Make Array Non-decreasing",
+    "sampleInput": "nums=[5,3,4,4,7,3,6,11,8,5,11]",
+    "sampleOutput": "3",
+    "description": "Simultaneously remove values smaller than their left neighbor each round; return rounds until sorted."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problem": "Final Prices With a Special Discount in a Shop",
+    "sampleInput": "prices=[8,4,6,2,3]",
+    "sampleOutput": "[4,2,4,2,3]",
+    "description": "Discount each price by the first later price no greater than it, if any."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problem": "Car Fleet",
+    "sampleInput": "target=12, position=[10,8,0,5,3], speed=[2,4,1,1,3]",
+    "sampleOutput": "3",
+    "description": "Count groups reaching the target together when cars cannot pass one another."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problem": "Beautiful Towers I",
+    "sampleInput": "maxHeights=[5,3,4,1,1]",
+    "sampleOutput": "13",
+    "description": "Choose a peak and lower other heights so they rise toward it and fall after it; maximize the sum."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problem": "Buildings With an Ocean View",
+    "sampleInput": "heights=[4,2,3,1]",
+    "sampleOutput": "[0,2,3]",
+    "description": "Return indices taller than every building to their right."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Histogram",
+    "problem": "Trapping Rain Water",
+    "sampleInput": "height=[0,1,0,2,1,0,1,3,2,1,2,1]",
+    "sampleOutput": "6",
+    "description": "Compute the water held between elevation bars after rain."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Histogram",
+    "problem": "Maximal Rectangle",
+    "sampleInput": "matrix=[[1,0,1,0,0],[1,0,1,1,1],[1,1,1,1,1],[1,0,0,1,0]]",
+    "sampleOutput": "6",
+    "description": "Find the largest rectangle containing only ones in a binary matrix."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Stack Design",
+    "problem": "Implement Queue using Stacks",
+    "sampleInput": "push(1),push(2),peek(),pop(),empty()",
+    "sampleOutput": "[null,null,1,1,false]",
+    "description": "Implement FIFO queue operations using only stack operations."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Stack Design",
+    "problem": "Implement Stack using Queues",
+    "sampleInput": "push(1),push(2),top(),pop(),empty()",
+    "sampleOutput": "[null,null,2,2,false]",
+    "description": "Implement LIFO stack operations using queue operations."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Stack Design",
+    "problem": "Maximum Frequency Stack",
+    "sampleInput": "push(5),push(7),push(5),push(7),push(4),push(5),pop() x4",
+    "sampleOutput": "[5,7,5,4]",
+    "description": "Remove the most frequent value, breaking ties by the most recently pushed value."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Min Stack / Stack DP",
+    "problem": "Max Stack",
+    "sampleInput": "push(5),push(1),push(5),top(),peekMax(),popMax(),top()",
+    "sampleOutput": "[5,5,5,1]",
+    "description": "Support stack operations and retrieving/removing the topmost occurrence of the maximum."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Basics",
+    "problem": "Backspace String Compare",
+    "sampleInput": "s=\"ab#c\", t=\"ad#c\"",
+    "sampleOutput": "true",
+    "description": "Compare strings after # erases the preceding character when present."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Basics",
+    "problem": "Make The String Great",
+    "sampleInput": "s=\"leEeetcode\"",
+    "sampleOutput": "leetcode",
+    "description": "Remove adjacent same letters in opposite cases until no such pair remains."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Basics",
+    "problem": "Remove Outermost Parentheses",
+    "sampleInput": "s=\"(()())(())\"",
+    "sampleOutput": "()()()",
+    "description": "Strip the outermost pair from each primitive balanced-parentheses portion."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Parentheses",
+    "problem": "Score of Parentheses",
+    "sampleInput": "s=\"(()(()))\"",
+    "sampleOutput": "6",
+    "description": "Score () as one, concatenation as addition, and a wrapped score as twice its inner score."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Parentheses",
+    "problem": "Minimum Add to Make Parentheses Valid",
+    "sampleInput": "s=\"()))((\"",
+    "sampleOutput": "4",
+    "description": "Return the fewest parentheses to insert to make the string valid."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Parentheses",
+    "problem": "Reverse Substrings Between Each Pair of Parentheses",
+    "sampleInput": "s=\"(u(love)i)\"",
+    "sampleOutput": "iloveu",
+    "description": "Reverse parenthesized portions, including nested portions, and remove parentheses."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Parentheses",
+    "problem": "Minimum Insertions to Balance a Parentheses String",
+    "sampleInput": "s=\"(()))\"",
+    "sampleOutput": "1",
+    "description": "Insert the fewest right parentheses so every left parenthesis has two matching right parentheses."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Expression",
+    "problem": "Check If Word Is Valid After Substitutions",
+    "sampleInput": "s=\"aabcbc\"",
+    "sampleOutput": "true",
+    "description": "Check whether removing occurrences of \"abc\" can reduce the full string to empty."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Deque Basics",
+    "problem": "Time Needed to Buy Tickets",
+    "sampleInput": "tickets=[2,3,2], k=2",
+    "sampleOutput": "6",
+    "description": "Simulate one-ticket purchases in queue order and return when person k has bought all requested tickets."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Deque Basics",
+    "problem": "Number of Students Unable to Eat Lunch",
+    "sampleInput": "students=[1,1,0,0], sandwiches=[0,1,0,1]",
+    "sampleOutput": "0",
+    "description": "Students take a matching top sandwich or move to the queue end; count students left when nobody accepts it."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Deque Basics",
+    "problem": "Reveal Cards In Increasing Order",
+    "sampleInput": "deck=[17,13,11,2,3,5,7]",
+    "sampleOutput": "[2,13,3,11,5,17,7]",
+    "description": "Arrange the deck so revealing the top and then moving the next top to the bottom reveals increasing values."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "BFS Classics",
+    "problem": "Minimum Genetic Mutation",
+    "sampleInput": "start=\"AACCGGTT\", end=\"AAACGGTA\", bank=[\"AACCGGTA\",\"AACCGCTA\",\"AAACGGTA\"]",
+    "sampleOutput": "2",
+    "description": "Find the fewest one-character changes from start to end using only valid genes in the bank."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "BFS Classics",
+    "problem": "Jump Game III",
+    "sampleInput": "arr=[4,2,3,0,3,1,2], start=5",
+    "sampleOutput": "true",
+    "description": "From index i jump arr[i] places either way; determine whether a zero index is reachable."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "BFS Classics",
+    "problem": "Shortest Path with Alternating Colors",
+    "sampleInput": "n=3, redEdges=[[0,1],[1,2]], blueEdges=[]",
+    "sampleOutput": "[0,1,-1]",
+    "description": "Find distances from node zero where each consecutive edge must alternate colors."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "BFS Classics",
+    "problem": "Word Ladder",
+    "sampleInput": "beginWord=\"hit\", endWord=\"cog\", wordList=[\"hot\",\"dot\",\"dog\",\"lot\",\"log\",\"cog\"]",
+    "sampleOutput": "5",
+    "description": "Find the shortest valid sequence changing one letter per step and using words from the list."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "BFS Classics",
+    "problem": "Minimum Knight Moves",
+    "sampleInput": "x=5, y=5",
+    "sampleOutput": "4",
+    "description": "Find the fewest chess-knight moves from (0,0) to the target coordinate."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "BFS Classics",
+    "problem": "Snakes and Ladders",
+    "sampleInput": "board with ladder 2->15 and snake 17->13, n=6",
+    "sampleOutput": "4",
+    "description": "Find the fewest die rolls to reach the last square, following a snake or ladder after landing."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "BFS Classics",
+    "problem": "Jump Game IV",
+    "sampleInput": "arr=[100,-23,-23,404,100,23,23,23,3,404]",
+    "sampleOutput": "3",
+    "description": "Reach the final index with fewest jumps to adjacent or equal-valued indices."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "0-1 BFS / Scheduling",
+    "problem": "Minimum Obstacle Removal to Reach Corner",
+    "sampleInput": "grid=[[0,1,1],[1,1,0],[1,1,0]]",
+    "sampleOutput": "2",
+    "description": "Find the fewest blocked cells to remove on a four-direction route from top-left to bottom-right."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Monotonic Deque",
+    "problem": "Count Partitions With Max-Min Difference at Most K",
+    "sampleInput": "nums=[9,4,1,3,7], k=4",
+    "sampleOutput": "6",
+    "description": "Count contiguous partitions where every part's maximum and minimum differ by at most k."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Monotonic Deque",
+    "problem": "Constrained Subsequence Sum",
+    "sampleInput": "nums=[10,2,-10,5,20], k=2",
+    "sampleOutput": "37",
+    "description": "Maximize a nonempty subsequence sum when successive selected indices are at most k apart."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Monotonic Deque",
+    "problem": "Maximum Number of Robots Within Budget",
+    "sampleInput": "chargeTimes=[3,6,1,3,4], runningCosts=[2,1,3,4,5], budget=25",
+    "sampleOutput": "3",
+    "description": "Find the longest consecutive robot range where max charge plus length times running-cost sum fits the budget."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Deque Basics",
+    "problem": "First Unique Character in a String",
+    "sampleInput": "s=\"leetcode\"",
+    "sampleOutput": "0",
+    "description": "Return the first index whose character appears once, or -1 if no such character exists."
+  },
+  {
+    "structure": "BST",
+    "pattern": "Search / Insert / Delete",
+    "problem": "Insert into a Binary Search Tree",
+    "sampleInput": "root=[4,2,7,1,3], val=5",
+    "sampleOutput": "[4,2,7,1,3,5]",
+    "description": "Insert a distinct value while preserving smaller-left and larger-right ordering."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Iterators & Queries",
+    "problem": "Convert BST to Greater Tree",
+    "sampleInput": "root=[4,1,6,0,2,5,7,null,null,null,3,null,null,null,8]",
+    "sampleOutput": "[30,36,21,36,35,26,15,null,null,null,33,null,null,null,8]",
+    "description": "Replace each value with its value plus all original values greater than or equal to it."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Iterators & Queries",
+    "problem": "Increasing Order Search Tree",
+    "sampleInput": "root=[5,3,6,2,4,null,8,1,null,null,null,7,9]",
+    "sampleOutput": "[1,null,2,null,3,null,4,null,5,null,6,null,7,null,8,null,9]",
+    "description": "Rewire the BST into an increasing right-only chain."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Iterators & Queries",
+    "problem": "Minimum Distance Between BST Nodes",
+    "sampleInput": "root=[4,2,6,1,3]",
+    "sampleOutput": "1",
+    "description": "Find the smallest difference between values of two distinct nodes."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Iterators & Queries",
+    "problem": "Two Sum IV - Input is a BST",
+    "sampleInput": "root=[5,3,6,2,4,null,7], k=9",
+    "sampleOutput": "true",
+    "description": "Check whether two distinct tree values sum to k."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Iterators & Queries",
+    "problem": "Binary Search Tree Iterator II",
+    "sampleInput": "inorder values=[1,2,3], calls=[next,next,prev,next]",
+    "sampleOutput": "[1,2,1,2]",
+    "description": "Support in-order traversal with next and backward movement among visited values."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Iterators & Queries",
+    "problem": "Closest Binary Search Tree Value",
+    "sampleInput": "root=[4,2,5,1,3], target=3.714286",
+    "sampleOutput": "4",
+    "description": "Return the tree value nearest to the numeric target."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Iterators & Queries",
+    "problem": "Two Sum BSTs",
+    "sampleInput": "root1=[2,1,4], root2=[1,0,3], target=5",
+    "sampleOutput": "true",
+    "description": "Check if a value from each tree sums to the target."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Iterators & Queries",
+    "problem": "All Elements in Two Binary Search Trees",
+    "sampleInput": "root1=[2,1,4], root2=[1,0,3]",
+    "sampleOutput": "[0,1,1,2,3,4]",
+    "description": "Return the values from both BSTs in nondecreasing order."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Iterators & Queries",
+    "problem": "Closest Nodes Queries in a Binary Search Tree",
+    "sampleInput": "root=[6,2,13,1,4,9,15,null,null,null,null,null,null,14], queries=[2,5,16]",
+    "sampleOutput": "[[2,2],[4,6],[15,-1]]",
+    "description": "For each query return the greatest value at most it and the least value at least it, using -1 when absent."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Construction",
+    "problem": "Convert Sorted Array to Binary Search Tree",
+    "sampleInput": "nums=[-10,-3,0,5,9]",
+    "sampleOutput": "[0,-3,9,-10,null,5]",
+    "description": "Build a height-balanced BST from the sorted input values."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Construction",
+    "problem": "Balance a Binary Search Tree",
+    "sampleInput": "root=[1,null,2,null,3,null,4]",
+    "sampleOutput": "[2,1,3,null,null,null,4]",
+    "description": "Rearrange the existing values into a height-balanced BST."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Construction",
+    "problem": "Unique Binary Search Trees",
+    "sampleInput": "n=3",
+    "sampleOutput": "5",
+    "description": "Count structurally distinct BSTs containing values 1 through n."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Construction",
+    "problem": "Unique Binary Search Trees II",
+    "sampleInput": "n=3",
+    "sampleOutput": "5 trees",
+    "description": "Generate all structurally unique BSTs containing values 1 through n."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Construction",
+    "problem": "Largest BST Subtree",
+    "sampleInput": "root=[10,5,15,1,8,null,7]",
+    "sampleOutput": "3",
+    "description": "Return the node count of the largest subtree satisfying strict BST order."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Iterators & Queries",
+    "problem": "Depth of BST Given Insertion Order",
+    "sampleInput": "order=[3,2,1,4]",
+    "sampleOutput": "2",
+    "description": "Build a BST by inserting values in order and return its maximum depth in edges."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "BFS",
+    "problem": "Add One Row to Tree",
+    "sampleInput": "root=[4,2,6,3,1,5], val=1, depth=2",
+    "sampleOutput": "[4,1,1,2,null,null,6,3,1,5]",
+    "description": "Insert a row at the requested depth, placing old subtrees beneath the new nodes."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "BFS",
+    "problem": "Binary Tree Level Order Traversal II",
+    "sampleInput": "root=[3,9,20,null,null,15,7]",
+    "sampleOutput": "[[15,7],[9,20],[3]]",
+    "description": "Return level values from the leaves upward, preserving left-to-right order."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "BFS",
+    "problem": "Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree",
+    "sampleInput": "root=[0,1,0,0,1,0,null,null,1,0,0], arr=[0,1,0,0]",
+    "sampleOutput": "true",
+    "description": "Check whether the array equals the values on a complete root-to-leaf path."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "BFS",
+    "problem": "Cousins in Binary Tree II",
+    "sampleInput": "root=[5,4,9,1,10,null,7]",
+    "sampleOutput": "[0,0,0,7,7,null,11]",
+    "description": "Replace each value with the sum of same-depth nodes having different parents."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "BFS",
+    "problem": "Deepest Leaves Sum",
+    "sampleInput": "root=[1,2,3,4,5,null,6,7,null,null,null,null,8]",
+    "sampleOutput": "15",
+    "description": "Sum the values at the tree's maximum depth."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problem": "Second Minimum Node In a Binary Tree",
+    "sampleInput": "root=[2,2,5,null,null,5,7]",
+    "sampleOutput": "5",
+    "description": "Return the smallest value greater than the root, or -1 if no such value exists."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problem": "Count Complete Tree Nodes",
+    "sampleInput": "root=[1,2,3,4,5,6]",
+    "sampleOutput": "6",
+    "description": "Count nodes in a complete binary tree whose final level is left-packed."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problem": "Count Good Nodes in Binary Tree",
+    "sampleInput": "root=[3,1,4,3,null,1,5]",
+    "sampleOutput": "4",
+    "description": "Count nodes no smaller than any value on their root-to-node path."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problem": "Maximum Difference Between Node and Ancestor",
+    "sampleInput": "root=[8,3,10,1,6,null,14,null,null,4,7,13]",
+    "sampleOutput": "7",
+    "description": "Find the largest absolute difference between an ancestor and descendant value."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problem": "Binary Tree Coloring Game",
+    "sampleInput": "root=[1,2,3,4,5,6,7,8,9,10,11], n=11, x=3",
+    "sampleOutput": "true",
+    "description": "Determine if the second player can choose a node controlling more than half the tree."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problem": "Construct Binary Tree from Inorder and Postorder Traversal",
+    "sampleInput": "inorder=[9,3,15,20,7], postorder=[9,15,7,20,3]",
+    "sampleOutput": "[3,9,20,null,null,15,7]",
+    "description": "Rebuild the unique tree from its inorder and postorder traversals of distinct values."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problem": "Construct Binary Tree from Preorder and Inorder Traversal",
+    "sampleInput": "preorder=[3,9,20,15,7], inorder=[9,3,15,20,7]",
+    "sampleOutput": "[3,9,20,null,null,15,7]",
+    "description": "Reconstruct a tree from preorder and inorder traversals with distinct values."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problem": "Count Nodes Equal to Sum of Descendants",
+    "sampleInput": "root=[10,3,4,2,1]",
+    "sampleOutput": "2",
+    "description": "Count nodes equal to the sum of all their descendants."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problem": "Create Binary Tree From Descriptions",
+    "sampleInput": "descriptions=[[20,15,1],[20,17,0],[15,10,1]]",
+    "sampleOutput": "[20,15,17,10]",
+    "description": "Build and return the tree described by parent, child, and left/right flags."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problem": "Delete Leaves With a Given Value",
+    "sampleInput": "root=[1,2,3,2,null,2,4], target=2",
+    "sampleOutput": "[1,null,3,null,4]",
+    "description": "Remove target-valued leaves, repeating when their parent becomes a matching leaf."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Path Problems",
+    "problem": "Path Sum II",
+    "sampleInput": "root=[5,4,8,11,null,13,4,7,2,null,null,5,1], targetSum=22",
+    "sampleOutput": "[[5,4,11,2],[5,8,4,5]]",
+    "description": "Return every root-to-leaf path whose values sum to the target."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Path Problems",
+    "problem": "Path Sum III",
+    "sampleInput": "root=[10,5,-3,3,2,null,11,3,-2,null,1], targetSum=8",
+    "sampleOutput": "3",
+    "description": "Count downward paths summing to target; paths may begin or end at any node."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Path Problems",
+    "problem": "Sum Root to Leaf Numbers",
+    "sampleInput": "root=[1,2,3]",
+    "sampleOutput": "25",
+    "description": "Treat each root-to-leaf path as a decimal number and sum the numbers."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Path Problems",
+    "problem": "Path Sum IV",
+    "sampleInput": "nums=[113,215,221]",
+    "sampleOutput": "12",
+    "description": "Sum root-to-leaf paths in a tree encoded by depth-position-value triples."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Path Problems",
+    "problem": "Longest Univalue Path",
+    "sampleInput": "root=[5,4,5,1,1,null,5]",
+    "sampleOutput": "2",
+    "description": "Find the longest same-valued path, measured by number of edges."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Diameter / LCA",
+    "problem": "LCA of Deepest Leaves",
+    "sampleInput": "root=[3,5,1,6,2,0,8,null,null,7,4]",
+    "sampleOutput": "[2,7,4]",
+    "description": "Return the lowest common ancestor of every deepest leaf."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Diameter / LCA",
+    "problem": "Smallest Subtree with all the Deepest Nodes",
+    "sampleInput": "root=[3,5,1,6,2,0,8,null,null,7,4]",
+    "sampleOutput": "[2,7,4]",
+    "description": "Return the root of the smallest subtree containing all deepest nodes."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Construction",
+    "problem": "Construct Binary Tree from Preorder and Postorder Traversal",
+    "sampleInput": "preorder=[1,2,4,5,3,6,7], postorder=[4,5,2,6,7,3,1]",
+    "sampleOutput": "[1,2,3,4,5,6,7]",
+    "description": "Build a tree matching both traversals; return any valid answer when more than one is possible."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Construction",
+    "problem": "Construct Binary Tree from String",
+    "sampleInput": "s=\"4(2(3)(1))(6(5))\"",
+    "sampleOutput": "[4,2,6,3,1,5]",
+    "description": "Parse node values and parenthesized left and right subtrees into a binary tree."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree DP",
+    "problem": "House Robber III",
+    "sampleInput": "root=[3,2,3,null,3,null,1]",
+    "sampleOutput": "7",
+    "description": "Maximize selected node values without selecting both a node and its direct child."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree DP",
+    "problem": "All Possible Full Binary Trees",
+    "sampleInput": "n=7",
+    "sampleOutput": "5 trees",
+    "description": "Return all distinct full binary-tree shapes with n nodes, each node having zero or two children."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree DP",
+    "problem": "Binary Tree Longest Consecutive Sequence",
+    "sampleInput": "root=[1,null,3,2,4,null,null,null,5]",
+    "sampleOutput": "3",
+    "description": "Find the longest parent-child chain increasing by one at every step."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree DP",
+    "problem": "Binary Tree Longest Consecutive Sequence II",
+    "sampleInput": "root=[2,1,3]",
+    "sampleOutput": "3",
+    "description": "Find the longest parent-connected path increasing and then decreasing by one per edge."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree DP",
+    "problem": "Count Nodes With the Highest Score",
+    "sampleInput": "parents=[-1,2,0,2,0]",
+    "sampleOutput": "3",
+    "description": "Remove each node in turn and count those whose remaining component-size product is maximal."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree DP",
+    "problem": "Count Univalue Subtrees",
+    "sampleInput": "root=[5,1,5,5,5,null,5]",
+    "sampleOutput": "4",
+    "description": "Count subtrees whose nodes all have the same value."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Serialization / Views",
+    "problem": "Vertical Order Traversal",
+    "sampleInput": "root=[3,9,20,null,null,15,7]",
+    "sampleOutput": "[[9],[3,15],[20],[7]]",
+    "description": "Group nodes by column, sorting by row and then value when positions coincide."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Serialization / Views",
+    "problem": "Binary Tree Vertical Order Traversal",
+    "sampleInput": "root=[3,9,20,null,null,15,7]",
+    "sampleOutput": "[[9],[3,15],[20],[7]]",
+    "description": "List columns left-to-right and keep breadth-first order within each column."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Serialization / Views",
+    "problem": "Serialize and Deserialize Binary Tree",
+    "sampleInput": "root=[1,2,3,null,null,4,5]",
+    "sampleOutput": "decode(encode(root))=[1,2,3,null,null,4,5]",
+    "description": "Design an encoding and decoder that preserve tree values and null-child structure."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Serialization / Views",
+    "problem": "Boundary of Binary Tree",
+    "sampleInput": "root=[1,null,2,3,4]",
+    "sampleOutput": "[1,3,4,2]",
+    "description": "Return root, left boundary, leaves left-to-right, and reversed right boundary without duplicates."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Serialization / Views",
+    "problem": "Find Duplicate Subtrees",
+    "sampleInput": "root=[1,2,3,4,null,2,4,null,null,4]",
+    "sampleOutput": "duplicate roots=[2,4]",
+    "description": "Return one root for each repeated subtree shape and value combination."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Recursion Basics",
+    "problem": "Sum of Left Leaves",
+    "sampleInput": "root=[3,9,20,null,null,15,7]",
+    "sampleOutput": "24",
+    "description": "Sum values of leaves that are left children."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Recursion Basics",
+    "problem": "Merge Two Binary Trees",
+    "sampleInput": "root1=[1,3,2,5], root2=[2,1,3,null,4,null,7]",
+    "sampleOutput": "[3,4,5,5,4,null,7]",
+    "description": "Add overlapping node values and retain branches present in just one input."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Recursion Basics",
+    "problem": "Leaf-Similar Trees",
+    "sampleInput": "root1=[3,5,1,6,2,9,8,null,null,7,4], root2=[3,5,1,6,7,4,2,null,null,null,null,null,null,9,8]",
+    "sampleOutput": "true",
+    "description": "Compare the left-to-right sequences of leaf values."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Recursion Basics",
+    "problem": "Univalued Binary Tree",
+    "sampleInput": "root=[1,1,1,1,1,null,1]",
+    "sampleOutput": "true",
+    "description": "Check whether every node stores the same value."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Recursion Basics",
+    "problem": "Cousins in Binary Tree",
+    "sampleInput": "root=[1,2,3,4], x=4, y=3",
+    "sampleOutput": "false",
+    "description": "Check whether two node values have equal depth but different parents."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Recursion Basics",
+    "problem": "Binary Tree Tilt",
+    "sampleInput": "root=[1,2,3]",
+    "sampleOutput": "1",
+    "description": "Sum the absolute left-subtree and right-subtree sum differences over all nodes."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Recursion Basics",
+    "problem": "Maximum Depth of N-ary Tree",
+    "sampleInput": "root=[1,null,3,2,4,null,5,6]",
+    "sampleOutput": "3",
+    "description": "Return the greatest number of nodes on a root-to-leaf path in an N-ary tree."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Recursion Basics",
+    "problem": "N-ary Tree Level Order Traversal",
+    "sampleInput": "root=[1,null,3,2,4,null,5,6]",
+    "sampleOutput": "[[1],[3,2,4],[5,6]]",
+    "description": "Return values by depth, preserving the given order of each node's children."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Views & Pointers",
+    "problem": "Populating Next Right Pointers in Each Node II",
+    "sampleInput": "root=[1,2,3,4,5,null,7]",
+    "sampleOutput": "[1,#,2,3,#,4,5,7,#]",
+    "description": "Connect each node to the next node at its depth in a tree that may be incomplete."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Views & Pointers",
+    "problem": "Amount of Time for Binary Tree to Be Infected",
+    "sampleInput": "root=[1,5,3,null,4,10,6,9,2], start=3",
+    "sampleOutput": "4",
+    "description": "Return the minutes needed for infection to reach every node from the start node."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Views & Pointers",
+    "problem": "All Nodes Distance K in Binary Tree",
+    "sampleInput": "root=[3,5,1,6,2,0,8,null,null,7,4], target=5, k=2",
+    "sampleOutput": "[1,4,7]",
+    "description": "Return values exactly k edges from the target node."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Construction & Variations",
+    "problem": "Maximum Binary Tree",
+    "sampleInput": "nums=[3,2,1,6,0,5]",
+    "sampleOutput": "[6,3,5,null,2,0,null,null,1]",
+    "description": "Recursively use each range's maximum as root and split remaining values around it."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Construction & Variations",
+    "problem": "Construct String from Binary Tree",
+    "sampleInput": "root=[1,2,3,4]",
+    "sampleOutput": "1(2(4))(3)",
+    "description": "Encode node values with parentheses while omitting unnecessary empty-child pairs."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Construction & Variations",
+    "problem": "Binary Tree Pruning",
+    "sampleInput": "root=[1,null,0,0,1]",
+    "sampleOutput": "[1,null,0,null,1]",
+    "description": "Remove every subtree that contains no node valued one."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Construction & Variations",
+    "problem": "Delete Nodes And Return Forest",
+    "sampleInput": "root=[1,2,3,4,5,6,7], to_delete=[3,5]",
+    "sampleOutput": "[[1,2,null,4],[6],[7]]",
+    "description": "Delete the requested values and return roots of all resulting trees."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Hard Trees",
+    "problem": "Longest Zigzag Path in a Binary Tree",
+    "sampleInput": "root=[1,null,1,1,1,null,null,1,1,null,1]",
+    "sampleOutput": "3",
+    "description": "Find the longest path whose edges alternate left and right."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Hard Trees",
+    "problem": "Distribute Coins in Binary Tree",
+    "sampleInput": "root=[3,0,0]",
+    "sampleOutput": "2",
+    "description": "Find the minimum edge moves to leave one coin at each node, moving one coin per step."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Hard Trees",
+    "problem": "Maximum Sum BST in Binary Tree",
+    "sampleInput": "root=[1,4,3,2,4,2,5,null,null,null,null,null,null,4,6]",
+    "sampleOutput": "20",
+    "description": "Return the greatest node-value sum among all subtrees satisfying strict BST order."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Hard Trees",
+    "problem": "Maximum Width of Binary Tree",
+    "sampleInput": "root=[1,3,2,5,3,null,9]",
+    "sampleOutput": "4",
+    "description": "Find the largest level width including gaps between its outermost non-null nodes."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Top K Frequent Words",
+    "sampleInput": "words=[\"i\",\"love\",\"leetcode\",\"i\",\"love\",\"coding\"], k=2",
+    "sampleOutput": "[\"i\",\"love\"]",
+    "description": "Return the k most frequent words, breaking frequency ties lexicographically."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Two Heaps",
+    "problem": "Sliding Window Median",
+    "sampleInput": "nums=[1,3,-1,-3,5,3,6,7], k=3",
+    "sampleOutput": "[1,-1,-1,3,5,6]",
+    "description": "Return each window median, averaging the middle pair when the window size is even."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Merge K / Scheduling",
+    "problem": "Reorganize String",
+    "sampleInput": "s=\"aab\"",
+    "sampleOutput": "aba",
+    "description": "Rearrange characters so equal letters are never adjacent, or return empty if impossible."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Merge K / Scheduling",
+    "problem": "Meeting Rooms III",
+    "sampleInput": "n=2, meetings=[[0,10],[1,5],[2,7],[3,4]]",
+    "sampleOutput": "0",
+    "description": "Assign each meeting to the lowest-index free room, delaying it if needed, and return the most-used room."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Merge K / Scheduling",
+    "problem": "Single-Threaded CPU",
+    "sampleInput": "tasks=[[1,2],[2,4],[3,2],[4,1]]",
+    "sampleOutput": "[0,2,3,1]",
+    "description": "Schedule available tasks by shortest processing time, breaking ties by original index."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Merge K / Scheduling",
+    "problem": "Smallest Range Covering Elements from K Lists",
+    "sampleInput": "nums=[[4,10,15,24,26],[0,9,12,20],[5,18,22,30]]",
+    "sampleOutput": "[20,24]",
+    "description": "Find the narrowest interval containing at least one element from each sorted list."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Heap Basics",
+    "problem": "Relative Ranks",
+    "sampleInput": "score=[5,4,3,2,1]",
+    "sampleOutput": "[\"Gold Medal\",\"Silver Medal\",\"Bronze Medal\",\"4\",\"5\"]",
+    "description": "Rank scores descending, using medals for the first three and numeric ranks afterward."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Heap Basics",
+    "problem": "Maximum Product of Two Elements in an Array",
+    "sampleInput": "nums=[3,4,5,2]",
+    "sampleOutput": "12",
+    "description": "Maximize the product of two distinct values after subtracting one from each."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Heap Basics",
+    "problem": "Sort an Array",
+    "sampleInput": "nums=[5,2,3,1]",
+    "sampleOutput": "[1,2,3,5]",
+    "description": "Return all input integers in nondecreasing order."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Heap Basics",
+    "problem": "Take Gifts From the Richest Pile",
+    "sampleInput": "gifts=[25,64,9,4,100], k=4",
+    "sampleOutput": "29",
+    "description": "Repeat k times: replace a largest pile by its integer square root, then sum remaining gifts."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Frequency & Greedy",
+    "problem": "Least Number of Unique Integers after K Removals",
+    "sampleInput": "arr=[5,5,4], k=1",
+    "sampleOutput": "1",
+    "description": "Remove k elements to minimize the number of distinct remaining values."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Frequency & Greedy",
+    "problem": "Furthest Building You Can Reach",
+    "sampleInput": "heights=[4,2,7,6,9,14,12], bricks=5, ladders=1",
+    "sampleOutput": "4",
+    "description": "Use bricks or ladders for climbs and return the furthest reachable building."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Kth in Structures",
+    "problem": "Ugly Number II",
+    "sampleInput": "n=10",
+    "sampleOutput": "12",
+    "description": "Return the nth positive integer whose prime factors are limited to 2, 3, and 5."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Kth in Structures",
+    "problem": "Find K Closest Elements",
+    "sampleInput": "arr=[1,2,3,4,5], k=4, x=3",
+    "sampleOutput": "[1,2,3,4]",
+    "description": "Return the k values closest to x, preferring smaller values on ties, in sorted order."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Kth in Structures",
+    "problem": "Kth Smallest Element in a Sorted Matrix",
+    "sampleInput": "matrix=[[1,5,9],[10,11,13],[12,13,15]], k=8",
+    "sampleOutput": "13",
+    "description": "Return the kth smallest value in a row- and column-sorted matrix."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Hard Heap",
+    "problem": "Process Tasks Using Servers",
+    "sampleInput": "servers=[3,3,2], tasks=[1,2,3,2,1,2]",
+    "sampleOutput": "[2,2,0,2,1,2]",
+    "description": "Assign tasks to available servers by lowest weight then index, waiting when none are free."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Hard Heap",
+    "problem": "Course Schedule III",
+    "sampleInput": "courses=[[100,200],[200,1300],[1000,1250],[2000,3200]]",
+    "sampleOutput": "3",
+    "description": "Take as many courses as possible while each finishes no later than its deadline."
+  }
+]

@@ -1,0 +1,1258 @@
+[
+  {
+    "structure": "String",
+    "pattern": "Frequency Counting",
+    "problem": "Minimum Number of Steps to Make Two Strings Anagram II",
+    "sampleInput": "s=\"leetcode\", t=\"coats\"",
+    "sampleOutput": "7",
+    "description": "Add characters to either string until their character counts match; return the fewest additions."
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problem": "Palindromic Substrings",
+    "sampleInput": "s=\"aaa\"",
+    "sampleOutput": "6",
+    "description": "Count every nonempty substring that is a palindrome."
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problem": "Valid Palindrome III",
+    "sampleInput": "s=\"abcdeca\", k=2",
+    "sampleOutput": "true",
+    "description": "Check whether at most k deletions can leave a palindrome."
+  },
+  {
+    "structure": "String",
+    "pattern": "Sliding Window",
+    "problem": "Find the K-Beauty of a Number",
+    "sampleInput": "num=240, k=2",
+    "sampleOutput": "2",
+    "description": "Count nonzero length-k digit substrings that divide num."
+  },
+  {
+    "structure": "String",
+    "pattern": "Sliding Window",
+    "problem": "Longest Substring with At Most Two Distinct Characters",
+    "sampleInput": "s=\"eceba\"",
+    "sampleOutput": "3",
+    "description": "Return the longest substring length with at most two distinct characters."
+  },
+  {
+    "structure": "String",
+    "pattern": "Sliding Window",
+    "problem": "Get Equal Substrings Within Budget",
+    "sampleInput": "s=\"abcd\", t=\"bcdf\", maxCost=3",
+    "sampleOutput": "3",
+    "description": "Find the longest window whose character-conversion costs sum to at most maxCost."
+  },
+  {
+    "structure": "String",
+    "pattern": "String Matching",
+    "problem": "Longest Duplicate Substring",
+    "sampleInput": "s=\"banana\"",
+    "sampleOutput": "\"ana\"",
+    "description": "Return any longest substring occurring at least twice."
+  },
+  {
+    "structure": "String",
+    "pattern": "String Matching",
+    "problem": "Shortest Palindrome",
+    "sampleInput": "s=\"aacecaaa\"",
+    "sampleOutput": "\"aaacecaaa\"",
+    "description": "Add the fewest characters to the front to make the string a palindrome."
+  },
+  {
+    "structure": "String",
+    "pattern": "Stack-based",
+    "problem": "Basic Calculator II",
+    "sampleInput": "s=\"3+2*2\"",
+    "sampleOutput": "7",
+    "description": "Evaluate an expression with addition, subtraction, multiplication, division, and standard precedence."
+  },
+  {
+    "structure": "String",
+    "pattern": "Stack-based",
+    "problem": "Minimum Remove to Make Valid Parentheses",
+    "sampleInput": "s=\"lee(t(c)o)de)\"",
+    "sampleOutput": "\"lee(t(c)o)de\"",
+    "description": "Remove the fewest parentheses so all remaining parentheses are balanced."
+  },
+  {
+    "structure": "String",
+    "pattern": "Stack-based",
+    "problem": "Score of Parentheses",
+    "sampleInput": "s=\"(()(()))\"",
+    "sampleOutput": "6",
+    "description": "Score parentheses using ()=1, concatenation=sum, and nesting=double."
+  },
+  {
+    "structure": "String",
+    "pattern": "KMP / Z / Rabin-Karp",
+    "problem": "Repeat Substring Pattern",
+    "sampleInput": "s=\"abab\"",
+    "sampleOutput": "true",
+    "description": "Check whether the string is repetitions of a shorter nonempty string."
+  },
+  {
+    "structure": "String",
+    "pattern": "KMP / Z / Rabin-Karp",
+    "problem": "Counting Words With a Given Prefix",
+    "sampleInput": "words=[\"pay\",\"attention\",\"practice\",\"attend\"], pref=\"at\"",
+    "sampleOutput": "2",
+    "description": "Count words that start with the given prefix."
+  },
+  {
+    "structure": "String",
+    "pattern": "KMP / Z / Rabin-Karp",
+    "problem": "Distinct Echo Substrings",
+    "sampleInput": "text=\"abcabcabc\"",
+    "sampleOutput": "3",
+    "description": "Count distinct substrings formed by two identical consecutive halves."
+  },
+  {
+    "structure": "String",
+    "pattern": "KMP / Z / Rabin-Karp",
+    "problem": "Longest Happy Prefix",
+    "sampleInput": "s=\"level\"",
+    "sampleOutput": "\"l\"",
+    "description": "Return the longest proper prefix that is also a suffix."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Check Balanced String",
+    "sampleInput": "num=\"1232\"",
+    "sampleOutput": "true",
+    "description": "For an even-length digit string, compare sums at even and odd indices."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Check if a String Is an Acronym of Words",
+    "sampleInput": "words=[\"alice\",\"bob\",\"charlie\"], s=\"abc\"",
+    "sampleOutput": "true",
+    "description": "Check whether the word initials form s in order."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Check if All A's Appears Before All B's",
+    "sampleInput": "s=\"aaabbb\"",
+    "sampleOutput": "true",
+    "description": "Check that no 'a' appears after a 'b'."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Check If Digits Are Equal in String After Operations I",
+    "sampleInput": "s=\"1234\"",
+    "sampleOutput": "false",
+    "description": "Repeatedly replace adjacent digits with their sum modulo ten; compare the final two digits."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Check if String Is Decomposable Into Value-Equal Substrings",
+    "sampleInput": "s=\"00011222\"",
+    "sampleOutput": "true",
+    "description": "Check whether each equal-character run splits into groups of two or three with exactly one pair."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Check if Strings Can be Made Equal With Operations I",
+    "sampleInput": "s1=\"abcd\", s2=\"cdab\"",
+    "sampleOutput": "true",
+    "description": "Check if swaps between positions of equal parity can transform one string into the other."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Check If Two String Arrays are Equivalent",
+    "sampleInput": "word1=[\"ab\",\"c\"], word2=[\"a\",\"bc\"]",
+    "sampleOutput": "true",
+    "description": "Check whether concatenating each list yields identical text."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Check if Word Equals Summation of Two Words",
+    "sampleInput": "firstWord=\"acb\", secondWord=\"cba\", targetWord=\"cdb\"",
+    "sampleOutput": "true",
+    "description": "Map letters a-z to 0-25 and check whether the first two word-values sum to the target."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Convert Date to Binary",
+    "sampleInput": "date=\"2080-02-29\"",
+    "sampleOutput": "\"100000100000-10-11101\"",
+    "description": "Convert the year, month, and day separately to binary without leading zeroes."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Count Days Spent Together",
+    "sampleInput": "arriveAlice=\"08-15\", leaveAlice=\"08-18\", arriveBob=\"08-16\", leaveBob=\"08-19\"",
+    "sampleOutput": "3",
+    "description": "Count inclusive calendar days shared by both date intervals."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Count Items Matching a Rule",
+    "sampleInput": "items=[[\"phone\",\"blue\",\"pixel\"],[\"computer\",\"silver\",\"lenovo\"],[\"phone\",\"gold\",\"iphone\"]], ruleKey=\"color\", ruleValue=\"silver\"",
+    "sampleOutput": "1",
+    "description": "Count item records whose selected type, color, or name equals the rule value."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Count Substrings with Only One Distinct Letter",
+    "sampleInput": "s=\"aaaba\"",
+    "sampleOutput": "8",
+    "description": "Count nonempty substrings made of repetitions of one character."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Decrypt String from Alphabet to Integer Mapping",
+    "sampleInput": "s=\"10#11#12\"",
+    "sampleOutput": "\"jkab\"",
+    "description": "Decode 1-9 as a-i and two-digit values followed by # as j-z."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Delete Characters to Make Fancy String",
+    "sampleInput": "s=\"leeetcode\"",
+    "sampleOutput": "\"leetcode\"",
+    "description": "Remove characters so no character occurs more than twice consecutively."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Determine Color of a Chessboard Square",
+    "sampleInput": "coordinates=\"a1\"",
+    "sampleOutput": "false",
+    "description": "Return whether the square at the given file and rank is dark."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Determine if Two Events Have Conflict",
+    "sampleInput": "event1=[\"01:15\",\"02:00\"], event2=[\"02:00\",\"03:00\"]",
+    "sampleOutput": "true",
+    "description": "Check whether two closed time intervals overlap, including at an endpoint."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Divide a String Into Groups of Size k",
+    "sampleInput": "s=\"abcdefghi\", k=3, fill=\"x\"",
+    "sampleOutput": "[\"abc\",\"def\",\"ghi\"]",
+    "description": "Split into consecutive groups of k characters, padding only a short final group."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Faulty Keyboard",
+    "sampleInput": "s=\"string\"",
+    "sampleOutput": "\"rtsng\"",
+    "description": "Process characters left to right, reversing the accumulated text whenever 'i' is typed."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Final Value of Variable After Performing Operations",
+    "sampleInput": "operations=[\"--X\",\"X++\",\"X++\"]",
+    "sampleOutput": "1",
+    "description": "Start X at zero, apply each increment or decrement, and return its final value."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Find Maximum Number of String Pairs",
+    "sampleInput": "words=[\"cd\",\"ac\",\"dc\",\"ca\",\"zz\"]",
+    "sampleOutput": "2",
+    "description": "Count disjoint pairs of two-character words that are reverses of one another."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Find Most Frequent Vowel and Consonant",
+    "sampleInput": "s=\"successes\"",
+    "sampleOutput": "6",
+    "description": "Add the maximum frequency of any vowel to that of any consonant."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Find Resultant Array After Removing Anagrams",
+    "sampleInput": "words=[\"abba\",\"baba\",\"bbaa\",\"cd\",\"cd\"]",
+    "sampleOutput": "[\"abba\",\"cd\"]",
+    "description": "Keep the first word and discard later adjacent anagrams of the last word retained."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Find Special Substring of Length K",
+    "sampleInput": "s=\"aaabaaa\", k=3",
+    "sampleOutput": "true",
+    "description": "Check for a length-k uniform substring that cannot extend to an adjacent same character."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Find the Encrypted String",
+    "sampleInput": "s=\"dart\", k=3",
+    "sampleOutput": "\"tdar\"",
+    "description": "Replace each character with the character k places later, wrapping around."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Find the Longest Balanced Substring of a Binary String",
+    "sampleInput": "s=\"01000111\"",
+    "sampleOutput": "6",
+    "description": "Return the longest substring with equal consecutive zeroes followed by ones."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Find the Original Typed String I",
+    "sampleInput": "word=\"abbcccc\"",
+    "sampleOutput": "5",
+    "description": "Count possible originals if one run may have been extended by a long key press, including the unchanged word."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Flip Game",
+    "sampleInput": "currentState=\"++++\"",
+    "sampleOutput": "[\"--++\",\"+--+\",\"++--\"]",
+    "description": "List states made by replacing one adjacent pair of plus signs with minus signs."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Generate a String With Characters That Have Odd Counts",
+    "sampleInput": "n=4",
+    "sampleOutput": "\"aaab\"",
+    "description": "Construct a length-n string where each character used occurs an odd number of times."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Multiply Strings",
+    "sampleInput": "num1=\"123\", num2=\"456\"",
+    "sampleOutput": "\"56088\"",
+    "description": "Multiply nonnegative decimal integers given as strings without parsing them as machine integers."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "String to Integer (atoi)",
+    "sampleInput": "s=\"   -042\"",
+    "sampleOutput": "-42",
+    "description": "Parse optional whitespace and sign followed by digits, stopping at other characters and clamping to 32-bit bounds."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Count and Say",
+    "sampleInput": "n=4",
+    "sampleOutput": "\"1211\"",
+    "description": "Generate the nth sequence term by describing each run of digits in the previous term."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Zigzag Conversion",
+    "sampleInput": "s=\"PAYPALISHIRING\", numRows=3",
+    "sampleOutput": "\"PAHNAPLSIIGYIR\"",
+    "description": "Arrange characters down and diagonally across the requested rows, then read row by row."
+  },
+  {
+    "structure": "String",
+    "pattern": "Subsequence & Palindromes",
+    "problem": "Is Subsequence",
+    "sampleInput": "s=\"abc\", t=\"ahbgdc\"",
+    "sampleOutput": "true",
+    "description": "Check whether s appears in t in order after deleting zero or more characters."
+  },
+  {
+    "structure": "String",
+    "pattern": "Subsequence & Palindromes",
+    "problem": "Longest Palindromic Subsequence",
+    "sampleInput": "s=\"bbbab\"",
+    "sampleOutput": "4",
+    "description": "Return the length of the longest subsequence that reads the same both directions."
+  },
+  {
+    "structure": "String",
+    "pattern": "Subsequence & Palindromes",
+    "problem": "Longest Common Subsequence",
+    "sampleInput": "text1=\"abcde\", text2=\"ace\"",
+    "sampleOutput": "3",
+    "description": "Return the maximum length of a sequence occurring in both strings in order."
+  },
+  {
+    "structure": "String",
+    "pattern": "Subsequence & Palindromes",
+    "problem": "Minimum Insertion Steps to Make a String Palindrome",
+    "sampleInput": "s=\"mbadm\"",
+    "sampleOutput": "2",
+    "description": "Find the minimum number of character insertions needed to make s a palindrome."
+  },
+  {
+    "structure": "String",
+    "pattern": "Subsequence & Palindromes",
+    "problem": "Shortest Common Supersequence",
+    "sampleInput": "str1=\"abac\", str2=\"cab\"",
+    "sampleOutput": "\"cabac\"",
+    "description": "Return a shortest string containing both inputs as subsequences."
+  },
+  {
+    "structure": "String",
+    "pattern": "Window Variants",
+    "problem": "Longest Repeating Substring",
+    "sampleInput": "s=\"abbaba\"",
+    "sampleOutput": "2",
+    "description": "Return the longest substring length that appears at least twice, including overlaps."
+  },
+  {
+    "structure": "String",
+    "pattern": "Window Variants",
+    "problem": "Count Binary Substrings",
+    "sampleInput": "s=\"00110011\"",
+    "sampleOutput": "6",
+    "description": "Count substrings with equal consecutive runs of zeroes and ones."
+  },
+  {
+    "structure": "String",
+    "pattern": "Greedy & Construction",
+    "problem": "Make The String Great",
+    "sampleInput": "s=\"leEeetcode\"",
+    "sampleOutput": "\"leetcode\"",
+    "description": "Remove adjacent same-letter characters with opposite case until none remain."
+  },
+  {
+    "structure": "String",
+    "pattern": "Greedy & Construction",
+    "problem": "Remove Outermost Parentheses",
+    "sampleInput": "s=\"(()())(())\"",
+    "sampleOutput": "\"()()()\"",
+    "description": "Remove the outermost parenthesis pair from each primitive balanced component."
+  },
+  {
+    "structure": "String",
+    "pattern": "Greedy & Construction",
+    "problem": "Reorganize String",
+    "sampleInput": "s=\"aab\"",
+    "sampleOutput": "\"aba\"",
+    "description": "Rearrange characters so equal characters are never adjacent, or return empty if impossible."
+  },
+  {
+    "structure": "String",
+    "pattern": "Advanced Strings",
+    "problem": "Unique Length-3 Palindromic Subsequences",
+    "sampleInput": "s=\"aabca\"",
+    "sampleOutput": "3",
+    "description": "Count distinct palindromic subsequences of length three."
+  },
+  {
+    "structure": "String",
+    "pattern": "Advanced Strings",
+    "problem": "Distinct Subsequences",
+    "sampleInput": "s=\"rabbbit\", t=\"rabbit\"",
+    "sampleOutput": "3",
+    "description": "Count index selections from s that spell t while preserving order."
+  },
+  {
+    "structure": "String",
+    "pattern": "Advanced Strings",
+    "problem": "Interleaving String",
+    "sampleInput": "s1=\"aabcc\", s2=\"dbbca\", s3=\"aadbbcbcac\"",
+    "sampleOutput": "true",
+    "description": "Check whether s3 interleaves all characters of s1 and s2 while preserving their individual orders."
+  },
+  {
+    "structure": "String",
+    "pattern": "Window Variants",
+    "problem": "Minimum Window Subsequence",
+    "sampleInput": "s=\"abcdebdde\", t=\"bde\"",
+    "sampleOutput": "\"bcde\"",
+    "description": "Return the shortest substring of s containing t as a subsequence, breaking ties by earliest start."
+  },
+  {
+    "structure": "String",
+    "pattern": "Window Variants",
+    "problem": "Substring with Concatenation of All Words",
+    "sampleInput": "s=\"barfoothefoobarman\", words=[\"foo\",\"bar\"]",
+    "sampleOutput": "[0,9]",
+    "description": "Find indices starting a concatenation that contains every equal-length word exactly once."
+  },
+  {
+    "structure": "String",
+    "pattern": "Advanced Strings",
+    "problem": "Wildcard Matching",
+    "sampleInput": "s=\"adceb\", p=\"*a*b\"",
+    "sampleOutput": "true",
+    "description": "Match the whole string where ? matches one character and * any sequence."
+  },
+  {
+    "structure": "String",
+    "pattern": "Advanced Strings",
+    "problem": "Regular Expression Matching",
+    "sampleInput": "s=\"aab\", p=\"c*a*b\"",
+    "sampleOutput": "true",
+    "description": "Match the whole string where . matches one character and * repeats the preceding pattern item."
+  },
+  {
+    "structure": "String",
+    "pattern": "Advanced Strings",
+    "problem": "Count Different Palindromic Subsequences",
+    "sampleInput": "s=\"bccb\"",
+    "sampleOutput": "6",
+    "description": "Count distinct nonempty subsequences of s that are palindromes."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Available Captures for Rook",
+    "sampleInput": "board=[[\".\",\".\",\".\",\".\",\".\",\".\",\".\",\".\"],[\".\",\".\",\".\",\"p\",\".\",\".\",\".\",\".\"],[\".\",\".\",\".\",\"R\",\".\",\"p\",\".\",\"p\"],[\".\",\".\",\".\",\".\",\".\",\".\",\".\",\".\"],[\".\",\".\",\".\",\".\",\".\",\".\",\".\",\".\"],[\".\",\".\",\".\",\"p\",\".\",\".\",\".\",\".\"],[\".\",\".\",\".\",\".\",\".\",\".\",\".\",\".\"],[\".\",\".\",\".\",\".\",\".\",\".\",\".\",\".\"]]",
+    "sampleOutput": "3",
+    "description": "Count pawns reachable in a rook direction before the first piece blocks each ray."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Find Champion I",
+    "sampleInput": "grid=[[0,1],[0,0]]",
+    "sampleOutput": "0",
+    "description": "Return the player that defeats every other player according to the tournament matrix."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Find the Width of Columns of a Grid",
+    "sampleInput": "grid=[[1],[22],[333]]",
+    "sampleOutput": "[1,2,3]",
+    "description": "For each column, report the character width of its largest displayed value."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Find Winner on a Tic Tac Toe Game",
+    "sampleInput": "moves=[[0,0],[2,0],[1,1],[2,1],[2,2]]",
+    "sampleOutput": "\"A\"",
+    "description": "Determine whether the alternating moves produce a winner, a draw, or a pending game."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Make a Square with the Same Color",
+    "sampleInput": "grid=[[\"B\",\"W\",\"B\"],[\"B\",\"W\",\"W\"],[\"B\",\"W\",\"B\"]]",
+    "sampleOutput": "true",
+    "description": "Check whether any 2-by-2 square has at least three cells of one color."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Matrix Cells in Distance Order",
+    "sampleInput": "rows=1, cols=4, rCenter=0, cCenter=0",
+    "sampleOutput": "[[0,0],[0,1],[0,2],[0,3]]",
+    "description": "Return all cell coordinates in nondecreasing Manhattan distance from the center."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Matrix Similarity After Cyclic Shifts",
+    "sampleInput": "mat=[[1,2],[2,1]], k=2",
+    "sampleOutput": "true",
+    "description": "Check whether shifting even rows left and odd rows right by k positions leaves the matrix unchanged."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Prime In Diagonal",
+    "sampleInput": "nums=[[1,2,3],[5,6,7],[9,10,11]]",
+    "sampleOutput": "11",
+    "description": "Return the largest prime found on either main diagonal, or zero if none exists."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Matrix Search",
+    "problem": "Kth Smallest Element in a Sorted Matrix",
+    "sampleInput": "matrix=[[1,5,9],[10,11,13],[12,13,15]], k=8",
+    "sampleOutput": "13",
+    "description": "Return the kth smallest value in a square matrix sorted by rows and columns."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Matrix Search",
+    "problem": "Find a Peak Element II",
+    "sampleInput": "mat=[[1,4],[3,2]]",
+    "sampleOutput": "[0,1]",
+    "description": "Return coordinates of a cell strictly larger than its existing horizontal and vertical neighbors."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "2D Prefix Sum",
+    "problem": "Range Sum Query 2D",
+    "sampleInput": "matrix=[[3,0,1,4,2],[5,6,3,2,1],[1,2,0,1,5],[4,1,0,1,7],[1,0,3,0,5]], sumRegion(2,1,4,3)",
+    "sampleOutput": "8",
+    "description": "Support inclusive rectangular region-sum queries over the matrix."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "2D Prefix Sum",
+    "problem": "Maximal Square",
+    "sampleInput": "matrix=[[\"1\",\"0\",\"1\",\"0\",\"0\"],[\"1\",\"0\",\"1\",\"1\",\"1\"],[\"1\",\"1\",\"1\",\"1\",\"1\"],[\"1\",\"0\",\"0\",\"1\",\"0\"]]",
+    "sampleOutput": "4",
+    "description": "Return the area of the largest all-ones square in the binary matrix."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Hard Matrix",
+    "problem": "Number of Submatrices That Sum to Target",
+    "sampleInput": "matrix=[[0,1,0],[1,1,1],[0,1,0]], target=0",
+    "sampleOutput": "4",
+    "description": "Count rectangular submatrices whose entries sum to the target."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Islands & Regions",
+    "problem": "Surrounded Regions",
+    "sampleInput": "board=[[\"X\",\"X\",\"X\",\"X\"],[\"X\",\"O\",\"O\",\"X\"],[\"X\",\"X\",\"O\",\"X\"],[\"X\",\"O\",\"X\",\"X\"]]",
+    "sampleOutput": "[[\"X\",\"X\",\"X\",\"X\"],[\"X\",\"X\",\"X\",\"X\"],[\"X\",\"X\",\"X\",\"X\"],[\"X\",\"O\",\"X\",\"X\"]]",
+    "description": "Flip each O-region that is not connected to the board boundary into X."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Backtracking on Grid",
+    "problem": "Word Search",
+    "sampleInput": "board=[[\"A\",\"B\",\"C\",\"E\"],[\"S\",\"F\",\"C\",\"S\"],[\"A\",\"D\",\"E\",\"E\"]], word=\"ABCCED\"",
+    "sampleOutput": "true",
+    "description": "Check whether the word follows adjacent horizontal or vertical cells without reusing a cell."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Backtracking on Grid",
+    "problem": "Path with Maximum Gold",
+    "sampleInput": "grid=[[0,6,0],[5,8,7],[0,9,0]]",
+    "sampleOutput": "24",
+    "description": "Find the maximum gold collectable on a path of positive cells without visiting any cell twice."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Backtracking on Grid",
+    "problem": "Unique Paths III",
+    "sampleInput": "grid=[[1,0,0,0],[0,0,0,0],[0,0,2,-1]]",
+    "sampleOutput": "2",
+    "description": "Count start-to-end paths that visit every non-obstacle cell exactly once."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid DP / Shortest Path",
+    "problem": "Unique Paths",
+    "sampleInput": "m=3, n=7",
+    "sampleOutput": "28",
+    "description": "Count paths across an m-by-n grid using only right and down moves."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid DP / Shortest Path",
+    "problem": "Minimum Path Sum",
+    "sampleInput": "grid=[[1,3,1],[1,5,1],[4,2,1]]",
+    "sampleOutput": "7",
+    "description": "Find the smallest path sum from top-left to bottom-right using right/down steps."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid DP / Shortest Path",
+    "problem": "Shortest Path in Binary Matrix",
+    "sampleInput": "grid=[[0,1],[1,0]]",
+    "sampleOutput": "2",
+    "description": "Return the shortest clear path from top-left to bottom-right using all eight neighboring directions."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid DP / Shortest Path",
+    "problem": "Unique Paths II",
+    "sampleInput": "obstacleGrid=[[0,0,0],[0,1,0],[0,0,0]]",
+    "sampleOutput": "2",
+    "description": "Count right-and-down paths through the grid while avoiding blocked cells."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid DP / Shortest Path",
+    "problem": "Minimum Falling Path Sum",
+    "sampleInput": "matrix=[[2,1,3],[6,5,4],[7,8,9]]",
+    "sampleOutput": "13",
+    "description": "Find the least sum from the top row to the bottom, moving at most one column per row."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid DP / Shortest Path",
+    "problem": "Number of Increasing Paths in a Grid",
+    "sampleInput": "grid=[[1,1],[3,4]]",
+    "sampleOutput": "8",
+    "description": "Count nonempty paths of strictly increasing values using orthogonal moves."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid DP / Shortest Path",
+    "problem": "Maximal Rectangle",
+    "sampleInput": "matrix=[[\"1\",\"0\",\"1\",\"0\",\"0\"],[\"1\",\"0\",\"1\",\"1\",\"1\"],[\"1\",\"1\",\"1\",\"1\",\"1\"],[\"1\",\"0\",\"0\",\"1\",\"0\"]]",
+    "sampleOutput": "6",
+    "description": "Return the largest area of an all-ones rectangle in the binary matrix."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Simulation",
+    "problem": "Toeplitz Matrix",
+    "sampleInput": "matrix=[[1,2,3,4],[5,1,2,3],[9,5,1,2]]",
+    "sampleOutput": "true",
+    "description": "Check whether every top-left-to-bottom-right diagonal has a single repeated value."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Simulation",
+    "problem": "Reshape the Matrix",
+    "sampleInput": "mat=[[1,2],[3,4]], r=1, c=4",
+    "sampleOutput": "[[1,2,3,4]]",
+    "description": "Rearrange values in row-major order, returning the original matrix if cell counts differ."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Simulation",
+    "problem": "Pascal's Triangle",
+    "sampleInput": "numRows=5",
+    "sampleOutput": "[[1],[1,1],[1,2,1],[1,3,3,1],[1,4,6,4,1]]",
+    "description": "Generate the first numRows rows of Pascal's triangle."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Simulation",
+    "problem": "Pascal's Triangle II",
+    "sampleInput": "rowIndex=3",
+    "sampleOutput": "[1,3,3,1]",
+    "description": "Return the specified zero-indexed row of Pascal's triangle."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Simulation",
+    "problem": "Valid Sudoku",
+    "sampleInput": "board=[[\"5\",\"3\",\".\",\".\",\"7\",\".\",\".\",\".\",\".\"],[\"6\",\".\",\".\",\"1\",\"9\",\"5\",\".\",\".\",\".\"],[\".\",\"9\",\"8\",\".\",\".\",\".\",\".\",\"6\",\".\"],[\"8\",\".\",\".\",\".\",\"6\",\".\",\".\",\".\",\"3\"],[\"4\",\".\",\".\",\"8\",\".\",\"3\",\".\",\".\",\"1\"],[\"7\",\".\",\".\",\".\",\"2\",\".\",\".\",\".\",\"6\"],[\".\",\"6\",\".\",\".\",\".\",\".\",\"2\",\"8\",\".\"],[\".\",\".\",\".\",\"4\",\"1\",\"9\",\".\",\".\",\"5\"],[\".\",\".\",\".\",\".\",\"8\",\".\",\".\",\"7\",\"9\"]]",
+    "sampleOutput": "true",
+    "description": "Check that each filled digit occurs at most once in every row, column, and 3-by-3 box."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Simulation",
+    "problem": "Spiral Matrix III",
+    "sampleInput": "rows=1, cols=4, rStart=0, cStart=0",
+    "sampleOutput": "[[0,0],[0,1],[0,2],[0,3]]",
+    "description": "List all matrix coordinates in outward clockwise spiral order from the start cell."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Islands & Regions",
+    "problem": "Island Perimeter",
+    "sampleInput": "grid=[[0,1,0,0],[1,1,1,0],[0,1,0,0],[1,1,0,0]]",
+    "sampleOutput": "16",
+    "description": "Compute the exposed perimeter of land cells, accounting for shared edges."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Islands & Regions",
+    "problem": "Number of Closed Islands",
+    "sampleInput": "grid=[[1,1,1],[1,0,1],[1,1,1]]",
+    "sampleOutput": "1",
+    "description": "Count groups of zero cells enclosed by ones and not touching the grid boundary."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Islands & Regions",
+    "problem": "Number of Enclaves",
+    "sampleInput": "grid=[[0,0,0,0],[1,0,1,0],[0,1,1,0],[0,0,0,0]]",
+    "sampleOutput": "3",
+    "description": "Count land cells that cannot reach a boundary through adjacent land."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Islands & Regions",
+    "problem": "Pacific Atlantic Water Flow",
+    "sampleInput": "heights=[[1,2]]",
+    "sampleOutput": "[[0,1]]",
+    "description": "Return cells from which water can flow downhill or level to both the top-left and bottom-right oceans."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Islands & Regions",
+    "problem": "Number of Distinct Islands",
+    "sampleInput": "grid=[[1,1,0],[1,0,0],[0,0,1]]",
+    "sampleOutput": "2",
+    "description": "Count island shapes distinct up to translation, with orthogonal land connectivity."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Islands & Regions",
+    "problem": "Count Sub Islands",
+    "sampleInput": "grid1=[[1,1,1,0],[0,0,1,0],[0,1,1,0]], grid2=[[1,1,1,0],[0,0,1,0],[0,1,0,0]]",
+    "sampleOutput": "2",
+    "description": "Count second-grid islands whose every land cell overlaps land in the first grid."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Islands & Regions",
+    "problem": "Making A Large Island",
+    "sampleInput": "grid=[[1,0],[0,1]]",
+    "sampleOutput": "3",
+    "description": "Change at most one water cell to land and return the largest resulting island area."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid Shortest Path",
+    "problem": "Shortest Bridge",
+    "sampleInput": "grid=[[0,1],[1,0]]",
+    "sampleOutput": "1",
+    "description": "Find the minimum water cells to flip to connect the two islands."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid Shortest Path",
+    "problem": "Minimum Knight Moves",
+    "sampleInput": "x=5, y=5",
+    "sampleOutput": "4",
+    "description": "Return the fewest knight moves from the origin to the target on an unbounded board."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid Shortest Path",
+    "problem": "Nearest Exit from Entrance in Maze",
+    "sampleInput": "maze=[[\"+\",\"+\",\".\",\"+\"],[\".\",\".\",\".\",\"+\"],[\"+\",\"+\",\"+\",\".\"]], entrance=[1,2]",
+    "sampleOutput": "1",
+    "description": "Find the fewest steps from the entrance to an open boundary cell, excluding the entrance itself."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid Shortest Path",
+    "problem": "The Maze",
+    "sampleInput": "maze=[[0,0,1,0,0],[0,0,0,0,0],[0,0,0,1,0],[1,1,0,1,1],[0,0,0,0,0]], start=[0,4], destination=[4,4]",
+    "sampleOutput": "true",
+    "description": "Check if a ball that rolls until blocked can stop at the destination."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid Shortest Path",
+    "problem": "Cut Off Trees for Golf Event",
+    "sampleInput": "forest=[[1,2,3],[0,0,4],[7,6,5]]",
+    "sampleOutput": "6",
+    "description": "Cut trees by increasing height using shortest walks through nonzero cells, or return -1 if unreachable."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Hard Matrix",
+    "problem": "Longest Increasing Path in a Matrix",
+    "sampleInput": "matrix=[[9,9,4],[6,6,8],[2,1,1]]",
+    "sampleOutput": "4",
+    "description": "Return the longest orthogonal path with strictly increasing cell values."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Hard Matrix",
+    "problem": "Dungeon Game",
+    "sampleInput": "dungeon=[[-2,-3,3],[-5,-10,1],[10,30,-5]]",
+    "sampleOutput": "7",
+    "description": "Find the minimum starting health needed to reach the bottom-right while health remains positive."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Hard Matrix",
+    "problem": "Max Sum of Rectangle No Larger Than K",
+    "sampleInput": "matrix=[[1,0,1],[0,-2,3]], k=2",
+    "sampleOutput": "2",
+    "description": "Return the largest rectangular submatrix sum that is no greater than k."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Hard Matrix",
+    "problem": "Sliding Puzzle",
+    "sampleInput": "board=[[1,2,3],[4,0,5]]",
+    "sampleOutput": "1",
+    "description": "Return minimum moves to reach [[1,2,3],[4,5,0]], or -1 if unsolvable."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Duplicate Detection",
+    "problem": "Happy Number",
+    "sampleInput": "n=19",
+    "sampleOutput": "true",
+    "description": "Repeatedly replace n with the sum of squared digits and check whether the process reaches one."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Check Whether Two Strings are Almost Equivalent",
+    "sampleInput": "word1=\"aaaa\", word2=\"bccb\"",
+    "sampleOutput": "false",
+    "description": "Check whether each lowercase letter frequency differs by at most three."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Count the Number of Special Characters I",
+    "sampleInput": "word=\"aaAbc\"",
+    "sampleOutput": "1",
+    "description": "Count letters appearing in both lowercase and uppercase forms."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Count Vowel Substrings of a String",
+    "sampleInput": "word=\"aeiouu\"",
+    "sampleOutput": "2",
+    "description": "Count substrings containing only vowels and all five vowel types."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Decode the Message",
+    "sampleInput": "key=\"the quick brown fox jumps over the lazy dog\", message=\"vkbs bs t suepuv\"",
+    "sampleOutput": "\"this is a secret\"",
+    "description": "Use each key letter's first appearance to define a substitution alphabet, then decode the message."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Find Duplicate File in System",
+    "sampleInput": "paths=[\"root/a 1.txt(abcd) 2.txt(efgh)\",\"root/c 3.txt(abcd)\"]",
+    "sampleOutput": "[[\"root/a/1.txt\",\"root/c/3.txt\"]]",
+    "description": "Group file paths with identical contents and return groups containing duplicates."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Find All Anagrams in a String",
+    "sampleInput": "s=\"cbaebabacd\", p=\"abc\"",
+    "sampleOutput": "[0,6]",
+    "description": "Return starting indices of windows in s that are anagrams of p."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Uncommon Words from Two Sentences",
+    "sampleInput": "s1=\"this apple is sweet\", s2=\"this apple is sour\"",
+    "sampleOutput": "[\"sweet\",\"sour\"]",
+    "description": "Return words appearing exactly once in the combined sentences."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Find Players With Zero or One Losses",
+    "sampleInput": "matches=[[1,3],[2,3],[3,6],[5,6],[5,7],[4,5],[4,8],[4,9],[10,4]]",
+    "sampleOutput": "[[1,2,10],[4,5,7,8]]",
+    "description": "Return sorted player lists for those with zero losses and exactly one loss."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Prefix Sum + HashMap",
+    "problem": "Check if All the Integers in a Range Are Covered",
+    "sampleInput": "ranges=[[1,2],[3,4]], left=1, right=4",
+    "sampleOutput": "true",
+    "description": "Check that every integer from left through right belongs to at least one interval."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Prefix Sum + HashMap",
+    "problem": "Continuous Subarray Sum",
+    "sampleInput": "nums=[23,2,4,6,7], k=6",
+    "sampleOutput": "true",
+    "description": "Check for a contiguous subarray of length at least two with sum divisible by k."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Prefix Sum + HashMap",
+    "problem": "Longest Consecutive Sequence",
+    "sampleInput": "nums=[100,4,200,1,3,2]",
+    "sampleOutput": "4",
+    "description": "Return the length of the longest consecutive-value run, regardless of input order."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Prefix Sum + HashMap",
+    "problem": "Count Number of Nice Subarrays",
+    "sampleInput": "nums=[1,1,2,1,1], k=3",
+    "sampleOutput": "2",
+    "description": "Count contiguous subarrays containing exactly k odd values."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Window & Subarray",
+    "problem": "Make Sum Divisible by P",
+    "sampleInput": "nums=[3,1,4,2], p=6",
+    "sampleOutput": "1",
+    "description": "Remove the shortest subarray so the remaining sum is divisible by p."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Top-K Frequency",
+    "problem": "Sort Characters by Frequency",
+    "sampleInput": "s=\"tree\"",
+    "sampleOutput": "\"eert\"",
+    "description": "Reorder characters by decreasing frequency; any ordering of ties is acceptable."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Top-K Frequency",
+    "problem": "K Closest Points to Origin",
+    "sampleInput": "points=[[1,3],[-2,2]], k=1",
+    "sampleOutput": "[[-2,2]]",
+    "description": "Return the k points nearest the origin by Euclidean distance; order is unrestricted."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Top-K Frequency",
+    "problem": "Frequency of the Most Frequent Element",
+    "sampleInput": "nums=[1,2,4], k=5",
+    "sampleOutput": "3",
+    "description": "Using at most k total increments, find the largest achievable frequency of one value."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Design Basics",
+    "problem": "Design HashSet",
+    "sampleInput": "operations=[\"MyHashSet\",\"add\",\"add\",\"contains\",\"contains\",\"add\",\"contains\",\"remove\",\"contains\"], values=[[],[1],[2],[1],[3],[2],[2],[2],[2]]",
+    "sampleOutput": "[null,null,null,true,false,null,true,null,false]",
+    "description": "Implement integer set insertion, removal, and membership; duplicate insertion has no effect."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Design Basics",
+    "problem": "Logger Rate Limiter",
+    "sampleInput": "operations=[\"Logger\",\"shouldPrintMessage\",\"shouldPrintMessage\",\"shouldPrintMessage\",\"shouldPrintMessage\",\"shouldPrintMessage\",\"shouldPrintMessage\"], calls=[[],[1,\"foo\"],[2,\"bar\"],[3,\"foo\"],[8,\"bar\"],[10,\"foo\"],[11,\"foo\"]]",
+    "sampleOutput": "[null,true,true,false,false,false,true]",
+    "description": "Allow a message only when at least ten seconds have passed since its previous accepted print."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Design Basics",
+    "problem": "Two Sum III - Data structure design",
+    "sampleInput": "operations=[\"TwoSum\",\"add\",\"add\",\"find\",\"find\"], values=[[],[1],[3],[4],[7]]",
+    "sampleOutput": "[null,null,null,true,false]",
+    "description": "Store added numbers and answer whether any pair sums to the requested target."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Design Basics",
+    "problem": "Design Underground System",
+    "sampleInput": "operations=[\"UndergroundSystem\",\"checkIn\",\"checkOut\",\"getAverageTime\"], calls=[[],[45,\"Leyton\",3],[45,\"Waterloo\",15],[\"Leyton\",\"Waterloo\"]]",
+    "sampleOutput": "[null,null,null,12.0]",
+    "description": "Record passenger trips and return the average time for a station-to-station route."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Sum of Unique Elements",
+    "sampleInput": "nums=[1,2,3,2]",
+    "sampleOutput": "4",
+    "description": "Sum the values that occur exactly once."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Find the Difference",
+    "sampleInput": "s=\"abcd\", t=\"abcde\"",
+    "sampleOutput": "\"e\"",
+    "description": "Return the extra character in t after its characters were shuffled and one character was added."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Jewels and Stones",
+    "sampleInput": "jewels=\"aA\", stones=\"aAAbbbb\"",
+    "sampleOutput": "3",
+    "description": "Count stones whose character is listed as a jewel."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Minimum Index Sum of Two Lists",
+    "sampleInput": "list1=[\"Shogun\",\"Tapioca Express\",\"Burger King\",\"KFC\"], list2=[\"Piatti\",\"The Grill at Torrey Pines\",\"Hungry Hunter Steakhouse\",\"Shogun\"]",
+    "sampleOutput": "[\"Shogun\"]",
+    "description": "Return common restaurants whose two list indices have the minimum sum."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Best Poker Hand",
+    "sampleInput": "ranks=[13,2,3,1,9], suits=[\"a\",\"a\",\"a\",\"a\",\"a\"]",
+    "sampleOutput": "\"Flush\"",
+    "description": "Classify the best available hand as flush, three of a kind, pair, or high card."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Check Array Formation Through Concatenation",
+    "sampleInput": "arr=[85], pieces=[[85]]",
+    "sampleOutput": "true",
+    "description": "Check whether pieces can be reordered and concatenated to form arr without reordering within a piece."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Check if an Array Is Consecutive",
+    "sampleInput": "nums=[1,3,4,2]",
+    "sampleOutput": "true",
+    "description": "Check whether the array contains each integer in its minimum-to-maximum range exactly once."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Check if Any Element Has Prime Frequency",
+    "sampleInput": "nums=[1,1,2,2,2]",
+    "sampleOutput": "true",
+    "description": "Return true if some value occurs a prime number of times."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Check if Array is Good",
+    "sampleInput": "nums=[1,1,2,2,3,4,4]",
+    "sampleOutput": "true",
+    "description": "Check that values below the maximum occur twice and the maximum occurs once."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Check if The Number is Fascinating",
+    "sampleInput": "n=192",
+    "sampleOutput": "true",
+    "description": "Check whether n, 2n, and 3n together contain digits 1 through 9 exactly once."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Count Largest Group",
+    "sampleInput": "n=13",
+    "sampleOutput": "4",
+    "description": "Group values from 1 to n by digit sum and count the largest groups tied in size."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Count Number of Pairs With Absolute Difference K",
+    "sampleInput": "nums=[1,2,2,1], k=1",
+    "sampleOutput": "4",
+    "description": "Count index pairs whose values differ by exactly k."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Count Pairs That Form a Complete Day I",
+    "sampleInput": "hours=[12,12,30,24,24]",
+    "sampleOutput": "2",
+    "description": "Count pairs of durations whose sum is divisible by 24."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Count Special Quadruplets",
+    "sampleInput": "nums=[1,2,3,6]",
+    "sampleOutput": "1",
+    "description": "Count index quadruples i<j<k<l where nums[i]+nums[j]+nums[k]=nums[l]."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Counting Elements",
+    "sampleInput": "nums=[1,2,3]",
+    "sampleOutput": "2",
+    "description": "Count values x for which x+1 also occurs in the array."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Distribute Candies",
+    "sampleInput": "candyType=[1,1,2,2,3,3]",
+    "sampleOutput": "3",
+    "description": "Return the maximum number of distinct types possible in a half-size share."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Fair Candy Swap",
+    "sampleInput": "aliceSizes=[1,1], bobSizes=[2,2]",
+    "sampleOutput": "[1,2]",
+    "description": "Return one pair of sizes to swap so both people have equal total candy."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Find Anagram Mappings",
+    "sampleInput": "nums1=[12,28,46,32,50], nums2=[50,12,32,46,28]",
+    "sampleOutput": "[1,4,3,2,0]",
+    "description": "For each nums1 value, return an index where that value appears in nums2."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Find Lucky Integer in an Array",
+    "sampleInput": "arr=[2,2,3,4]",
+    "sampleOutput": "2",
+    "description": "Return the largest value whose frequency equals its value, or -1 if absent."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Bulls and Cows",
+    "sampleInput": "secret=\"1807\", guess=\"7810\"",
+    "sampleOutput": "\"1A3B\"",
+    "description": "Report exact-position matches as bulls and other shared digits as cows, counting duplicates only as often as present."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Window & Subarray",
+    "problem": "Maximum Size Subarray Sum Equals k",
+    "sampleInput": "nums=[1,-1,5,-2,3], k=3",
+    "sampleOutput": "4",
+    "description": "Return the longest contiguous subarray whose sum equals k."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Window & Subarray",
+    "problem": "Binary Subarrays With Sum",
+    "sampleInput": "nums=[1,0,1,0,1], goal=2",
+    "sampleOutput": "4",
+    "description": "Count contiguous binary-array subarrays whose sum is goal."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Window & Subarray",
+    "problem": "Subarrays with K Different Integers",
+    "sampleInput": "nums=[1,2,1,2,3], k=2",
+    "sampleOutput": "7",
+    "description": "Count contiguous subarrays containing exactly k distinct values."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Pairs & Triplets",
+    "problem": "4Sum",
+    "sampleInput": "nums=[-2,-1,0,0,1,2], target=0",
+    "sampleOutput": "[[-2,-1,1,2],[-2,0,0,2]]",
+    "description": "Return unique quadruplets whose values sum to target."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Pairs & Triplets",
+    "problem": "3Sum Closest",
+    "sampleInput": "nums=[-1,2,1,-4], target=1",
+    "sampleOutput": "2",
+    "description": "Return the sum of three values closest to target."
+  }
+]

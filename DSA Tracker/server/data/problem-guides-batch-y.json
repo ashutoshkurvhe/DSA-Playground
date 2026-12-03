@@ -1,0 +1,210 @@
+[
+  {
+    "structure": "String",
+    "pattern": "Sliding Window",
+    "problem": "Count Rotations With Exactly K Equal Adjacent Pairs",
+    "sampleInput": "s = \"aab\", k = 1",
+    "sampleOutput": "2",
+    "description": "Count the cyclic rotations of a string in which exactly k adjacent pairs of characters are equal."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Equal Score Substrings",
+    "sampleInput": "s = \"adcb\"",
+    "sampleOutput": "true",
+    "description": "Treat each lowercase letter's score as its 1-based alphabet position. Return whether the string can be split into two non-empty parts with equal total scores."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Find the Shortest Superstring II",
+    "sampleInput": "s1 = \"aba\", s2 = \"bab\"",
+    "sampleOutput": "\"abab\"",
+    "description": "Construct a shortest string containing both input strings as contiguous substrings; if several shortest answers exist, any one is acceptable."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Count Integers Appearing in a Single Block",
+    "sampleInput": "nums = [1,2,2,1]",
+    "sampleOutput": "1",
+    "description": "Count the distinct values whose occurrences in the array form exactly one contiguous block."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Count Values With Equally Spaced Occurrences I",
+    "sampleInput": "nums = [1,8,1,5,1,5,8,5]",
+    "sampleOutput": "2",
+    "description": "Count distinct values that occur exactly three times, with their three array indices equally spaced."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problem": "Digit Frequency Score",
+    "sampleInput": "n = 122",
+    "sampleOutput": "5",
+    "description": "For every decimal digit in n, multiply its value by how many times it occurs, then return the sum of those products."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Fenwick Tree (BIT)",
+    "problem": "Count Subarrays With Even Odd Ratio I",
+    "sampleInput": "nums = [1,2,1,2], a = 3, b = 2",
+    "sampleOutput": "7",
+    "description": "Count nonempty subarrays with at least one odd value where the even-to-odd count ratio is at most a/b, comparing ratios exactly."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Fenwick Tree (BIT)",
+    "problem": "Find the Index of Permutation",
+    "sampleInput": "perm = [3,1,2]",
+    "sampleOutput": "4",
+    "description": "Return the zero-based lexicographic position of the given permutation among all permutations of [1..n], modulo 1,000,000,007."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Geometry & Sampling",
+    "problem": "Implement Rand10() Using Rand7()",
+    "sampleInput": "call rand10()",
+    "sampleOutput": "7 (one possible result)",
+    "description": "Use only a uniform rand7() source to produce a uniformly distributed integer from 1 through 10."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Geometry & Sampling",
+    "problem": "Generate Random Point in a Circle",
+    "sampleInput": "radius = 1, x_center = 0, y_center = 0; call randPoint()",
+    "sampleOutput": "[0.5,0.5] (one possible point)",
+    "description": "Generate a point uniformly at random from inside or on the boundary of a circle with the given radius and center."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Geometry & Sampling",
+    "problem": "Shuffle an Array",
+    "sampleInput": "nums = [1,2,3]; call shuffle()",
+    "sampleOutput": "[3,1,2] (one possible shuffle)",
+    "description": "Design an array shuffler that returns a uniformly random permutation of the original values and can also restore the original order."
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problem": "First Matching Character From Both Ends",
+    "sampleInput": "s = \"abcacbd\"",
+    "sampleOutput": "1",
+    "description": "Return the smallest index whose character matches the character at the symmetric position from the end, or -1 if there is no such index."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Count Numbers With Unique Digits II",
+    "sampleInput": "a = 1, b = 20",
+    "sampleOutput": "19",
+    "description": "Count the integers in the inclusive range [a,b] whose decimal digits are all distinct."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Best Time to Buy and Sell Stock V",
+    "sampleInput": "prices = [1,7,9,8,2], k = 2",
+    "sampleOutput": "14",
+    "description": "Maximize profit using at most k completed transactions. A transaction may either buy then later sell, or short-sell then later buy back; transactions cannot overlap."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Best Time to Buy and Sell Stock with Cooldown II",
+    "sampleInput": "prices = [1,5,3], cooldown = 1, costs = [2,0,1]",
+    "sampleOutput": "4",
+    "description": "Maximize stock-trading profit with at most one share held at once, a required cooldown after each sale, and a holding fee based on the number of days each share is held."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Climbing Stairs II",
+    "sampleInput": "n = 4, costs = [1,2,3,4]",
+    "sampleOutput": "13",
+    "description": "Reach step n from step 0 using jumps of one, two, or three steps. A jump from i to j costs costs[j] plus the square of its length; return the minimum total cost."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Segment Tree",
+    "problem": "Count Subarrays With Majority Element I",
+    "sampleInput": "nums = [1,2,2,3], target = 2",
+    "sampleOutput": "5",
+    "description": "Count nonempty subarrays in which target occurs strictly more than half of the elements."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problem": "Compute Decimal Representation",
+    "sampleInput": "n = 537",
+    "sampleOutput": "[500,30,7]",
+    "description": "Express a positive integer as the fewest sum of nonzero single-digit multiples of powers of ten, and return those components in descending order."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problem": "Maximize Expression of Three Elements",
+    "sampleInput": "nums = [1,4,2,5]",
+    "sampleOutput": "8",
+    "description": "Choose three values at distinct indices to maximize a + b - c, and return the maximum expression value."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "Earliest Finish Time for Land and Water Rides I",
+    "sampleInput": "landStartTime = [2,8], landDuration = [4,1], waterStartTime = [6], waterDuration = [3]",
+    "sampleOutput": "9",
+    "description": "Choose exactly one land ride and one water ride, in either order, and return the earliest time both can be finished given opening times, durations, and possible waiting."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Design a 3D Binary Matrix with Efficient Layer Tracking",
+    "sampleInput": "[\"Matrix3D\",\"setCell\",\"largestMatrix\",\"setCell\",\"largestMatrix\",\"setCell\",\"largestMatrix\"], args = [[3],[0,0,0],[],[1,1,2],[],[0,0,1],[]]",
+    "sampleOutput": "[null,null,0,null,1,null,0]",
+    "description": "Implement a 3D binary matrix supporting cell activation and deactivation, plus a query for the layer containing the most ones; break ties by returning the largest layer index."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problem": "Construct Uniform Parity Array I",
+    "sampleInput": "nums1 = [2,3]",
+    "sampleOutput": "true",
+    "description": "Determine whether each value can be kept or replaced by its difference with a different array value so that the resulting array has a uniform parity."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Sum of Compatible Numbers in Range I",
+    "sampleInput": "n = 2, k = 3",
+    "sampleOutput": "10",
+    "description": "Sum the positive integers x within k of n for which the bitwise AND of n and x is zero."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Divisible Game",
+    "sampleInput": "nums = [1,4,6,8]",
+    "sampleOutput": "36",
+    "description": "Choose a divisor k greater than one and a subarray; values divisible by k score for Alice and the rest for Bob. Maximize the score difference, break ties by the smallest k, multiply the two, and return the result modulo 1,000,000,007."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Equalize Strings by Adding or Removing Characters at Ends",
+    "sampleInput": "initial = \"abcde\", target = \"cdef\"",
+    "sampleOutput": "3",
+    "description": "Find the fewest operations to transform initial into target when each operation adds or removes one character at either end."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Find Minimum Cost to Remove Array Elements",
+    "sampleInput": "nums = [6,2,8,4]",
+    "sampleOutput": "12",
+    "description": "Remove every array element at minimum cost: while at least three remain, remove any two among the first three and pay their maximum; remove all remaining values together when fewer than three remain."
+  }
+]

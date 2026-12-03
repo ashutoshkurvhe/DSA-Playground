@@ -1,0 +1,82 @@
+[
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "House Robber",
+    "sampleInput": "nums = [2, 7, 9, 3, 1]",
+    "sampleOutput": "12",
+    "description": "Choose non-adjacent houses to maximize the total money taken."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Interval / Stock DP",
+    "problem": "Best Time to Buy and Sell Stock IV",
+    "sampleInput": "k = 2, prices = [2, 4, 1, 7]",
+    "sampleOutput": "8",
+    "description": "Maximize profit using at most k stock transactions."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "String DP",
+    "problem": "Regular Expression Matching",
+    "sampleInput": "s = \"aab\", p = \"c*a*b\"",
+    "sampleOutput": "true",
+    "description": "Check a full-string match where dot matches one character and star repeats its preceding token."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Grid DP More",
+    "problem": "Out of Boundary Paths",
+    "sampleInput": "m = 2, n = 2, maxMove = 2, startRow = 0, startColumn = 0",
+    "sampleOutput": "6",
+    "description": "Count paths that leave the grid within maxMove moves from the given starting cell."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Digit & Subset DP",
+    "problem": "Frog Jump",
+    "sampleInput": "stones = [0, 1, 3, 5, 6, 8, 12, 17]",
+    "sampleOutput": "true",
+    "description": "Determine whether the frog can reach the last stone when each jump is one more, equal to, or one less than its previous jump."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Hard DP",
+    "problem": "Regular Expression Matching",
+    "sampleInput": "s = \"aab\", p = \"c*a*b\"",
+    "sampleOutput": "true",
+    "description": "Check a full-string match where dot matches one character and star repeats its preceding token."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Hard DP",
+    "problem": "Cherry Pickup",
+    "sampleInput": "grid = [[0,1,-1],[1,0,-1],[1,1,1]]",
+    "sampleOutput": "5",
+    "description": "Find the maximum cherries collected on a valid trip from the top-left to bottom-right and back, counting each visited cell at most once."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Classic Extras",
+    "problem": "Longest Ideal Subsequence",
+    "sampleInput": "s = \"acfgbd\", k = 2",
+    "sampleOutput": "4",
+    "description": "Find the longest subsequence whose consecutive letters differ in alphabet position by at most k."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Divide and Conquer",
+    "problem": "Sort an Array",
+    "sampleInput": "nums = [5, 2, 3, 1]",
+    "sampleOutput": "[1, 2, 3, 5]",
+    "description": "Return the integers in ascending order."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Interval / Stock DP",
+    "problem": "Burst Balloons",
+    "sampleInput": "nums = [3, 1, 5, 8]",
+    "sampleOutput": "167",
+    "description": "Choose an order for bursting balloons to maximize the total coins earned."
+  }
+]

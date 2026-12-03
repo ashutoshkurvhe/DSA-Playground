@@ -1,0 +1,642 @@
+[
+  {
+    "structure": "Graph",
+    "pattern": "BFS / DFS",
+    "problem": "Clone Graph",
+    "sampleInput": "adjList = [[2,4],[1,3],[2,4],[1,3]], start = 1",
+    "sampleOutput": "[[2,4],[1,3],[2,4],[1,3]]",
+    "description": "Return a deep copy of a connected undirected graph given a reference to one of its nodes."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS / DFS",
+    "problem": "All Paths From Source to Target",
+    "sampleInput": "graph = [[1,2],[3],[3],[]]",
+    "sampleOutput": "[[0,1,3],[0,2,3]]",
+    "description": "List every path from node 0 to the final node in a directed acyclic graph."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS / DFS",
+    "problem": "Is Graph Bipartite?",
+    "sampleInput": "graph = [[1,3],[0,2],[1,3],[0,2]]",
+    "sampleOutput": "true",
+    "description": "Determine whether an undirected graph can be split into two groups so every edge joins different groups."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS / DFS",
+    "problem": "Possible Bipartition",
+    "sampleInput": "n = 4, dislikes = [[1,2],[1,3],[2,4]]",
+    "sampleOutput": "true",
+    "description": "Check whether people can be assigned to two groups such that no disliked pair shares a group."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS / DFS",
+    "problem": "Minimum Genetic Mutation",
+    "sampleInput": "start = \"AACCGGTT\", end = \"AACCGGTA\", bank = [\"AACCGGTA\"]",
+    "sampleOutput": "1",
+    "description": "Find the fewest one-character changes needed to transform the start gene into the end gene using only valid genes in the bank."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS / DFS",
+    "problem": "Shortest Bridge",
+    "sampleInput": "grid = [[0,1],[1,0]]",
+    "sampleOutput": "1",
+    "description": "Find the minimum number of water cells that must be changed to connect the two islands."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS / DFS",
+    "problem": "Reorder Routes to Make All Paths Lead to the City Zero",
+    "sampleInput": "n = 6, connections = [[0,1],[1,3],[2,3],[4,0],[4,5]]",
+    "sampleOutput": "3",
+    "description": "Reverse the fewest directed roads so every city can reach city 0."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problem": "Minimum Height Trees",
+    "sampleInput": "n = 4, edges = [[1,0],[1,2],[1,3]]",
+    "sampleOutput": "[1]",
+    "description": "Return the tree node or nodes that can serve as roots of minimum height."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problem": "Parallel Courses",
+    "sampleInput": "n = 3, relations = [[1,3],[2,3]]",
+    "sampleOutput": "2",
+    "description": "Given course prerequisites, return the minimum number of semesters needed when any number of available courses may be taken together."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problem": "Sequence Reconstruction",
+    "sampleInput": "nums = [1,2,3], sequences = [[1,2],[1,3],[2,3]]",
+    "sampleOutput": "true",
+    "description": "Determine whether the supplied subsequences uniquely determine the original sequence."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problem": "Find All Possible Recipes from Given Supplies",
+    "sampleInput": "recipes = [\"bread\"], ingredients = [[\"yeast\",\"flour\"]], supplies = [\"yeast\",\"flour\"]",
+    "sampleOutput": "[\"bread\"]",
+    "description": "Return every recipe that can be prepared from the initial supplies and ingredients of other obtainable recipes."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problem": "Find Eventual Safe States",
+    "sampleInput": "graph = [[1,2],[2,3],[5],[0],[5],[],[]]",
+    "sampleOutput": "[2,4,5,6]",
+    "description": "Return the vertices from which every possible path eventually ends at a terminal vertex."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problem": "All Ancestors of a Node in a Directed Acyclic Graph",
+    "sampleInput": "n = 4, edges = [[0,3],[0,1],[1,2],[2,3]]",
+    "sampleOutput": "[[],[],[1],[0,1,2]]",
+    "description": "For each node in a directed acyclic graph, return its ancestors in sorted order."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Snakes and Ladders",
+    "sampleInput": "board = [[-1,-1,-1,-1,-1,-1],[-1,-1,-1,-1,-1,-1],[-1,-1,-1,-1,-1,-1],[-1,35,-1,-1,13,-1],[-1,-1,-1,-1,-1,-1],[-1,15,-1,-1,-1,-1]]",
+    "sampleOutput": "4",
+    "description": "Find the fewest dice throws needed to reach the final square, following at most one snake or ladder after each throw."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Shortest Path with Alternating Colors",
+    "sampleInput": "n = 3, redEdges = [[0,1],[1,2]], blueEdges = []",
+    "sampleOutput": "[0,1,-1]",
+    "description": "For each node, find the shortest path from node 0 whose consecutive edges alternate colors."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problem": "Parallel Courses III",
+    "sampleInput": "n = 3, relations = [[1,3],[2,3]], time = [3,2,5]",
+    "sampleOutput": "8",
+    "description": "Return the minimum time needed to complete every course when courses may run concurrently after their prerequisites."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Prefix Search",
+    "problem": "Maximum Strong Pair XOR I",
+    "sampleInput": "nums = [1,2,3,4,5]",
+    "sampleOutput": "7",
+    "description": "Find the largest XOR of two numbers whose absolute difference is no greater than the smaller number."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Prefix Search",
+    "problem": "Implement Trie",
+    "sampleInput": "operations = [\"Trie\",\"insert\",\"search\",\"search\",\"startsWith\",\"insert\",\"search\"], arguments = [[],[\"apple\"],[\"apple\"],[\"app\"],[\"app\"],[\"app\"],[\"app\"]]",
+    "sampleOutput": "[null,null,true,false,true,null,true]",
+    "description": "Implement a prefix tree supporting insertion, complete-word lookup, and prefix lookup."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Prefix Search",
+    "problem": "Design Add and Search Words",
+    "sampleInput": "operations = [\"WordDictionary\",\"addWord\",\"addWord\",\"addWord\",\"search\",\"search\",\"search\",\"search\"], arguments = [[],[\"bad\"],[\"dad\"],[\"mad\"],[\"pad\"],[\"bad\"],[\".ad\"],[\"b..\"]]",
+    "sampleOutput": "[null,null,null,null,false,true,true,true]",
+    "description": "Create a dictionary that supports adding words and searching with a dot matching any single character."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Prefix Search",
+    "problem": "Longest Word in Dictionary",
+    "sampleInput": "words = [\"w\",\"wo\",\"wor\",\"worl\",\"world\"]",
+    "sampleOutput": "\"world\"",
+    "description": "Return the longest word whose every nonempty prefix is also present; break ties lexicographically."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Prefix Search",
+    "problem": "Prefix and Suffix Search",
+    "sampleInput": "words = [\"apple\"], queries = [[\"a\",\"e\"],[\"b\",\"\"]]",
+    "sampleOutput": "[0,-1]",
+    "description": "For each prefix and suffix pair, return the greatest index of a word matching both."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Prefix Search",
+    "problem": "Number of Matching Subsequences",
+    "sampleInput": "s = \"abcde\", words = [\"a\",\"bb\",\"acd\",\"ace\"]",
+    "sampleOutput": "3",
+    "description": "Count how many given words are subsequences of the string."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Trie + DFS / Bitwise",
+    "problem": "Maximum XOR of Two Numbers",
+    "sampleInput": "nums = [3,10,5,25,2,8]",
+    "sampleOutput": "28",
+    "description": "Find the maximum XOR obtainable from any two elements of the array."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Trie + DFS / Bitwise",
+    "problem": "Maximum XOR With an Element From Array",
+    "sampleInput": "nums = [0,1,2,3,4], queries = [[3,1],[1,3],[5,6]]",
+    "sampleOutput": "[3,3,7]",
+    "description": "For each query, maximize XOR with a value no greater than its limit, returning -1 if none qualifies."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Trie + DFS / Bitwise",
+    "problem": "Palindrome Pairs",
+    "sampleInput": "words = [\"bat\",\"tab\",\"cat\"]",
+    "sampleOutput": "[[0,1],[1,0]]",
+    "description": "Return all distinct ordered pairs of word indices whose concatenation forms a palindrome."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Trie + DFS / Bitwise",
+    "problem": "Stream of Characters",
+    "sampleInput": "words = [\"cd\",\"f\",\"kl\"], stream = \"abcdefghijkl\"",
+    "sampleOutput": "[false,false,false,true,false,true,false,false,false,false,false,true]",
+    "description": "Process characters in a stream and report whether any suffix seen so far matches a dictionary word."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Dictionary",
+    "problem": "Implement Magic Dictionary",
+    "sampleInput": "operations = [\"buildDict\",\"search\",\"search\"], arguments = [[[\"hello\",\"leetcode\"]],[\"hello\"],[\"hhllo\"]]",
+    "sampleOutput": "[null,false,true]",
+    "description": "Build a word dictionary and determine whether a query matches a stored word after exactly one character change."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Dictionary",
+    "problem": "Sum of Prefix Scores of Strings",
+    "sampleInput": "words = [\"abc\",\"ab\",\"bc\",\"b\"]",
+    "sampleOutput": "[5,4,3,2]",
+    "description": "For each word, sum the number of input words sharing each of its nonempty prefixes."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Dictionary",
+    "problem": "Index Pairs of a String",
+    "sampleInput": "text = \"thestoryofleetcodeandme\", words = [\"story\",\"fleet\",\"leetcode\"]",
+    "sampleOutput": "[[3,7],[9,13],[10,17]]",
+    "description": "Return the inclusive start and end positions of every occurrence of any dictionary word in the text."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Hard Trie",
+    "problem": "Camelcase Matching",
+    "sampleInput": "queries = [\"FooBar\",\"FooBarTest\",\"FootBall\",\"FrameBuffer\",\"ForceFeedBack\"], pattern = \"FB\"",
+    "sampleOutput": "[true,false,true,true,false]",
+    "description": "For each query, check whether inserting lowercase letters into the pattern can produce it."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Hard Trie",
+    "problem": "Count Prefix and Suffix Pairs I",
+    "sampleInput": "words = [\"a\",\"aba\",\"ababa\",\"aa\"]",
+    "sampleOutput": "4",
+    "description": "Count index pairs i < j where the earlier word is both a prefix and a suffix of the later word."
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Autocomplete",
+    "problem": "Design Search Autocomplete System",
+    "sampleInput": "sentences = [\"i love you\",\"island\",\"ironman\",\"i love leetcode\"], times = [5,3,2,2], inputs = \"i#\"",
+    "sampleOutput": "[[\"i love you\",\"island\",\"i love leetcode\"],[]]",
+    "description": "Return the three most frequent sentences matching the typed prefix, ordered by frequency then lexicographically."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problem": "Find if Path Exists",
+    "sampleInput": "n = 3, edges = [[0,1],[1,2],[2,0]], source = 0, destination = 2",
+    "sampleOutput": "true",
+    "description": "Determine whether an undirected path connects the specified source and destination."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problem": "Satisfiability of Equality Equations",
+    "sampleInput": "equations = [\"a==b\",\"b!=a\"]",
+    "sampleOutput": "false",
+    "description": "Determine whether all equality and inequality statements over lowercase variables can hold simultaneously."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problem": "Most Stones Removed with Same Row or Column",
+    "sampleInput": "stones = [[0,0],[0,1],[1,0],[1,2],[2,1],[2,2]]",
+    "sampleOutput": "5",
+    "description": "Remove as many stones as possible while each removed stone shares a row or column with a remaining stone."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problem": "Check if There is a Valid Path in a Grid",
+    "sampleInput": "grid = [[2,4,3],[6,5,2]]",
+    "sampleOutput": "true",
+    "description": "Check whether street connections form a continuous path from the grid?s top-left to bottom-right cell."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problem": "Count Servers that Communicate",
+    "sampleInput": "grid = [[1,0],[1,1]]",
+    "sampleOutput": "3",
+    "description": "Count servers that share a row or column with at least one other server."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problem": "Count the Number of Complete Components",
+    "sampleInput": "n = 6, edges = [[0,1],[0,2],[1,2],[3,4]]",
+    "sampleOutput": "1",
+    "description": "Count connected components in an undirected graph where every pair of vertices is joined by an edge."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problem": "Lexicographically Smallest Equivalent String",
+    "sampleInput": "s1 = \"parker\", s2 = \"morris\", baseStr = \"parser\"",
+    "sampleOutput": "\"makkek\"",
+    "description": "Use character equivalences to replace letters and produce the lexicographically smallest possible result."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Components",
+    "problem": "Smallest String With Swaps",
+    "sampleInput": "s = \"dcab\", pairs = [[0,3],[1,2]]",
+    "sampleOutput": "\"bacd\"",
+    "description": "Return the lexicographically smallest string obtainable by repeatedly swapping positions in any supplied pair."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Kruskal / Rollback",
+    "problem": "Find Critical and Pseudo-Critical Edges",
+    "sampleInput": "n = 5, edges = [[0,1,1],[1,2,1],[2,3,2],[0,3,2],[0,4,3],[3,4,3],[1,4,6]]",
+    "sampleOutput": "[[0,1],[2,3,4,5]]",
+    "description": "Classify edges that occur in every minimum spanning tree and edges that occur in at least one but not every such tree."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Kruskal / Rollback",
+    "problem": "Checking Existence of Edge Length Limited Paths",
+    "sampleInput": "n = 3, edgeList = [[0,1,2],[1,2,4],[2,0,8],[1,0,16]], queries = [[0,1,2],[0,2,5]]",
+    "sampleOutput": "[false,true]",
+    "description": "For each query, check whether a path exists using only edges whose weights are strictly below its limit."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Applications",
+    "problem": "Remove Max Number of Edges to Keep Graph Fully Traversable",
+    "sampleInput": "n = 4, edges = [[3,1,1],[3,2,1],[1,2,1],[3,4,2],[4,1,2]]",
+    "sampleOutput": "2",
+    "description": "Remove the largest number of edges while keeping the graph connected for both Alice and Bob."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Applications",
+    "problem": "Last Day Where You Can Still Cross",
+    "sampleInput": "row = 2, col = 2, cells = [[1,1],[1,2],[2,1],[2,2]]",
+    "sampleOutput": "2",
+    "description": "Find the last day on which a path of land cells still connects the grid?s top row to its bottom row."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Applications",
+    "problem": "Largest Component Size by Common Factor",
+    "sampleInput": "nums = [4,6,15,35]",
+    "sampleOutput": "4",
+    "description": "Return the largest connected group where numbers are linked when they share a factor greater than one."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Applications",
+    "problem": "Rank Transform of a Matrix",
+    "sampleInput": "matrix = [[1,2],[3,4]]",
+    "sampleOutput": "[[1,2],[2,3]]",
+    "description": "Replace each matrix value with its rank while respecting value order and equal values in shared rows or columns."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Applications",
+    "problem": "Optimize Water Distribution in a Village",
+    "sampleInput": "n = 3, wells = [1,2,2], pipes = [[1,2,1],[2,3,1]]",
+    "sampleOutput": "3",
+    "description": "Find the minimum total cost to supply water to every house using wells and connecting pipes."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Hard DSU",
+    "problem": "Minimize Malware Spread",
+    "sampleInput": "graph = [[1,1,0],[1,1,0],[0,0,1]], initial = [0,1]",
+    "sampleOutput": "0",
+    "description": "Remove one initially infected node to minimize final infection; choose the smallest index in a tie."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Reverse Bits",
+    "sampleInput": "n = 00000010100101000001111010011100",
+    "sampleOutput": "964176192",
+    "description": "Reverse the order of all 32 bits in an unsigned integer and return the resulting value."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Binary Gap",
+    "sampleInput": "n = 22",
+    "sampleOutput": "2",
+    "description": "Return the greatest distance between consecutive set bits in the binary representation."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Binary Prefix Divisible By 5",
+    "sampleInput": "nums = [0,1,1]",
+    "sampleOutput": "[true,false,false]",
+    "description": "For every prefix of a binary array, report whether its represented number is divisible by five."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Complement of Base 10 Integer",
+    "sampleInput": "n = 5",
+    "sampleOutput": "2",
+    "description": "Flip each bit in the binary representation without leading zeroes and return the resulting integer."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Convert a Number to Hexadecimal",
+    "sampleInput": "num = 26",
+    "sampleOutput": "\"1a\"",
+    "description": "Return the lowercase hexadecimal representation of a signed 32-bit integer."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Count the Number of Consistent Strings",
+    "sampleInput": "allowed = \"ab\", words = [\"ad\",\"bd\",\"aaab\",\"baa\",\"badab\"]",
+    "sampleOutput": "2",
+    "description": "Count words containing only characters from the allowed-character set."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Decode XORed Array",
+    "sampleInput": "encoded = [1,2,3], first = 1",
+    "sampleOutput": "[1,0,2,1]",
+    "description": "Reconstruct the original array when each encoded value is the XOR of adjacent original values."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Divide Array Into Equal Pairs",
+    "sampleInput": "nums = [3,2,3,2,2,2]",
+    "sampleOutput": "true",
+    "description": "Check whether the array can be split into pairs of equal values."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "XOR Patterns",
+    "problem": "Single Number II",
+    "sampleInput": "nums = [2,2,3,2]",
+    "sampleOutput": "3",
+    "description": "Find the value appearing once when every other value appears exactly three times."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "XOR Patterns",
+    "problem": "Single Number III",
+    "sampleInput": "nums = [1,2,1,3,2,5]",
+    "sampleOutput": "[3,5]",
+    "description": "Return the two values appearing once when all other values appear exactly twice."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Tricks",
+    "problem": "Power of Four",
+    "sampleInput": "n = 16",
+    "sampleOutput": "true",
+    "description": "Determine whether an integer is a power of four."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Tricks",
+    "problem": "Binary Number with Alternating Bits",
+    "sampleInput": "n = 5",
+    "sampleOutput": "true",
+    "description": "Check whether every adjacent pair of bits in the positive integer differs."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Tricks",
+    "problem": "Sum of Two Integers",
+    "sampleInput": "a = 2, b = 3",
+    "sampleOutput": "5",
+    "description": "Compute the sum of two integers without using the plus or minus operators."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Subsets / Bitmask DP",
+    "problem": "Partition to K Equal Sum Subsets",
+    "sampleInput": "nums = [4,3,2,3,5,2,1], k = 4",
+    "sampleOutput": "true",
+    "description": "Determine whether all numbers can be partitioned into k nonempty subsets with equal sums."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Subsets / Bitmask DP",
+    "problem": "Maximum Length of a Concatenated String with Unique Characters",
+    "sampleInput": "arr = [\"un\",\"iq\",\"ue\"]",
+    "sampleOutput": "4",
+    "description": "Choose strings whose concatenation has no repeated characters and return its maximum possible length."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Subsets / Bitmask DP",
+    "problem": "Can I Win",
+    "sampleInput": "maxChoosableInteger = 10, desiredTotal = 11",
+    "sampleOutput": "false",
+    "description": "Determine whether the first player can force the running total to reach the target by choosing unused integers."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Subsets / Combinations",
+    "problem": "Combination Sum II",
+    "sampleInput": "candidates = [10,1,2,7,6,1,5], target = 8",
+    "sampleOutput": "[[1,1,6],[1,2,5],[1,7],[2,6]]",
+    "description": "Return unique combinations that sum to the target, using each candidate at most once."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Subsets / Combinations",
+    "problem": "Combination Sum III",
+    "sampleInput": "k = 3, n = 7",
+    "sampleOutput": "[[1,2,4]]",
+    "description": "Find combinations of k distinct digits from 1 through 9 whose sum is n."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Subsets / Combinations",
+    "problem": "The Number of Beautiful Subsets",
+    "sampleInput": "nums = [2,4,6], k = 2",
+    "sampleOutput": "4",
+    "description": "Count nonempty subsets in which no two selected values differ by exactly k."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Permutations",
+    "problem": "Permutations II",
+    "sampleInput": "nums = [1,1,2]",
+    "sampleOutput": "[[1,1,2],[1,2,1],[2,1,1]]",
+    "description": "Return every distinct permutation of a collection that may contain duplicate values."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Permutations",
+    "problem": "Letter Case Permutation",
+    "sampleInput": "s = \"a1b2\"",
+    "sampleOutput": "[\"a1b2\",\"a1B2\",\"A1b2\",\"A1B2\"]",
+    "description": "Generate all strings formed by independently changing each letter?s case while leaving digits unchanged."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Constraint Backtracking",
+    "problem": "Restore IP Addresses",
+    "sampleInput": "s = \"25525511135\"",
+    "sampleOutput": "[\"255.255.11.135\",\"255.255.111.35\"]",
+    "description": "Insert three dots to form all valid IPv4 addresses from the digit string."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Constraint Backtracking",
+    "problem": "Word Break II",
+    "sampleInput": "s = \"catsanddog\", wordDict = [\"cat\",\"cats\",\"and\",\"sand\",\"dog\"]",
+    "sampleOutput": "[\"cats and dog\",\"cat sand dog\"]",
+    "description": "Return all sentences that split the input string into dictionary words."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Constraint Backtracking",
+    "problem": "N-Queens II",
+    "sampleInput": "n = 4",
+    "sampleOutput": "2",
+    "description": "Count the distinct ways to place n queens on an n-by-n board so none attack one another."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problem": "Different Ways to Add Parentheses",
+    "sampleInput": "expression = \"2-1-1\"",
+    "sampleOutput": "[0,2]",
+    "description": "Return every result obtainable by parenthesizing the expression in all valid ways."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problem": "K-th Symbol in Grammar",
+    "sampleInput": "n = 4, k = 5",
+    "sampleOutput": "1",
+    "description": "Return the k-th symbol in the recursively generated binary row n."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problem": "Find the Winner of the Circular Game",
+    "sampleInput": "n = 5, k = 2",
+    "sampleOutput": "3",
+    "description": "Find the last remaining player when every k-th player is eliminated in a circle."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Gray Code",
+    "sampleInput": "n = 2",
+    "sampleOutput": "[0,1,3,2]",
+    "description": "Return a Gray code sequence of length 2^n in which neighboring values differ by one bit."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Matchsticks to Square",
+    "sampleInput": "matchsticks = [1,1,2,2,2]",
+    "sampleOutput": "true",
+    "description": "Determine whether every matchstick can be used to form four equal-length sides."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Additive Number",
+    "sampleInput": "num = \"112358\"",
+    "sampleOutput": "true",
+    "description": "Check whether the digits can form an additive sequence where each term is the sum of the previous two."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Construct Smallest Number From DI String",
+    "sampleInput": "pattern = \"IIIDIDDD\"",
+    "sampleOutput": "\"123549876\"",
+    "description": "Construct the smallest positive number with distinct digits that follows each increasing or decreasing instruction."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Construct the Lexicographically Largest Valid Sequence",
+    "sampleInput": "n = 3",
+    "sampleOutput": "[3,1,2,3,2]",
+    "description": "Build the lexicographically largest sequence where 1 appears once and each value i greater than 1 appears twice, i positions apart."
+  }
+]

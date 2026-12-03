@@ -1,0 +1,1514 @@
+[
+  {
+    "structure": "Graph",
+    "pattern": "Components & Cycle",
+    "problem": "Course Schedule",
+    "sampleInput": "numCourses = 2, prerequisites = [[1,0]]",
+    "sampleOutput": "true",
+    "description": "Determine whether all courses can be completed given prerequisite pairs."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Components & Cycle",
+    "problem": "Is Graph Bipartite",
+    "sampleInput": "graph = [[1,2],[0,3],[0,3],[1,2]]",
+    "sampleOutput": "true",
+    "description": "Color every vertex with one of two colors so that each edge joins differently colored vertices; return whether this is possible."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problem": "Sort Items by Groups Respecting Dependencies",
+    "sampleInput": "n = 2, m = 1, group = [0,0], beforeItems = [[],[0]]",
+    "sampleOutput": "[0,1]",
+    "description": "Order items so every prerequisite comes first and items from each group remain contiguous; return any valid ordering or an empty list."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problem": "All Paths from Source Lead to Destination",
+    "sampleInput": "n = 3, edges = [[0,1],[0,2]], source = 0, destination = 2",
+    "sampleOutput": "false",
+    "description": "Decide whether every route starting at source eventually reaches destination, with no dead ends or cycles."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problem": "Apply Substitutions",
+    "sampleInput": "replacements = [[\"A\",\"tea\"],[\"B\",\"$A$ time\"]], text = \"$B$!\"",
+    "sampleOutput": "\"tea time!\"",
+    "description": "Replace each variable token by its replacement value, resolving references to other variables."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problem": "Alien Dictionary",
+    "sampleInput": "words = [\"wrt\",\"wrf\",\"er\",\"ett\",\"rftt\"]",
+    "sampleOutput": "\"wertf\"",
+    "description": "Infer a character order consistent with the sorted alien words; return an order or an empty string if constraints conflict."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Union-Find",
+    "problem": "Accounts Merge",
+    "sampleInput": "accounts = [[\"John\",\"johnsmith@mail.com\",\"john_newyork@mail.com\"],[\"John\",\"johnsmith@mail.com\",\"john00@mail.com\"],[\"Mary\",\"mary@mail.com\"],[\"John\",\"johnnybravo@mail.com\"]]",
+    "sampleOutput": "[[\"John\",\"john00@mail.com\",\"john_newyork@mail.com\",\"johnsmith@mail.com\"],[\"John\",\"johnnybravo@mail.com\"],[\"Mary\",\"mary@mail.com\"]]",
+    "description": "Merge accounts that share an email, sorting each merged email list and retaining the account name."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Union-Find",
+    "problem": "Most Stones Removed",
+    "sampleInput": "stones = [[0,0],[0,1],[1,0],[1,2],[2,1],[2,2]]",
+    "sampleOutput": "5",
+    "description": "Remove as many stones as possible while leaving one stone in each connected row-or-column group."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Union-Find",
+    "problem": "Satisfiability of Equality Equations",
+    "sampleInput": "equations = [\"a==b\",\"b!=a\"]",
+    "sampleOutput": "false",
+    "description": "Determine whether all equality and inequality statements over lowercase variables can hold simultaneously."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Union-Find",
+    "problem": "Most Stones Removed with Same Row or Column",
+    "sampleInput": "stones = [[0,0],[0,1],[1,0],[1,2],[2,1],[2,2]]",
+    "sampleOutput": "5",
+    "description": "Remove as many stones as possible while each removed stone shares a row or column with a remaining stone."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Union-Find",
+    "problem": "Number of Operations to Make Network Connected",
+    "sampleInput": "n = 4, connections = [[0,1],[0,2],[1,2]]",
+    "sampleOutput": "1",
+    "description": "Return the fewest cable moves needed to connect all computers, or -1 when there are too few cables."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Open the Lock",
+    "sampleInput": "deadends = [\"0201\",\"0101\",\"0102\",\"1212\",\"2002\"], target = \"0202\"",
+    "sampleOutput": "6",
+    "description": "Find the fewest one-wheel turns from 0000 to target without entering a forbidden lock state."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Minimum Genetic Mutation",
+    "sampleInput": "start = \"AACCGGTT\", end = \"AACCGGTA\", bank = [\"AACCGGTA\"]",
+    "sampleOutput": "1",
+    "description": "Return the fewest single-character mutations needed to reach the target using only valid bank sequences, or -1."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Shortest Bridge",
+    "sampleInput": "grid = [[0,1],[1,0]]",
+    "sampleOutput": "1",
+    "description": "Find the minimum number of water cells to flip to connect the two islands."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Bulb Switcher II",
+    "sampleInput": "n = 1, presses = 1",
+    "sampleOutput": "2",
+    "description": "Count distinct bulb configurations reachable after the given number of presses on the four specified switch types."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Check Knight Tour Configuration",
+    "sampleInput": "grid = [[0,3,6],[5,8,1],[2,7,4]]",
+    "sampleOutput": "false",
+    "description": "Check whether cells labeled in visit order form a valid knight's tour starting at the upper-left cell."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Coloring A Border",
+    "sampleInput": "grid = [[1,1],[1,2]], row = 0, col = 0, color = 3",
+    "sampleOutput": "[[3,3],[3,2]]",
+    "description": "Recolor only the boundary cells of the connected component containing the chosen cell."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Count the Number of Houses at a Certain Distance I",
+    "sampleInput": "n = 3, x = 1, y = 3",
+    "sampleOutput": "[6,0,0]",
+    "description": "For every distance from 1 through n-1, count ordered house pairs at that shortest-path distance in a line with one extra link."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Detonate the Maximum Bombs",
+    "sampleInput": "bombs = [[2,1,3],[6,1,4]]",
+    "sampleOutput": "2",
+    "description": "Choose one bomb to trigger and return the largest number reachable through chained explosions."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Disconnect Path in a Binary Matrix by at Most One Flip",
+    "sampleInput": "grid = [[1,1],[0,1]]",
+    "sampleOutput": "true",
+    "description": "Determine whether changing at most one land cell to water can make every top-left-to-bottom-right path impossible."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Employee Importance",
+    "sampleInput": "employees = [[1,5,[2]],[2,3,[]]], id = 1",
+    "sampleOutput": "8",
+    "description": "Sum the importance of the requested employee and all employees in their reporting subtree."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Even Odd Tree",
+    "sampleInput": "root = [1,10,4,3,5,7,9]",
+    "sampleOutput": "true",
+    "description": "Check that odd-numbered levels contain strictly increasing odd values and even-numbered levels strictly decreasing even values."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Find All Groups of Farmland",
+    "sampleInput": "land = [[1,0,0],[0,1,1]]",
+    "sampleOutput": "[[[0,0],[0,0]],[[1,1],[1,2]]]",
+    "description": "Return the top-left and bottom-right corners of each rectangular farmland group."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Find Diameter Endpoints of a Tree",
+    "sampleInput": "n = 4, edges = [[0,1],[1,2],[1,3]]",
+    "sampleOutput": "[2,0]",
+    "description": "Return endpoints of a longest path in the given tree; either valid diameter endpoint pair is accepted."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Find Distance in a Binary Tree",
+    "sampleInput": "root = [1,2,3], p = 2, q = 3",
+    "sampleOutput": "2",
+    "description": "Return the number of edges on the shortest path between the two nodes in a binary tree."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Find Elements in a Contaminated Binary Tree",
+    "sampleInput": "root = [-1,null,-1], queries = [1,2]",
+    "sampleOutput": "[false,true]",
+    "description": "Recover the tree's implicit values using root value 0 and child rules, then report membership for each query."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Find Largest Value in Each Tree Row",
+    "sampleInput": "root = [1,3,2,5,3,null,9]",
+    "sampleOutput": "[1,3,9]",
+    "description": "Return the maximum node value at each depth of the binary tree."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Find Nearest Right Node in Binary Tree",
+    "sampleInput": "root = [1,2,3,null,4,5,6], u = 4",
+    "sampleOutput": "5",
+    "description": "Return the node immediately to the right of the given node on its level, or null if none exists."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Find the Level of Tree with Minimum Sum",
+    "sampleInput": "root = [1,7,0,7,-8,null,null]",
+    "sampleOutput": "3",
+    "description": "Return the one-based level number with the smallest sum of node values, choosing the earliest in a tie."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Shortest Path Visiting All Nodes",
+    "sampleInput": "graph = [[1,2,3],[0],[0],[0]]",
+    "sampleOutput": "4",
+    "description": "Find the length of a shortest walk that visits every vertex at least once; the walk may start anywhere."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problem": "Shortest Path in a Grid with Obstacles Elimination",
+    "sampleInput": "grid = [[0,0,0],[1,1,0],[0,0,0],[0,1,1],[0,0,0]], k = 1",
+    "sampleOutput": "6",
+    "description": "Find the shortest four-directional route from the upper-left to lower-right while removing at most k obstacle cells."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Dijkstra",
+    "problem": "Cheapest Flights Within K Stops",
+    "sampleInput": "n = 4, flights = [[0,1,100],[1,2,100],[2,0,100],[1,3,600],[2,3,200]], src = 0, dst = 3, k = 1",
+    "sampleOutput": "700",
+    "description": "Return the cheapest fare from source to destination using at most k intermediate stops, or -1."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Dijkstra",
+    "problem": "Digit Operations to Make Two Integers Equal",
+    "sampleInput": "n = 10, m = 12",
+    "sampleOutput": "22",
+    "description": "Find the minimum cost to change n into m by incrementing or decrementing one digit at a time without producing a number with a forbidden leading zero; each visited number costs its value."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Dijkstra",
+    "problem": "Find a Safe Walk Through a Grid",
+    "sampleInput": "grid = [[1,1,1],[1,0,1],[1,1,1]], health = 5",
+    "sampleOutput": "true",
+    "description": "Check whether a path from the upper-left to lower-right leaves health strictly positive after paying each visited cell's cost."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Dijkstra",
+    "problem": "Find Minimum Time to Reach Last Room I",
+    "sampleInput": "moveTime = [[0,4],[4,4]]",
+    "sampleOutput": "6",
+    "description": "Find the earliest arrival at the bottom-right room when entering a room requires waiting until its opening time."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Dijkstra",
+    "problem": "Find Minimum Time to Reach Last Room II",
+    "sampleInput": "moveTime = [[0,4],[4,4]]",
+    "sampleOutput": "7",
+    "description": "Find earliest arrival when room transitions alternate between one- and two-second moves and may require waiting for room opening."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Dijkstra",
+    "problem": "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+    "sampleInput": "n = 4, edges = [[0,1,3],[1,2,1],[1,3,4],[2,3,1]], distanceThreshold = 4",
+    "sampleOutput": "3",
+    "description": "Choose the city that can reach the fewest other cities within the distance limit; break ties by greatest city index."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Dijkstra",
+    "problem": "Find the Closest Marked Node",
+    "sampleInput": "n = 4, edges = [[0,1,2],[1,2,3],[2,3,1]], marked = [0,0,1,0], start = 0",
+    "sampleOutput": "2",
+    "description": "Return the marked node with the least shortest-path distance from the start in a nonnegative weighted graph."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Dijkstra",
+    "problem": "Swim in Rising Water",
+    "sampleInput": "grid = [[0,2],[1,3]]",
+    "sampleOutput": "3",
+    "description": "Find the least water level that permits a four-directional path from the upper-left to the lower-right."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Dijkstra",
+    "problem": "Minimum Cost to Make at Least One Valid Path in a Grid",
+    "sampleInput": "grid = [[1,3],[4,2]]",
+    "sampleOutput": "0",
+    "description": "Find the fewest direction arrows that must be changed to create a valid route from the top-left to bottom-right."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Dijkstra",
+    "problem": "The Maze III",
+    "sampleInput": "maze = [[0,0,0,0,0],[1,1,0,0,1],[0,0,0,0,0],[0,1,0,0,1],[0,1,0,0,0]], ball = [4,3], hole = [0,1]",
+    "sampleOutput": "\"lul\"",
+    "description": "Roll the ball until it hits a wall; return the shortest direction string that reaches the hole, breaking equal-distance ties lexicographically."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Bellman-Ford / Floyd",
+    "problem": "Find the City With Smallest Number of Neighbors",
+    "sampleInput": "n = 4, edges = [[0,1,3],[1,2,1],[1,3,4],[2,3,1]], distanceThreshold = 4",
+    "sampleOutput": "3",
+    "description": "Return the city reaching the fewest other cities within the threshold by shortest-path distance; on a tie, select the largest index."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Bellman-Ford / Floyd",
+    "problem": "Path with Maximum Probability",
+    "sampleInput": "n = 3, edges = [[0,1],[1,2],[0,2]], succProb = [0.5,0.5,0.2], start = 0, end = 2",
+    "sampleOutput": "0.25",
+    "description": "Find a route whose edge success probabilities have the greatest product, returning 0 if no route exists."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "MST / SCC",
+    "problem": "Min Cost to Connect All Points",
+    "sampleInput": "points = [[0,0],[2,2],[3,10],[5,2],[7,0]]",
+    "sampleOutput": "20",
+    "description": "Connect every point with minimum total Manhattan distance, using any set of edges that connects all points."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "MST / SCC",
+    "problem": "Connecting Cities With Minimum Cost",
+    "sampleInput": "n = 3, connections = [[1,2,5],[1,3,6],[2,3,1]]",
+    "sampleOutput": "6",
+    "description": "Return the minimum cost to connect all numbered cities, or -1 if they cannot all be connected."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "MST / SCC",
+    "problem": "Number of Operations to Make Network Connected",
+    "sampleInput": "n = 4, connections = [[0,1],[0,2],[1,2]]",
+    "sampleOutput": "1",
+    "description": "Return the fewest cable moves needed to connect all computers, or -1 when there are too few cables."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "MST / SCC",
+    "problem": "Critical Connections in a Network",
+    "sampleInput": "n = 4, connections = [[0,1],[1,2],[2,0],[1,3]]",
+    "sampleOutput": "[[1,3]]",
+    "description": "Return every network edge whose removal would disconnect the graph."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "MST / SCC",
+    "problem": "Reconstruct Itinerary",
+    "sampleInput": "tickets = [[\"MUC\",\"LHR\"],[\"JFK\",\"MUC\"],[\"SFO\",\"SJC\"],[\"LHR\",\"SFO\"]]",
+    "sampleOutput": "[\"JFK\",\"MUC\",\"LHR\",\"SFO\",\"SJC\"]",
+    "description": "Use every ticket exactly once to form an itinerary from JFK; choose the lexicographically smallest valid itinerary."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "MST / SCC",
+    "problem": "Optimize Water Distribution in a Village",
+    "sampleInput": "n = 3, wells = [1,2,2], pipes = [[1,2,1],[2,3,1]]",
+    "sampleOutput": "3",
+    "description": "Supply water to every house at minimum cost using wells or pipes; building a well connects that house to a virtual source."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "MST / SCC",
+    "problem": "Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree",
+    "sampleInput": "n = 5, edges = [[0,1,1],[1,2,1],[2,3,2],[0,3,2],[0,4,3],[3,4,3],[1,4,6]]",
+    "sampleOutput": "[[[0,1],[2,3,4,5]]]",
+    "description": "Classify each edge as present in every minimum spanning tree or in at least one but not all such trees."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Graph Basics",
+    "problem": "Find Center of Star Graph",
+    "sampleInput": "edges = [[1,2],[2,3],[4,2]]",
+    "sampleOutput": "2",
+    "description": "Return the central vertex connected directly to every other vertex of the star."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Graph Basics",
+    "problem": "Keys and Rooms",
+    "sampleInput": "rooms = [[1],[2],[3],[]]",
+    "sampleOutput": "true",
+    "description": "Starting in room 0, determine whether keys found in visited rooms let you enter every room."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Graph Basics",
+    "problem": "Find the Degree of Each Vertex",
+    "sampleInput": "n = 3, edges = [[0,1],[1,2]]",
+    "sampleOutput": "[1,2,1]",
+    "description": "Return the number of incident edges for each vertex in the undirected graph."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Graph Basics",
+    "problem": "Possible Bipartition",
+    "sampleInput": "n = 4, dislikes = [[1,2],[1,3],[2,4]]",
+    "sampleOutput": "true",
+    "description": "Check whether people can be assigned to two groups such that no disliked pair shares a group."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Graph Basics",
+    "problem": "Number of Operations to Make Network Connected",
+    "sampleInput": "n = 4, connections = [[0,1],[0,2],[1,2]]",
+    "sampleOutput": "1",
+    "description": "Return the fewest cable moves needed to connect all computers, or -1 when there are too few cables."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Graph Basics",
+    "problem": "Detect Cycles in 2D Grid",
+    "sampleInput": "grid = [[\"a\",\"a\",\"a\"],[\"a\",\"b\",\"a\"],[\"a\",\"a\",\"a\"]]",
+    "sampleOutput": "true",
+    "description": "Check whether equal-letter cells contain a cycle formed by orthogonally adjacent cells of length at least four."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Graph Basics",
+    "problem": "Determine if a Simple Graph Exists",
+    "sampleInput": "degrees = [2,2,2]",
+    "sampleOutput": "true",
+    "description": "Determine whether a simple undirected graph with no loops or multiple edges can have the supplied vertex degrees."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Graph Basics",
+    "problem": "Find Champion II",
+    "sampleInput": "n = 3, edges = [[0,1],[1,2]]",
+    "sampleOutput": "0",
+    "description": "Return the unique vertex with no incoming edge, or -1 if there is not exactly one."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Graph Basics",
+    "problem": "Find the Celebrity",
+    "sampleInput": "n = 3, knows = [[false,true,false],[false,false,false],[false,true,false]]",
+    "sampleOutput": "1",
+    "description": "Find the person known by everyone who knows nobody, using the provided knows relation; return -1 if absent."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Evaluate Division",
+    "sampleInput": "equations = [[\"a\",\"b\"],[\"b\",\"c\"]], values = [2.0,3.0], queries = [[\"a\",\"c\"],[\"c\",\"a\"],[\"a\",\"e\"]]",
+    "sampleOutput": "[6.0,0.5,-1.0]",
+    "description": "Answer ratio queries from known variable equations, returning -1 for an unknown or disconnected pair."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Course Schedule IV",
+    "sampleInput": "numCourses = 3, prerequisites = [[1,0],[2,1]], queries = [[0,1],[1,2],[0,2]]",
+    "sampleOutput": "[true,true,true]",
+    "description": "For each ordered pair, report whether the first course is a prerequisite of the second (prerequisites use [course, prerequisite] order)."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Time Needed to Inform All Employees",
+    "sampleInput": "n = 6, headID = 2, manager = [2,2,-1,2,2,2], informTime = [0,0,1,0,0,0]",
+    "sampleOutput": "1",
+    "description": "Return the time for the head's message to reach every employee through the management tree."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Array Nesting",
+    "sampleInput": "nums = [5,4,0,3,1,6,2]",
+    "sampleOutput": "4",
+    "description": "Return the longest chain formed by repeatedly following the array value at the current index before revisiting an index."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Battleships in a Board",
+    "sampleInput": "board = [[\"X\",\".\",\"X\"],[\".\",\".\",\"X\"],[\".\",\".\",\"X\"]]",
+    "sampleOutput": "2",
+    "description": "Count straight horizontal or vertical battleships, with ships separated by at least one empty cell."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Diameter of N-Ary Tree",
+    "sampleInput": "root = [1,null,2,3,4,null,5,6]",
+    "sampleOutput": "3",
+    "description": "Return the greatest number of edges on a path between any two nodes in the N-ary tree."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Equal Tree Partition",
+    "sampleInput": "root = [5,10,10,null,null,2,3]",
+    "sampleOutput": "true",
+    "description": "Check whether removing one edge can split the tree into two components with equal node-value sums."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Find Closest Node to Given Two Nodes",
+    "sampleInput": "edges = [2,2,3,-1], node1 = 0, node2 = 1",
+    "sampleOutput": "2",
+    "description": "Among nodes reachable from both starts, return the one minimizing the larger of the two distances; choose the smallest index in a tie."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Find Leaves of Binary Tree",
+    "sampleInput": "root = [1,2,3,4,5]",
+    "sampleOutput": "[[4,5,3],[2],[1]]",
+    "description": "Repeatedly remove all current leaves and return their values grouped by removal round."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Find Root of N-Ary Tree",
+    "sampleInput": "nodes = [[1,null,3,2,4],[3,null,5,6]]",
+    "sampleOutput": "1",
+    "description": "Return the root node from a collection of tree nodes whose child references are given."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Find Subtree Sizes After Changes",
+    "sampleInput": "parent = [-1,0,0,1,1,1], s = \"abaabc\"",
+    "sampleOutput": "[4,3,1,1,1,1]",
+    "description": "Reassign each node to its nearest ancestor with the same label, then report each resulting subtree size."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Finish Time of Tasks I",
+    "sampleInput": "n = 3, prerequisites = [[0,1],[1,2]], duration = [3,2,4]",
+    "sampleOutput": "[3,5,9]",
+    "description": "For each task in a dependency DAG, report its earliest finish time when it starts after all prerequisites finish."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Longest Path With Different Adjacent Characters",
+    "sampleInput": "parent = [-1,0,0,1,1,2], s = \"abacbe\"",
+    "sampleOutput": "3",
+    "description": "Find the longest tree path whose neighboring nodes have different characters."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Sum of Distances in Tree",
+    "sampleInput": "n = 6, edges = [[0,1],[0,2],[2,3],[2,4],[2,5]]",
+    "sampleOutput": "[8,12,6,10,10,10]",
+    "description": "For every tree vertex, return the sum of its distances to all other vertices."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problem": "Word Ladder II",
+    "sampleInput": "beginWord = \"hit\", endWord = \"cog\", wordList = [\"hot\",\"dot\",\"dog\",\"lot\",\"log\",\"cog\"]",
+    "sampleOutput": "[[\"hit\",\"hot\",\"dot\",\"dog\",\"cog\"],[\"hit\",\"hot\",\"lot\",\"log\",\"cog\"]]",
+    "description": "Return every shortest one-letter transformation sequence from beginWord to endWord using dictionary words."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Weighted Paths",
+    "problem": "The Maze II",
+    "sampleInput": "maze = [[0,0,1,0,0],[0,0,0,0,0],[0,0,0,1,0],[1,1,0,1,1],[0,0,0,0,0]], start = [0,4], destination = [4,4]",
+    "sampleOutput": "12",
+    "description": "Roll in a direction until a wall stops the ball and return the fewest traveled cells needed to stop at destination, or -1."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Weighted Paths",
+    "problem": "Number of Ways to Arrive at Destination",
+    "sampleInput": "n = 7, roads = [[0,6,7],[0,1,2],[1,2,3],[1,3,3],[6,3,3],[3,5,1],[6,5,1],[2,5,1],[0,4,5],[4,6,2]]",
+    "sampleOutput": "4",
+    "description": "Count shortest-time routes from city 0 to city n-1, modulo 1,000,000,007."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Weighted Paths",
+    "problem": "The Maze III",
+    "sampleInput": "maze = [[0,0,0,0,0],[1,1,0,0,1],[0,0,0,0,0],[0,1,0,0,1],[0,1,0,0,0]], ball = [4,3], hole = [0,1]",
+    "sampleOutput": "\"lul\"",
+    "description": "Roll the ball until it hits a wall; return the shortest direction string that reaches the hole, breaking equal-distance ties lexicographically."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Weighted Paths",
+    "problem": "Minimum Cost to Make at Least One Valid Path in a Grid",
+    "sampleInput": "grid = [[1,3],[4,2]]",
+    "sampleOutput": "0",
+    "description": "Find the fewest direction arrows that must be changed to create a valid route from the top-left to bottom-right."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Weighted Paths",
+    "problem": "Reachable Nodes In Subdivided Graph",
+    "sampleInput": "edges = [[0,1,10],[0,2,1],[1,2,2]], maxMoves = 6, n = 3",
+    "sampleOutput": "13",
+    "description": "Count original and subdivided nodes reachable from vertex 0 within the move budget."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Weighted Paths",
+    "problem": "Minimum Weighted Subgraph With the Required Paths",
+    "sampleInput": "n = 6, edges = [[0,2,2],[0,5,6],[1,0,3],[1,4,5],[2,1,1],[2,3,3],[2,4,4],[3,4,2],[4,5,1]], src1 = 0, src2 = 1, dest = 5",
+    "sampleOutput": "9",
+    "description": "Find the minimum total edge weight of a subgraph containing paths from both sources to the destination, or -1."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Advanced Graph",
+    "problem": "Maximum Candies You Can Get from Boxes",
+    "sampleInput": "status = [1,0,1,0], candies = [7,5,4,100], keys = [[],[],[1],[]], containedBoxes = [[1,2],[3],[],[]], initialBoxes = [0]",
+    "sampleOutput": "16",
+    "description": "Collect boxes that are initially open or unlocked later, using keys and boxes found inside already opened boxes."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Advanced Graph",
+    "problem": "Find Eventual Safe States",
+    "sampleInput": "graph = [[1,2],[2,3],[5],[0],[5],[],[]]",
+    "sampleOutput": "[2,4,5,6]",
+    "description": "Return vertices from which every possible directed path eventually ends at a terminal vertex."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Advanced Graph",
+    "problem": "Shortest Cycle in a Graph",
+    "sampleInput": "n = 7, edges = [[0,1],[1,2],[2,0],[3,4],[4,5],[5,3]]",
+    "sampleOutput": "3",
+    "description": "Return the length of the shortest simple cycle in an undirected graph, or -1 if none exists."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Advanced Graph",
+    "problem": "Minimize Malware Spread",
+    "sampleInput": "graph = [[1,1,0],[1,1,0],[0,0,1]], initial = [0,1]",
+    "sampleOutput": "0",
+    "description": "Remove one initially infected node to minimize eventual infections under component-based spread; choose the smallest index in a tie."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Advanced Graph",
+    "problem": "Minimum Number of Days to Disconnect Island",
+    "sampleInput": "grid = [[1,1],[1,1]]",
+    "sampleOutput": "2",
+    "description": "Find the fewest land cells to remove so the grid has zero islands or more than one island."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Advanced Graph",
+    "problem": "Largest Color Value in a Directed Graph",
+    "sampleInput": "colors = \"abaca\", edges = [[0,1],[0,2],[2,3],[3,4]]",
+    "sampleOutput": "3",
+    "description": "Return the greatest count of one color along a directed path, or -1 if the graph has a cycle."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Advanced Graph",
+    "problem": "Minimum Cost to Reach Destination in Time",
+    "sampleInput": "maxTime = 30, edges = [[0,1,10],[1,2,10],[2,5,10],[0,3,1],[3,4,10],[4,5,15]], passingFees = [5,1,2,20,20,3]",
+    "sampleOutput": "11",
+    "description": "Reach the final city within the time limit while minimizing the sum of city entry fees; return -1 if impossible."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Advanced Graph",
+    "problem": "Critical Connections in a Network",
+    "sampleInput": "n = 4, connections = [[0,1],[1,2],[2,0],[1,3]]",
+    "sampleOutput": "[[1,3]]",
+    "description": "Return every network edge whose removal would disconnect the graph."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Advanced Graph",
+    "problem": "Reachable Nodes In Subdivided Graph",
+    "sampleInput": "edges = [[0,1,10],[0,2,1],[1,2,2]], maxMoves = 6, n = 3",
+    "sampleOutput": "13",
+    "description": "Count original and subdivided nodes reachable from vertex 0 within the move budget."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Advanced Graph",
+    "problem": "Bus Routes",
+    "sampleInput": "routes = [[1,2,7],[3,6,7]], source = 1, target = 6",
+    "sampleOutput": "2",
+    "description": "Return the fewest bus routes needed to travel from source stop to target stop, or -1."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Classic Extras",
+    "problem": "Minimum Number of Vertices to Reach All Nodes",
+    "sampleInput": "n = 6, edges = [[0,1],[0,2],[2,5],[3,4],[4,2]]",
+    "sampleOutput": "[0,3]",
+    "description": "Return the smallest set of vertices from which every node in the DAG is reachable."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Classic Extras",
+    "problem": "Reorder Routes to Make All Paths Lead to the City Zero",
+    "sampleInput": "n = 6, connections = [[0,1],[1,3],[2,3],[4,0],[4,5]]",
+    "sampleOutput": "3",
+    "description": "Reverse the fewest directed roads so every city can reach city 0."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Classic Extras",
+    "problem": "Count Unreachable Pairs of Nodes in an Undirected Graph",
+    "sampleInput": "n = 7, edges = [[0,2],[0,5],[2,4],[1,6],[5,4]]",
+    "sampleOutput": "14",
+    "description": "Count unordered pairs of vertices that lie in different connected components."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Classic Extras",
+    "problem": "Find All People With Secret",
+    "sampleInput": "n = 6, meetings = [[1,2,5],[2,3,8],[1,5,10]], firstPerson = 1",
+    "sampleOutput": "[0,1,2,3,5]",
+    "description": "Return people who learn a secret from person 0 and can pass it during meetings occurring at the same time."
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Classic Extras",
+    "problem": "Loud and Rich",
+    "sampleInput": "richer = [[1,0],[2,1],[3,1]], quiet = [3,2,5,4]",
+    "sampleOutput": "[1,1,2,3]",
+    "description": "For each person, find the quietest person among them and everyone known to be richer than them."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problem": "Number of Islands",
+    "sampleInput": "grid = [[\"1\",\"1\",\"0\"],[\"0\",\"1\",\"0\"],[\"0\",\"0\",\"1\"]]",
+    "sampleOutput": "2",
+    "description": "Count connected groups of land cells, where adjacency is horizontal or vertical."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problem": "Count Islands With Total Value Divisible by K",
+    "sampleInput": "grid = [[1,2],[3,6]], k = 3",
+    "sampleOutput": "1",
+    "description": "Count connected land components whose sum of cell values is divisible by k."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problem": "Find the Safest Path in a Grid",
+    "sampleInput": "grid = [[0,0,1],[0,0,0],[0,0,0]]",
+    "sampleOutput": "2",
+    "description": "Among paths between the corners, maximize the minimum Manhattan distance from any thief cell."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problem": "Longest Uploaded Prefix",
+    "sampleInput": "n = 4, uploads = [3,1,2,4]",
+    "sampleOutput": "[0,1,3,4]",
+    "description": "After each upload, report the longest prefix of numbers from 1 through n that have all been uploaded."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Components",
+    "problem": "Evaluate Division",
+    "sampleInput": "equations = [[\"a\",\"b\"],[\"b\",\"c\"]], values = [2.0,3.0], queries = [[\"a\",\"c\"],[\"c\",\"a\"],[\"a\",\"e\"]]",
+    "sampleOutput": "[6.0,0.5,-1.0]",
+    "description": "Answer ratio queries from known variable equations, returning -1 for an unknown or disconnected pair."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Applications",
+    "problem": "Accounts Merge",
+    "sampleInput": "accounts = [[\"John\",\"johnsmith@mail.com\",\"john_newyork@mail.com\"],[\"John\",\"johnsmith@mail.com\",\"john00@mail.com\"],[\"Mary\",\"mary@mail.com\"],[\"John\",\"johnnybravo@mail.com\"]]",
+    "sampleOutput": "[[\"John\",\"john00@mail.com\",\"john_newyork@mail.com\",\"johnsmith@mail.com\"],[\"John\",\"johnnybravo@mail.com\"],[\"Mary\",\"mary@mail.com\"]]",
+    "description": "Merge accounts that share an email, sorting each merged email list and retaining the account name."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Applications",
+    "problem": "Smallest String With Swaps",
+    "sampleInput": "s = \"dcab\", pairs = [[0,3],[1,2]]",
+    "sampleOutput": "\"bacd\"",
+    "description": "Return the lexicographically smallest string obtainable by repeatedly swapping positions in any supplied pair."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Applications",
+    "problem": "Number of Islands II",
+    "sampleInput": "m = 3, n = 3, positions = [[0,0],[0,1],[1,2],[2,1],[1,1]]",
+    "sampleOutput": "[1,1,2,3,1]",
+    "description": "After each land cell is added to an initially water-filled grid, report the number of four-directionally connected islands."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Applications",
+    "problem": "Maximize Distance to Closest Person",
+    "sampleInput": "seats = [1,0,0,0,1,0,1]",
+    "sampleOutput": "2",
+    "description": "Choose an empty seat to maximize distance to the nearest occupied seat."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Hard DSU",
+    "problem": "Bricks Falling When Hit",
+    "sampleInput": "grid = [[1,0,0,0],[1,1,1,0]], hits = [[1,0]]",
+    "sampleOutput": "[2]",
+    "description": "For each hit, report how many bricks fall afterward, excluding the brick directly hit; bricks remain stable only when connected to the top."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Hard DSU",
+    "problem": "Minimize Malware Spread II",
+    "sampleInput": "graph = [[1,1,0],[1,1,0],[0,0,1]], initial = [0,1]",
+    "sampleOutput": "0",
+    "description": "Remove one initially infected node and all its incident edges to minimize eventual spread; choose the smallest index on a tie."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Hard DSU",
+    "problem": "Redundant Connection II",
+    "sampleInput": "edges = [[1,2],[2,3],[3,4],[4,1],[1,5]]",
+    "sampleOutput": "[4,1]",
+    "description": "Remove the edge that leaves a directed graph with exactly one rooted tree spanning all nodes."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Hard DSU",
+    "problem": "Process Restricted Friend Requests",
+    "sampleInput": "n = 3, restrictions = [[0,1]], requests = [[0,2],[2,1]]",
+    "sampleOutput": "[true,false]",
+    "description": "Accept a friendship request only when merging the groups would not place a restricted pair in the same component."
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Hard DSU",
+    "problem": "Number of Good Paths",
+    "sampleInput": "vals = [1,3,2,1,3], edges = [[0,1],[0,2],[2,3],[2,4]]",
+    "sampleOutput": "6",
+    "description": "Count singleton paths and simple paths whose endpoints share a value and whose intermediate values do not exceed that endpoint value."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Binary Watch",
+    "sampleInput": "turnedOn = 1",
+    "sampleOutput": "[\"0:01\",\"0:02\",\"0:04\",\"0:08\",\"0:16\",\"0:32\",\"1:00\",\"2:00\",\"4:00\",\"8:00\"]",
+    "description": "Return every valid watch time whose hour and minute LEDs contain exactly the requested number of lit bits."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Bitwise OR of Adjacent Elements",
+    "sampleInput": "nums = [1,2,3,4]",
+    "sampleOutput": "[3,3,7]",
+    "description": "Return the bitwise OR of each adjacent pair in order."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Bitwise OR of Even Numbers in an Array",
+    "sampleInput": "nums = [1,2,4,3]",
+    "sampleOutput": "6",
+    "description": "Return the bitwise OR of all even values in the array, or zero if there are none."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Check ASCII Palindromic",
+    "sampleInput": "s = \"racecar\"",
+    "sampleOutput": "true",
+    "description": "Check whether the supplied ASCII string reads identically from left to right and right to left."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Check if Bitwise OR Has Trailing Zeros",
+    "sampleInput": "nums = [2,4]",
+    "sampleOutput": "true",
+    "description": "Return whether the bitwise OR of at least two array values is even, so its binary form ends in zero."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Construct the Minimum Bitwise Array I",
+    "sampleInput": "nums = [2,3,5,7]",
+    "sampleOutput": "[-1,1,4,3]",
+    "description": "For each odd value, return the smallest nonnegative x satisfying x OR (x+1) = that value; use -1 when no such x exists."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Count Monobit Integers",
+    "sampleInput": "n = 5",
+    "sampleOutput": "2",
+    "description": "Count positive integers at most n whose binary representation consists entirely of one bits."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Count Pairs Of Similar Strings",
+    "sampleInput": "words = [\"aba\",\"aabb\",\"abcd\",\"bac\",\"aabc\"]",
+    "sampleOutput": "2",
+    "description": "Count pairs of words containing exactly the same set of distinct letters."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Count Triplets with Even XOR Set Bits I",
+    "sampleInput": "nums = [0,0,0]",
+    "sampleOutput": "1",
+    "description": "Count index triples i < j < k whose XOR has an even number of set bits."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Exactly One Consecutive Set Bits Pair",
+    "sampleInput": "n = 6",
+    "sampleOutput": "true",
+    "description": "Check whether the binary representation has exactly one adjacent pair of set bits."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Find the K-or of an Array",
+    "sampleInput": "nums = [7,12,9,8,9,15], k = 4",
+    "sampleOutput": "9",
+    "description": "For each bit position, set that bit in the result when it appears in at least k array values."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Find the K-th Character in String Game I",
+    "sampleInput": "k = 5",
+    "sampleOutput": "\"b\"",
+    "description": "In the recursively expanded game string, each new block is formed by incrementing every letter in the previous block cyclically; return its kth character."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Find the XOR of Numbers Which Appear Twice",
+    "sampleInput": "nums = [1,2,1,3,2,5]",
+    "sampleOutput": "3",
+    "description": "XOR together the distinct values that occur exactly twice in the array."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Bitwise ORs of Subarrays",
+    "sampleInput": "arr = [1,2,4]",
+    "sampleOutput": "6",
+    "description": "Return the number of distinct bitwise-OR values produced by all nonempty contiguous subarrays."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Minimum One Bit Operations to Make Integers Zero",
+    "sampleInput": "n = 3",
+    "sampleOutput": "2",
+    "description": "Under the allowed rule?toggle bit 0, or toggle bit i when bit i-1 is set and every lower bit is zero?return the fewest operations needed to change n to zero."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Find the K-th Character in String Game II",
+    "sampleInput": "k = 2, operations = [1]",
+    "sampleOutput": "\"b\"",
+    "description": "Return the kth character after each operation either duplicates the current string or appends a letter-incremented copy."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problem": "Maximum XOR for Each Query",
+    "sampleInput": "nums = [0,1,1,3], maximumBit = 2",
+    "sampleOutput": "[0,3,2,3]",
+    "description": "For each query, choose a value below 2^maximumBit maximizing its XOR with the remaining array prefix, then remove the prefix's last value."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "XOR Patterns",
+    "problem": "Maximum XOR of Two Numbers in an Array",
+    "sampleInput": "nums = [3,10,5,25,2,8]",
+    "sampleOutput": "28",
+    "description": "Return the largest XOR obtainable from any two distinct array elements."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Subsets / Bitmask DP",
+    "problem": "Shortest Path Visiting All Nodes",
+    "sampleInput": "graph = [[1,2,3],[0],[0],[0]]",
+    "sampleOutput": "4",
+    "description": "Find the length of a shortest walk that visits every vertex at least once; the walk may start anywhere."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Subsets / Bitmask DP",
+    "problem": "Minimum Incompatibility",
+    "sampleInput": "nums = [1,2,1,4], k = 2",
+    "sampleOutput": "4",
+    "description": "Partition the values into k equal-sized groups with no duplicates in a group, minimizing the sum of each group's maximum-minus-minimum; return -1 if impossible."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Tricks",
+    "problem": "Number Complement",
+    "sampleInput": "num = 5",
+    "sampleOutput": "2",
+    "description": "Flip every bit in the binary representation up to its most significant set bit and return the resulting integer."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bitmask DP",
+    "problem": "Beautiful Arrangement",
+    "sampleInput": "n = 2",
+    "sampleOutput": "2",
+    "description": "Count permutations of 1 through n where each position and its value divide one another."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bitmask DP",
+    "problem": "Smallest Sufficient Team",
+    "sampleInput": "reqSkills = [\"java\",\"nodejs\",\"reactjs\"], people = [[\"java\"],[\"nodejs\"],[\"nodejs\",\"reactjs\"]]",
+    "sampleOutput": "[0,2]",
+    "description": "Return a minimum-size set of people whose combined skills cover every required skill."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bitmask DP",
+    "problem": "Find the Shortest Superstring",
+    "sampleInput": "words = [\"alex\",\"loves\",\"leetcode\"]",
+    "sampleOutput": "\"alexleetcodeloves\"",
+    "description": "Return a shortest string containing every input word as a substring; any shortest answer is accepted."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bitmask DP",
+    "problem": "Number of Ways to Wear Different Hats",
+    "sampleInput": "hats = [[3,4],[4,5],[5]]",
+    "sampleOutput": "1",
+    "description": "Assign one distinct acceptable hat to each person and count valid assignments modulo 1,000,000,007."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bitmask DP",
+    "problem": "Minimum Number of Work Sessions to Finish the Tasks",
+    "sampleInput": "tasks = [1,2,3], sessionTime = 3",
+    "sampleOutput": "2",
+    "description": "Complete all tasks in the fewest sessions, with total task duration in each session no greater than the limit."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bitmask DP",
+    "problem": "Parallel Courses II",
+    "sampleInput": "n = 4, relations = [[2,1],[3,1],[1,4]], k = 2",
+    "sampleOutput": "3",
+    "description": "Find the fewest semesters needed to finish all courses, taking at most k available courses per semester."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bitmask DP",
+    "problem": "Maximum Students Taking Exam",
+    "sampleInput": "seats = [[\"#\",\".\",\"#\",\"#\",\".\",\"#\"],[\".\",\"#\",\"#\",\"#\",\"#\",\".\"],[\"#\",\".\",\"#\",\"#\",\".\",\"#\"]]",
+    "sampleOutput": "4",
+    "description": "Seat the maximum number of students without placing two students so they can copy from one another horizontally or diagonally."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bitmask DP",
+    "problem": "Minimum Cost to Connect Two Groups of Points",
+    "sampleInput": "cost = [[15,96],[36,2]]",
+    "sampleOutput": "17",
+    "description": "Connect every point in both groups with minimum edge cost, ensuring each point has at least one connection."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bitmask DP",
+    "problem": "Shortest Path Visiting All Nodes",
+    "sampleInput": "graph = [[1,2,3],[0],[0],[0]]",
+    "sampleOutput": "4",
+    "description": "Find the length of a shortest walk that visits every vertex at least once; the walk may start anywhere."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Meet in the Middle",
+    "problem": "Closest Subsequence Sum",
+    "sampleInput": "nums = [5,-7,3,5], goal = 6",
+    "sampleOutput": "0",
+    "description": "Choose any subsequence whose sum is as close as possible to goal and return the absolute difference."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Meet in the Middle",
+    "problem": "Split Array With Same Average",
+    "sampleInput": "nums = [1,2,3,4,5,6,7,8]",
+    "sampleOutput": "true",
+    "description": "Determine whether the array can be split into two nonempty parts with equal average."
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Meet in the Middle",
+    "problem": "Partition Array Into Two Arrays to Minimize Sum Difference",
+    "sampleInput": "nums = [3,9,7,3]",
+    "sampleOutput": "2",
+    "description": "Split the even-length array into equal-sized groups minimizing the absolute difference between their sums."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Subsets / Combinations",
+    "problem": "Combination Sum IV",
+    "sampleInput": "nums = [1,2,3], target = 4",
+    "sampleOutput": "7",
+    "description": "Count ordered sequences of the given positive numbers whose sum is the target."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Permutations",
+    "problem": "Next Permutation",
+    "sampleInput": "nums = [1,2,3]",
+    "sampleOutput": "[1,3,2]",
+    "description": "Rearrange the values into the next lexicographically larger permutation, wrapping to the smallest order when necessary."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Constraint Backtracking",
+    "problem": "Sudoku Solver",
+    "sampleInput": "board = [[\"5\",\"3\",\".\",\".\",\"7\",\".\",\".\",\".\",\".\"],[\"6\",\".\",\".\",\"1\",\"9\",\"5\",\".\",\".\",\".\"],[\".\",\"9\",\"8\",\".\",\".\",\".\",\".\",\"6\",\".\"],[\"8\",\".\",\".\",\".\",\"6\",\".\",\".\",\".\",\"3\"],[\"4\",\".\",\".\",\"8\",\".\",\"3\",\".\",\".\",\"1\"],[\"7\",\".\",\".\",\".\",\"2\",\".\",\".\",\".\",\"6\"],[\".\",\"6\",\".\",\".\",\".\",\".\",\"2\",\"8\",\".\"],[\".\",\".\",\".\",\"4\",\"1\",\"9\",\".\",\".\",\"5\"],[\".\",\".\",\".\",\".\",\"8\",\".\",\".\",\"7\",\"9\"]]",
+    "sampleOutput": "[[\"5\",\"3\",\"4\",\"6\",\"7\",\"8\",\"9\",\"1\",\"2\"],[\"6\",\"7\",\"2\",\"1\",\"9\",\"5\",\"3\",\"4\",\"8\"],[\"1\",\"9\",\"8\",\"3\",\"4\",\"2\",\"5\",\"6\",\"7\"],[\"8\",\"5\",\"9\",\"7\",\"6\",\"1\",\"4\",\"2\",\"3\"],[\"4\",\"2\",\"6\",\"8\",\"5\",\"3\",\"7\",\"9\",\"1\"],[\"7\",\"1\",\"3\",\"9\",\"2\",\"4\",\"8\",\"5\",\"6\"],[\"9\",\"6\",\"1\",\"5\",\"3\",\"7\",\"2\",\"8\",\"4\"],[\"2\",\"8\",\"7\",\"4\",\"1\",\"9\",\"6\",\"3\",\"5\"],[\"3\",\"4\",\"5\",\"2\",\"8\",\"6\",\"1\",\"7\",\"9\"]]",
+    "description": "Fill the empty cells so each row, column, and 3-by-3 box contains digits 1 through 9 exactly once."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Constraint Backtracking",
+    "problem": "Word Search II",
+    "sampleInput": "board = [[\"o\",\"a\",\"a\",\"n\"],[\"e\",\"t\",\"a\",\"e\"],[\"i\",\"h\",\"k\",\"r\"],[\"i\",\"f\",\"l\",\"v\"]], words = [\"oath\",\"pea\",\"eat\",\"rain\"]",
+    "sampleOutput": "[\"eat\",\"oath\"]",
+    "description": "Return the supplied words that can be formed by tracing horizontally or vertically adjacent board cells without reusing a cell in one word."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problem": "Power of Three",
+    "sampleInput": "n = 27",
+    "sampleOutput": "true",
+    "description": "Return whether the integer is an exact power of three."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problem": "Reverse Linked List",
+    "sampleInput": "head = [1,2,3,4,5]",
+    "sampleOutput": "[5,4,3,2,1]",
+    "description": "Reverse the links in a singly linked list and return its new head."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problem": "Finding 3-Digit Even Numbers",
+    "sampleInput": "digits = [2,1,3,0]",
+    "sampleOutput": "[102,120,130,132,210,230,302,310,312,320]",
+    "description": "Form all distinct three-digit even numbers from the supplied digits, without reusing an index, and return them in increasing order."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problem": "Unique 3-Digit Even Numbers",
+    "sampleInput": "digits = [1,2,3]",
+    "sampleOutput": "[132,312]",
+    "description": "Return all distinct three-digit even numbers that can be formed from the available digits without reusing an occurrence."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problem": "Beautiful Array",
+    "sampleInput": "n = 4",
+    "sampleOutput": "[2,1,4,3]",
+    "description": "Return a permutation of 1 through n with no indices i < j < k satisfying 2 * A[j] = A[i] + A[k]."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problem": "Swap Nodes in Pairs",
+    "sampleInput": "head = [1,2,3,4]",
+    "sampleOutput": "[2,1,4,3]",
+    "description": "Exchange adjacent nodes and leave an unpaired final node in place."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problem": "Count Collisions of Monkeys on a Polygon",
+    "sampleInput": "n = 3",
+    "sampleOutput": "6",
+    "description": "Count ways for monkeys at polygon vertices to choose clockwise or counterclockwise motion such that at least two eventually collide; return the count modulo 1,000,000,007."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problem": "Count Good Numbers",
+    "sampleInput": "n = 1",
+    "sampleOutput": "5",
+    "description": "Count digit strings of length n whose even positions use even digits and odd positions use prime digits, modulo 1,000,000,007."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problem": "Elimination Game",
+    "sampleInput": "n = 9",
+    "sampleOutput": "6",
+    "description": "Starting with 1 through n, repeatedly remove every other number while alternating left-to-right and right-to-left; return the last remaining value."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problem": "Find Kth Bit in Nth Binary String",
+    "sampleInput": "n = 3, k = 4",
+    "sampleOutput": "\"1\"",
+    "description": "Build the recursively defined binary string and return its one-based kth bit."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Letter Combinations of a Phone Number",
+    "sampleInput": "digits = \"23\"",
+    "sampleOutput": "[\"ad\",\"ae\",\"af\",\"bd\",\"be\",\"bf\",\"cd\",\"ce\",\"cf\"]",
+    "description": "Return all letter strings represented by the digit sequence using standard phone keypad mappings."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Restore IP Addresses",
+    "sampleInput": "s = \"25525511135\"",
+    "sampleOutput": "[\"255.255.11.135\",\"255.255.111.35\"]",
+    "description": "Insert three dots to form all valid IPv4 addresses from the digit string."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Combination Sum III",
+    "sampleInput": "k = 3, n = 7",
+    "sampleOutput": "[[1,2,4]]",
+    "description": "Find combinations of k distinct digits from 1 through 9 whose sum is n."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Ambiguous Coordinates",
+    "sampleInput": "s = \"(123)\"",
+    "sampleOutput": "[\"(1, 2.3)\",\"(1, 23)\",\"(1.2, 3)\",\"(12, 3)\"]",
+    "description": "Insert a comma and valid decimal points between the digits to generate every coordinate represented by the parenthesized string."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Android Unlock Patterns",
+    "sampleInput": "m = 1, n = 1",
+    "sampleOutput": "9",
+    "description": "Count valid Android unlock patterns using between m and n keys, respecting skipped-key restrictions."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Balanced K-Factor Decomposition",
+    "sampleInput": "n = 12, k = 3",
+    "sampleOutput": "[2,2,3]",
+    "description": "Return k positive factors whose product is n and whose largest and smallest values are as close as possible."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Circular Permutation in Binary Representation",
+    "sampleInput": "n = 2, start = 3",
+    "sampleOutput": "[3,2,0,1]",
+    "description": "Return a circular ordering of all n-bit values in which consecutive values, including the wraparound pair, differ by one bit, starting at start."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Closest Dessert Cost",
+    "sampleInput": "baseCosts = [1,7], toppingCosts = [3,4], target = 10",
+    "sampleOutput": "10",
+    "description": "Choose one base and zero, one, or two of each topping to make a cost closest to target; choose the lower cost on a tie."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Count Number of Maximum Bitwise-OR Subsets",
+    "sampleInput": "nums = [3,1]",
+    "sampleOutput": "2",
+    "description": "Count nonempty subsequences whose bitwise OR equals the greatest OR obtainable from any subsequence."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Factor Combinations",
+    "sampleInput": "n = 12",
+    "sampleOutput": "[[2,6],[2,2,3],[3,4]]",
+    "description": "List multiplicative decompositions of n into factors greater than one, excluding the single-factor form n itself."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Find the Punishment Number of an Integer",
+    "sampleInput": "n = 10",
+    "sampleOutput": "182",
+    "description": "Sum i squared for positive i at most n when the decimal digits of i squared can be partitioned into pieces summing to i."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Flip Game II",
+    "sampleInput": "s = \"++++\"",
+    "sampleOutput": "true",
+    "description": "Determine whether the first player can force a win by repeatedly changing an adjacent \"++\" pair to \"--\"."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Generalized Abbreviation",
+    "sampleInput": "word = \"word\"",
+    "sampleOutput": "[\"4\",\"1ord\",\"w1rd\",\"wo1d\",\"wor1\",\"2rd\",\"1o1d\",\"1or1\",\"1o2\",\"w2d\",\"w1r1\",\"wo2\",\"2r1\",\"3d\",\"w3\",\"word\"]",
+    "description": "Return all strings formed by replacing any set of nonoverlapping letter runs with their lengths."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Generate Binary Strings Without Adjacent Zeros",
+    "sampleInput": "n = 3",
+    "sampleOutput": "[\"010\",\"011\",\"101\",\"110\",\"111\"]",
+    "description": "Generate all length-n binary strings that contain no adjacent zero bits."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Iterator for Combination",
+    "sampleInput": "characters = \"abc\", combinationLength = 2, calls = [\"next\",\"hasNext\",\"next\",\"next\",\"hasNext\"]",
+    "sampleOutput": "[null,\"ab\",true,\"ac\",\"bc\",false]",
+    "description": "Provide combinations in lexicographic order through next and hasNext calls; the constructor has no returned value."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Largest Time for Given Digits",
+    "sampleInput": "arr = [1,2,3,4]",
+    "sampleOutput": "\"23:41\"",
+    "description": "Arrange all four digits to form the latest valid 24-hour time, or return an empty string if none is possible."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Letter Tile Possibilities",
+    "sampleInput": "tiles = \"AAB\"",
+    "sampleOutput": "8",
+    "description": "Count distinct nonempty strings that can be formed by arranging any number of the letter tiles."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Maximum Compatibility Score Sum",
+    "sampleInput": "students = [[1,1,0],[1,0,1]], mentors = [[1,0,0],[0,0,1]]",
+    "sampleOutput": "4",
+    "description": "Pair each student with one mentor to maximize the total number of matching answers."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problem": "Expression Add Operators",
+    "sampleInput": "num = \"123\", target = 6",
+    "sampleOutput": "[\"1*2*3\", \"1+2+3\"]",
+    "description": "Insert binary +, -, or * between digits so the resulting expressions evaluate to target; do not reorder digits or create numbers with leading zeroes."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Search & Partition",
+    "problem": "Splitting a String Into Descending Consecutive Values",
+    "sampleInput": "s = \"050043\"",
+    "sampleOutput": "true",
+    "description": "Check whether the string can be split into at least two positive integers, each one less than its predecessor."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Search & Partition",
+    "problem": "Maximum Length of a Concatenated String with Unique Characters",
+    "sampleInput": "arr = [\"un\",\"iq\",\"ue\"]",
+    "sampleOutput": "4",
+    "description": "Choose strings whose concatenation has no repeated characters and return its maximum possible length."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Search & Partition",
+    "problem": "Beautiful Arrangement",
+    "sampleInput": "n = 2",
+    "sampleOutput": "2",
+    "description": "Count permutations of 1 through n where each position and its value divide one another."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Search & Partition",
+    "problem": "Campus Bikes II",
+    "sampleInput": "workers = [[0,0],[2,1]], bikes = [[1,2],[3,3]]",
+    "sampleOutput": "6",
+    "description": "Assign one distinct bike to each worker while minimizing the total Manhattan distance."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Search & Partition",
+    "problem": "Find Unique Binary String",
+    "sampleInput": "nums = [\"01\",\"10\"]",
+    "sampleOutput": "\"00\"",
+    "description": "Return a binary string of length n that differs from every string in the given n-element list."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Search & Partition",
+    "problem": "Split a String Into the Max Number of Unique Substrings",
+    "sampleInput": "s = \"ababccc\"",
+    "sampleOutput": "5",
+    "description": "Split the string into the greatest possible number of nonempty, pairwise-distinct substrings."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Search & Partition",
+    "problem": "Palindrome Partitioning II",
+    "sampleInput": "s = \"aab\"",
+    "sampleOutput": "1",
+    "description": "Return the minimum number of cuts needed to divide the string into palindromic substrings."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Hard Backtracking",
+    "problem": "Fair Distribution of Cookies",
+    "sampleInput": "cookies = [8,15,10,20,8], k = 2",
+    "sampleOutput": "31",
+    "description": "Assign every bag to one of k children to minimize the largest total amount received by any child."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Hard Backtracking",
+    "problem": "The k-th Lexicographical String of All Happy Strings of Length n",
+    "sampleInput": "n = 3, k = 9",
+    "sampleOutput": "\"cab\"",
+    "description": "Return the kth lexicographically ordered length-n string over a,b,c with no equal adjacent letters, or empty if fewer than k exist."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Hard Backtracking",
+    "problem": "N-Queens II",
+    "sampleInput": "n = 4",
+    "sampleOutput": "2",
+    "description": "Count distinct placements of n queens on an n-by-n board with no shared row, column, or diagonal."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Hard Backtracking",
+    "problem": "Robot Room Cleaner",
+    "sampleInput": "room = [[1,1],[1,1]], start = [0,0]",
+    "sampleOutput": "void; all four reachable open cells are cleaned",
+    "description": "Use only the robot control API to clean every reachable open cell in the unknown room; the method returns no value."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Hard Backtracking",
+    "problem": "Stickers to Spell Word",
+    "sampleInput": "stickers = [\"with\",\"example\",\"science\"], target = \"thehat\"",
+    "sampleOutput": "3",
+    "description": "Return the fewest stickers needed to assemble the target letters, or -1 if impossible."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Hard Backtracking",
+    "problem": "Expression Add Operators",
+    "sampleInput": "num = \"123\", target = 6",
+    "sampleOutput": "[\"1*2*3\", \"1+2+3\"]",
+    "description": "Insert binary +, -, or * between digits so the resulting expressions evaluate to target; do not reorder digits or create numbers with leading zeroes."
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Hard Backtracking",
+    "problem": "Word Search II",
+    "sampleInput": "board = [[\"o\",\"a\",\"a\",\"n\"],[\"e\",\"t\",\"a\",\"e\"],[\"i\",\"h\",\"k\",\"r\"],[\"i\",\"f\",\"l\",\"v\"]], words = [\"oath\",\"pea\",\"eat\",\"rain\"]",
+    "sampleOutput": "[\"eat\",\"oath\"]",
+    "description": "Return the supplied words that can be formed by tracing horizontally or vertically adjacent board cells without reusing a cell in one word."
+  }
+]

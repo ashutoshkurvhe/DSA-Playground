@@ -1,0 +1,642 @@
+[
+  {
+    "structure": "String",
+    "pattern": "Frequency Counting",
+    "problem": "Check if All Characters Have Equal Number of Occurrences",
+    "sampleInput": "s = \"abacbc\"",
+    "sampleOutput": "true",
+    "description": "Return true if every character occurs the same number of times in the string."
+  },
+  {
+    "structure": "String",
+    "pattern": "Frequency Counting",
+    "problem": "Minimum Number of Steps to Make Two Strings Anagram",
+    "sampleInput": "s = \"bab\", t = \"aba\"",
+    "sampleOutput": "1",
+    "description": "Find the minimum number of character changes needed to transform s into an anagram of t."
+  },
+  {
+    "structure": "String",
+    "pattern": "Greedy & Construction",
+    "problem": "Custom Sort String",
+    "sampleInput": "order = \"cba\", s = \"cbadab\"",
+    "sampleOutput": "\"cbadab\"",
+    "description": "Reorder the characters of s according to the given character priority order and append any remaining letters afterward."
+  },
+  {
+    "structure": "String",
+    "pattern": "Frequency Counting",
+    "problem": "Find Common Characters",
+    "sampleInput": "words = [\"bella\",\"label\",\"roller\"]",
+    "sampleOutput": "[\"e\",\"l\",\"l\"]",
+    "description": "Return the letters that appear in every string at least once, preserving the original order within each string."
+  },
+  {
+    "structure": "String",
+    "pattern": "Frequency Counting",
+    "problem": "Check if One String Swap Can Make Strings Equal",
+    "sampleInput": "s1 = \"bank\", s2 = \"kanb\"",
+    "sampleOutput": "true",
+    "description": "Determine whether swapping exactly one pair of characters in s1 can make it equal to s2."
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problem": "Check If a Word Occurs As a Prefix of Any Word in a Sentence",
+    "sampleInput": "sentence = \"this is a test\", searchWord = \"is\"",
+    "sampleOutput": "2",
+    "description": "Return the 1-indexed position of the first word in the sentence that starts with the search word, or -1 if none exists."
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problem": "Check If String Is a Prefix of Array",
+    "sampleInput": "s = \"a\", words = [\"a\",\"b\"]",
+    "sampleOutput": "true",
+    "description": "Check whether the string is a prefix of the concatenation of the array items in order."
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problem": "DI String Match",
+    "sampleInput": "s = \"IDID\"",
+    "sampleOutput": "[0, 4, 1, 3, 2]",
+    "description": "Build a permutation of 0..n such that each I means the next number is larger than the previous one and each D means it is smaller."
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problem": "Reverse Words in a String III",
+    "sampleInput": "s = \"God ding\"",
+    "sampleOutput": "\"doG gniD\"",
+    "description": "Reverse the characters in every word of the sentence while keeping the word order intact."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Compare Version Numbers",
+    "sampleInput": "version1 = \"1.0.1\", version2 = \"1.0.0\"",
+    "sampleOutput": "1",
+    "description": "Compare two dot-delimited version strings and return the usual -1, 0, or 1 result."
+  },
+  {
+    "structure": "String",
+    "pattern": "Character Mapping",
+    "problem": "Word Pattern II",
+    "sampleInput": "pattern = \"abab\", s = \"redblueredblue\"",
+    "sampleOutput": "true",
+    "description": "Check whether the pattern can be mapped to the string using a bijection between pattern letters and nonempty substrings."
+  },
+  {
+    "structure": "String",
+    "pattern": "Character Mapping",
+    "problem": "Find and Replace Pattern",
+    "sampleInput": "words = [\"abc\",\"deq\",\"mee\",\"aqq\",\"dkd\",\"ccc\"], pattern = \"abb\"",
+    "sampleOutput": "[\"mee\",\"aqq\"]",
+    "description": "Return words whose letters map to the same pattern as the given word, with each pattern symbol matching a unique letter."
+  },
+  {
+    "structure": "String",
+    "pattern": "Character Mapping",
+    "problem": "Buddy Strings",
+    "sampleInput": "s = \"ab\", goal = \"ba\"",
+    "sampleOutput": "true",
+    "description": "Return true if the strings can be made equal by swapping exactly two positions, or if identical letters can be swapped."
+  },
+  {
+    "structure": "String",
+    "pattern": "Character Mapping",
+    "problem": "Word Subsets",
+    "sampleInput": "words1 = [\"amazon\",\"apple\",\"facebook\",\"google\",\"leetcode\"], words2 = [\"ec\",\"oc\",\"ceo\"]",
+    "sampleOutput": "[\"facebook\",\"leetcode\"]",
+    "description": "Return every word in words1 that contains at least all letters required by every word in words2."
+  },
+  {
+    "structure": "String",
+    "pattern": "Character Mapping",
+    "problem": "Determine if Two Strings Are Close",
+    "sampleInput": "word1 = \"abc\", word2 = \"bca\"",
+    "sampleOutput": "true",
+    "description": "Check whether two strings can be transformed into each other using letter reordering and replacement of identical letters."
+  },
+  {
+    "structure": "String",
+    "pattern": "String Matching",
+    "problem": "Repeated DNA Sequences",
+    "sampleInput": "s = \"AAAAACCCCCAAAAACCCCCCAAAAAGGGTTT\"",
+    "sampleOutput": "[\"AAAAACCCCC\",\"CCCCCAAAAA\"]",
+    "description": "List all 10-letter sequences that appear more than once in the DNA string."
+  },
+  {
+    "structure": "String",
+    "pattern": "Stack-based",
+    "problem": "Decode String",
+    "sampleInput": "s = \"3[a]2[bc]\"",
+    "sampleOutput": "\"aaabcbc\"",
+    "description": "Expand a compressed string where a number before a bracket repeats the enclosed content that many times."
+  },
+  {
+    "structure": "String",
+    "pattern": "Stack-based",
+    "problem": "Remove All Adjacent Duplicates",
+    "sampleInput": "s = \"abbaca\"",
+    "sampleOutput": "\"ca\"",
+    "description": "Repeatedly delete adjacent duplicate characters until no such pair remains."
+  },
+  {
+    "structure": "String",
+    "pattern": "KMP / Z / Rabin-Karp",
+    "problem": "Find the Index of the First Occurrence in a String",
+    "sampleInput": "haystack = \"sadbutsad\", needle = \"sad\"",
+    "sampleOutput": "0",
+    "description": "Return the first index where the needle begins in the haystack, or -1 if it is absent."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Add Strings",
+    "sampleInput": "num1 = \"11\", num2 = \"123\"",
+    "sampleOutput": "\"134\"",
+    "description": "Compute the sum of two nonnegative integer strings without converting them to full integers."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Add Binary",
+    "sampleInput": "a = \"11\", b = \"1\"",
+    "sampleOutput": "\"100\"",
+    "description": "Add two binary strings and return the result in binary form."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Base 7",
+    "sampleInput": "n = 100",
+    "sampleOutput": "\"202\"",
+    "description": "Convert a nonnegative integer to base-7 representation without using built-in base conversion helpers."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Calculate Digit Sum of a String",
+    "sampleInput": "s = \"1111122211\", k = 2",
+    "sampleOutput": "\"12\"",
+    "description": "Repeatedly group adjacent digits into chunks of size k, replace each chunk by its digit sum, and continue until one digit remains."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Capitalize the Title",
+    "sampleInput": "title = \"capiTalIze tHe titLe\"",
+    "sampleOutput": "\"Capitalize The Title\"",
+    "description": "Capitalize each word in a title while leaving words shorter than length 2 lowercase."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Check if Binary String Has at Most One Segment of Ones",
+    "sampleInput": "s = \"1001\"",
+    "sampleOutput": "false",
+    "description": "Return true if the binary string contains at most one contiguous block of ones."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Check if Numbers Are Ascending in a Sentence",
+    "sampleInput": "s = \"1 box has 2 blue 3 red 4 pens\"",
+    "sampleOutput": "true",
+    "description": "Determine whether the numbers in the sentence appear in strictly increasing order."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Circular Sentence",
+    "sampleInput": "s = \"leetcode exercises sound delightful\"",
+    "sampleOutput": "true",
+    "description": "Check whether the last character of each word matches the first character of the next word, and the last word matches the first."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Consecutive Characters",
+    "sampleInput": "s = \"aaaabaaa\"",
+    "sampleOutput": "4",
+    "description": "Return the length of the longest run of the same character in the string."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Count Asterisks",
+    "sampleInput": "s = \"a*b*c*\"",
+    "sampleOutput": "3",
+    "description": "Count the number of asterisk characters in the string."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Count Prefixes of a Given String",
+    "sampleInput": "s = \"abcab\", words = [\"a\",\"bc\",\"ab\",\"abc\",\"bcab\",\"abcab\"]",
+    "sampleOutput": "3",
+    "description": "Count how many words are prefixes of s."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Count the Number of Vowel Strings in Range",
+    "sampleInput": "s = \"aeiou\", left = 0, right = 4",
+    "sampleOutput": "2",
+    "description": "Count the number of vowels-only strings in the range [left, right] that start and end with a vowel."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Day of the Year",
+    "sampleInput": "date = \"2019-01-09\"",
+    "sampleOutput": "9",
+    "description": "Return the day number within the given year for the date string."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Defanging an IP Address",
+    "sampleInput": "address = \"1.1.1.1\"",
+    "sampleOutput": "\"1[.]1[.]1[.]1\"",
+    "description": "Replace each dot in the IPv4 address with the literal substring [.] ."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Delete Columns to Make Sorted",
+    "sampleInput": "strs = [\"cba\",\"daf\",\"ghi\"], k = 1",
+    "sampleOutput": "1",
+    "description": "Delete the minimum number of columns needed so every remaining column is sorted in nondecreasing order."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Determine if String Halves Are Alike",
+    "sampleInput": "s = \"book\"",
+    "sampleOutput": "true",
+    "description": "Check whether the two halves of the string contain the same number of vowels."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "First Letter to Appear Twice",
+    "sampleInput": "s = \"abccbaacz\"",
+    "sampleOutput": "\"c\"",
+    "description": "Return the first letter that appears twice in the string, counting only the first repeated occurrence."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Furthest Point From Origin",
+    "sampleInput": "moves = \"L\"",
+    "sampleOutput": "1",
+    "description": "Return the farthest distance from the origin after following the movement string on the plane."
+  },
+  {
+    "structure": "String",
+    "pattern": "Greedy & Construction",
+    "problem": "Remove Duplicate Letters",
+    "sampleInput": "s = \"bcabc\"",
+    "sampleOutput": "\"abc\"",
+    "description": "Remove duplicate letters while preserving the order of their first occurrence and using the smallest lexicographic result."
+  },
+  {
+    "structure": "String",
+    "pattern": "Greedy & Construction",
+    "problem": "Partition Labels",
+    "sampleInput": "s = \"ababcbacadefegdehijhklij\"",
+    "sampleOutput": "[9, 7, 8]",
+    "description": "Split the string into the minimum number of groups such that each letter appears in only one group."
+  },
+  {
+    "structure": "String",
+    "pattern": "Greedy & Construction",
+    "problem": "Minimum Number of Swaps to Make the String Balanced",
+    "sampleInput": "s = \"][][\"",
+    "sampleOutput": "1",
+    "description": "Find the minimum swaps needed to balance the bracket string by swapping adjacent brackets."
+  },
+  {
+    "structure": "String",
+    "pattern": "Subsequence & Palindromes",
+    "problem": "Break a Palindrome",
+    "sampleInput": "palindrome = \"abccba\"",
+    "sampleOutput": "\"acccba\"",
+    "description": "Change the lexicographically smallest possible character to make the string not a palindrome, if possible."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Check if Grid Satisfies Conditions",
+    "sampleInput": "grid = [[1,2,3],[3,1,2],[2,3,1]]",
+    "sampleOutput": "true",
+    "description": "Check whether each row and each column contains every value from 1 to n exactly once."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Check if Matrix Is X-Matrix",
+    "sampleInput": "matrix = [[1,2,3],[4,5,4],[7,8,9]]",
+    "sampleOutput": "false",
+    "description": "Return true if every non-diagonal element is zero and every diagonal element is non-zero."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Cyclically Shift Rows and Columns",
+    "sampleInput": "matrix = [[1,2,3],[4,5,6],[7,8,9]], k = 1",
+    "sampleOutput": "[[7,8,9],[1,2,3],[4,5,6]]",
+    "description": "Shift every row and every column cyclically by k positions to produce the transformed grid."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Find Missing and Repeated Values",
+    "sampleInput": "grid = [[1,3],[2,2]]",
+    "sampleOutput": "[2, 3]",
+    "description": "In a matrix containing each value from 1..n^2 exactly once except for one missing and one repeated value, return the repeated and missing numbers."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Flipping an Image",
+    "sampleInput": "image = [[1,1,0],[1,0,1],[0,0,0]]",
+    "sampleOutput": "[[1,0,0],[0,1,0],[1,1,1]]",
+    "description": "Reverse each row and then invert every 0 and 1 to produce the flipped image."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Image Smoother",
+    "sampleInput": "img = [[1,1,1],[1,0,1],[1,1,1]]",
+    "sampleOutput": "[[0,0,0],[0,0,0],[0,0,0]]",
+    "description": "Replace each cell with the average value of its surrounding eight neighbors, including itself."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Largest Local Values in a Matrix",
+    "sampleInput": "grid = [[9,9,8,1],[5,6,2,6],[8,2,6,4],[6,2,2,2]]",
+    "sampleOutput": "[[9,9,9],[9,9,9],[9,9,9]]",
+    "description": "For each 3x3 submatrix, report the maximum value in its center."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Matrix Diagonal Sum",
+    "sampleInput": "mat = [[1,2,3],[4,5,6],[7,8,9]]",
+    "sampleOutput": "25",
+    "description": "Return the sum of all matrix elements on the main and anti-diagonals."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Minimum Operations to Make Columns Strictly Increasing",
+    "sampleInput": "nums = [[1,2,3],[3,2,4],[5,6,7]]",
+    "sampleOutput": "2",
+    "description": "Minimize the number of row operations needed so each column becomes strictly increasing."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Modify the Matrix",
+    "sampleInput": "matrix = [[1,2,3],[4,5,6],[7,8,9]], x = 5",
+    "sampleOutput": "[[1,2,3],[4,5,6],[7,8,9]]",
+    "description": "Replace every value in each row that reaches the row maximum with the value x while keeping the row order intact."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Projection Area of 3D Shapes",
+    "sampleInput": "grid = [[1,2],[3,4]]",
+    "sampleOutput": "17",
+    "description": "Compute the sum of front, side, and top projection areas for the 3D shape described by the grid."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Richest Customer Wealth",
+    "sampleInput": "accounts = [[1,2,3],[3,2,1]]",
+    "sampleOutput": "6",
+    "description": "Return the maximum sum of money held by a single customer across his or her bank accounts."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Row With Maximum Ones",
+    "sampleInput": "mat = [[0,1,1],[1,1,1],[0,0,0]]",
+    "sampleOutput": "1",
+    "description": "Return the index of the row with the greatest number of ones, preferring the smallest index when tied."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Shift 2D Grid",
+    "sampleInput": "grid = [[1,2],[3,4]], k = 1",
+    "sampleOutput": "[[4,1],[2,3]]",
+    "description": "Shift the grid values by k positions in the flattened row-major order while preserving the shape."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Special Positions in a Binary Matrix",
+    "sampleInput": "mat = [[1,0,0],[0,0,1],[1,0,0]]",
+    "sampleOutput": "2",
+    "description": "Count positions that are the only 1 in their row and their column."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Surface Area of 3D Shapes",
+    "sampleInput": "grid = [[2]]",
+    "sampleOutput": "10",
+    "description": "Compute the total surface area of the 3D shape made by stacking unit cubes on the grid."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Valid Word Square",
+    "sampleInput": "words = [\"abcd\",\"bnrt\",\"crm\",\"dt\"]",
+    "sampleOutput": "true",
+    "description": "Check whether the words form a valid word square in which each row mirrors the column of the same index."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Spiral Matrix II",
+    "sampleInput": "n = 3",
+    "sampleOutput": "[[1,2,3],[8,9,4],[7,6,5]]",
+    "description": "Generate an n by n matrix filled in spiral order starting from 1."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Diagonal Traverse",
+    "sampleInput": "mat = [[1,2,3],[4,5,6],[7,8,9]]",
+    "sampleOutput": "[1,2,4,7,5,3,6,8,9]",
+    "description": "Traverse the matrix diagonally from top-left to bottom-right, alternating direction on each diagonal."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Diagonal Traverse II",
+    "sampleInput": "nums = [[1,2,3],[4,5,6],[7,8,9]]",
+    "sampleOutput": "[1,2,4,3,5,7,6,8,9]",
+    "description": "Traverse the diagonals of a 2D array from top-left to bottom-right while preserving diagonal order."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problem": "Find Valid Matrix Given Row and Column Sums",
+    "sampleInput": "rowSum = [1,2,3], colSum = [3,3]",
+    "sampleOutput": "[[1,0],[2,1],[0,2]]",
+    "description": "Construct a matrix with the given row and column sums using nonnegative integers."
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Matrix Search",
+    "problem": "Count Negative Numbers in a Sorted Matrix",
+    "sampleInput": "grid = [[4,3,2],[-1,-1,-2],[0,1,2]]",
+    "sampleOutput": "3",
+    "description": "Count how many negative values appear in the matrix, which is sorted row-wise and column-wise."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Count Valid Prefixes",
+    "sampleInput": "s = \"ababa\", words = [\"a\",\"ab\",\"aba\",\"ababa\"]",
+    "sampleOutput": "3",
+    "description": "Return the number of words that are valid prefixes of s."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Cells in a Range on an Excel Sheet",
+    "sampleInput": "s = \"K1:L2\"",
+    "sampleOutput": "[\"K1\",\"K2\",\"L1\",\"L2\"]",
+    "description": "List every cell in the inclusive range from the first coordinate to the second coordinate."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Check if Two Chessboard Squares Have the Same Color",
+    "sampleInput": "coordinates1 = \"a1\", coordinates2 = \"c3\"",
+    "sampleOutput": "true",
+    "description": "Return true if two chessboard squares have the same color, determined by the parity of their row and column sums."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Find Words Containing Character",
+    "sampleInput": "words = [\"leet\",\"code\"], x = \"e\"",
+    "sampleOutput": "[0, 1]",
+    "description": "Return the indices of words containing the given character, preserving original order."
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problem": "Find First Palindromic String in the Array",
+    "sampleInput": "words = [\"abc\",\"car\",\"ada\",\"racecar\",\"cool\"]",
+    "sampleOutput": "\"ada\"",
+    "description": "Return the first palindromic string in the array, or an empty string if none exists."
+  },
+  {
+    "structure": "String",
+    "pattern": "Window Variants",
+    "problem": "Longest Substring with At Most K Distinct Characters",
+    "sampleInput": "s = \"eceba\", k = 2",
+    "sampleOutput": "3",
+    "description": "Find the length of the longest substring containing at most k distinct characters."
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problem": "Detect Capital",
+    "sampleInput": "word = \"USA\"",
+    "sampleOutput": "true",
+    "description": "Return true if the word matches one of the standard capitalization patterns: all uppercase, all lowercase, or only the first letter uppercase."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Complement Lookup",
+    "problem": "Two Sum IV",
+    "sampleInput": "root = [5,3,6,2,4,null,7], k = 9",
+    "sampleOutput": "true",
+    "description": "Check whether a BST contains two values whose sum is the target k."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Complement Lookup",
+    "problem": "Pairs of Songs Divisible by 60",
+    "sampleInput": "time = [30,20,150,100,40]",
+    "sampleOutput": "3",
+    "description": "Count pairs of song lengths whose combined total is divisible by 60."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Complement Lookup",
+    "problem": "Number of Pairs of Interchangeable Rectangles",
+    "sampleInput": "rectangles = [[4,8],[3,6],[6,8],[10,20]]",
+    "sampleOutput": "6",
+    "description": "Count pairs of rectangles whose width-to-height ratios are equal."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Check Distances Between Same Letters",
+    "sampleInput": "s = \"abacb\", distance = [1,2,3,4,5,6,7,8,9,10]",
+    "sampleOutput": "true",
+    "description": "Verify that every pair of identical letters is separated by exactly the specified number of positions."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Check if Number Has Equal Digit Count and Digit Value",
+    "sampleInput": "num = \"1210\"",
+    "sampleOutput": "true",
+    "description": "Return true when each distinct digit appears exactly as many times as its value indicates."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Count Odd Letters from Number",
+    "sampleInput": "n = 123456",
+    "sampleOutput": "3",
+    "description": "Count how many digits in the number are odd."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Count Residue Prefixes",
+    "sampleInput": "nums = [2,3,5,7]",
+    "sampleOutput": "3",
+    "description": "Count prefix sums that are congruent to a residue class modulo a fixed value."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Destination City",
+    "sampleInput": "paths = [[\"London\",\"New York\"],[\"New York\",\"Lima\"],[\"Lima\",\"Sao Paulo\"]]",
+    "sampleOutput": "\"Sao Paulo\"",
+    "description": "Return the city that is never a starting point in a list of travel routes."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Group the People Given the Group Size They Belong To",
+    "sampleInput": "groupSizes = [3,3,3,3,3,1,3]",
+    "sampleOutput": "[[5],[0,1,2,3,4,6]]",
+    "description": "Partition people with the same group size into groups of exactly that size."
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problem": "Filter Characters by Frequency",
+    "sampleInput": "s = \"eceba\", k = 2",
+    "sampleOutput": "\"eeb\"",
+    "description": "Keep only characters whose frequency is at least k, preserving their original order."
+  }
+]

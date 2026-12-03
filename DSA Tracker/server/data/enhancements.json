@@ -1,0 +1,3200 @@
+[
+  {
+    "structure": "Array",
+    "pattern": "Traversal & Basics",
+    "problems": [
+      "Find Numbers with Even Number of Digits",
+      "Check If N and Its Double Exist",
+      "Can Make Arithmetic Progression From Sequence",
+      "Array With Elements Not Equal to Average of Neighbors",
+      "Find the Original Array of Prefix Xor"
+    ],
+    "problemGuides": {
+      "Running Sum of 1d Array": {
+        "description": "Given an integer array, return a new array where each position contains the sum of all input values up to that position.",
+        "sampleInput": "nums = [1, 2, 3, 4]",
+        "sampleOutput": "[1, 3, 6, 10]",
+        "constraints": [
+          "1 <= nums.length <= 1000",
+          "-10^6 <= nums[i] <= 10^6"
+        ],
+        "notes": [
+          "The running total at index i includes nums[i].",
+          "A single left-to-right pass is sufficient."
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n) output"
+      },
+      "Find Pivot Index": {
+        "description": "Find the leftmost index where the sum of values strictly to its left equals the sum strictly to its right. Return -1 if no such index exists.",
+        "sampleInput": "nums = [1, 7, 3, 6, 5, 6]",
+        "sampleOutput": "3",
+        "constraints": [
+          "1 <= nums.length <= 10^4",
+          "-1000 <= nums[i] <= 1000"
+        ],
+        "notes": [
+          "The pivot value is excluded from both side sums.",
+          "Track the left sum and derive the right sum from the total."
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      },
+      "Best Time to Buy and Sell Stock": {
+        "description": "Given daily stock prices, choose one day to buy and a later day to sell. Return the maximum profit, or zero if no positive profit is possible.",
+        "sampleInput": "prices = [7, 1, 5, 3, 6, 4]",
+        "sampleOutput": "5",
+        "constraints": [
+          "1 <= prices.length <= 10^5",
+          "0 <= prices[i] <= 10^4"
+        ],
+        "notes": [
+          "The buy day must come before the sell day.",
+          "Maintain the lowest price seen so far."
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      }
+    }
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problems": [
+      "4Sum",
+      "3Sum Closest",
+      "Remove Duplicates from Sorted Array II",
+      "Boats to Save People",
+      "Minimum Size Subarray Sum"
+    ],
+    "problemGuides": {
+      "Move Zeroes": {
+        "description": "Move every zero in the array to the end while preserving the relative order of the non-zero values. Modify the array in place.",
+        "sampleInput": "nums = [0, 1, 0, 3, 12]",
+        "sampleOutput": "[1, 3, 12, 0, 0]",
+        "constraints": [
+          "1 <= nums.length <= 10^4",
+          "-2^31 <= nums[i] <= 2^31 - 1"
+        ],
+        "notes": [
+          "Keep the relative order of non-zero values.",
+          "The required operation is in-place."
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      },
+      "Two Sum II": {
+        "description": "Given a sorted, 1-indexed array and a target, return the 1-based positions of the two values whose sum equals the target. Exactly one answer exists.",
+        "sampleInput": "numbers = [2, 7, 11, 15], target = 9",
+        "sampleOutput": "[1, 2]",
+        "constraints": [
+          "2 <= numbers.length <= 3 * 10^4",
+          "-1000 <= numbers[i] <= 1000",
+          "numbers is sorted in non-decreasing order"
+        ],
+        "notes": [
+          "Use 1-based answer indices.",
+          "The input array must not be modified."
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      },
+      "3Sum": {
+        "description": "Return all unique triplets of distinct array positions whose values sum to zero. The result must not contain duplicate triplets.",
+        "sampleInput": "nums = [-1, 0, 1, 2, -1, -4]",
+        "sampleOutput": "[[-1, -1, 2], [-1, 0, 1]]",
+        "constraints": [
+          "3 <= nums.length <= 3000",
+          "-10^5 <= nums[i] <= 10^5"
+        ],
+        "notes": [
+          "Triplet order does not matter.",
+          "Sort first, then skip repeated values to avoid duplicate triplets."
+        ],
+        "timeComplexity": "O(n^2)",
+        "spaceComplexity": "O(1) auxiliary, excluding output"
+      },
+      "Container With Most Water": {
+        "description": "Each array value is a vertical line height at its index. Choose two lines that, together with the x-axis, hold the greatest possible amount of water.",
+        "sampleInput": "height = [1, 8, 6, 2, 5, 4, 8, 3, 7]",
+        "sampleOutput": "49",
+        "constraints": [
+          "2 <= height.length <= 10^5",
+          "0 <= height[i] <= 10^4"
+        ],
+        "notes": [
+          "Area is width multiplied by the shorter boundary height.",
+          "Move the pointer at the shorter boundary."
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      }
+    }
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problems": [
+      "Number of Sub-arrays of Size K and Average",
+      "Maximum Number of Vowels in a Substring of Given Length",
+      "Longest Subarray of 1's After Deleting One Element",
+      "Minimum Operations to Reduce X to Zero"
+    ],
+    "problemGuides": {
+      "Maximum Average Subarray I": {
+        "description": "For an integer array and a window length k, find the contiguous subarray of exactly k elements with the largest average.",
+        "sampleInput": "nums = [1, 12, -5, -6, 50, 3], k = 4",
+        "sampleOutput": "12.75",
+        "constraints": [
+          "1 <= k <= nums.length <= 10^5",
+          "-10^4 <= nums[i] <= 10^4"
+        ],
+        "notes": [
+          "Maximizing the average is equivalent to maximizing the window sum because k is fixed.",
+          "Divide the maximum sum by k for the final result."
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      },
+      "Minimum Size Subarray Sum": {
+        "description": "Given positive integers and a target, return the smallest length of a contiguous subarray whose sum is at least the target. Return zero if none exists.",
+        "sampleInput": "target = 7, nums = [2, 3, 1, 2, 4, 3]",
+        "sampleOutput": "2",
+        "constraints": [
+          "1 <= target <= 10^9",
+          "1 <= nums.length <= 10^5",
+          "1 <= nums[i] <= 10^4"
+        ],
+        "notes": [
+          "Positive values make the sliding-window sum monotonic as boundaries move.",
+          "Shrink the left side while the target remains satisfied."
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      }
+    }
+  },
+  {
+    "structure": "Array",
+    "pattern": "Prefix Sum",
+    "problems": [
+      "Find the Highest Altitude",
+      "Range Sum of Sorted Subarray Sums",
+      "Find the Middle Index in Array",
+      "Maximum Points You Can Obtain from Cards"
+    ],
+    "problemGuides": {
+      "Product of Array Except Self": {
+        "description": "Return an output array where each position is the product of every input value except the value at that same position. Do not use division.",
+        "sampleInput": "nums = [1, 2, 3, 4]",
+        "sampleOutput": "[24, 12, 8, 6]",
+        "constraints": [
+          "2 <= nums.length <= 10^5",
+          "-30 <= nums[i] <= 30",
+          "The product of any prefix or suffix fits in a 32-bit integer."
+        ],
+        "notes": [
+          "Build prefix products, then multiply by suffix products.",
+          "The output array does not count as auxiliary space."
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1) auxiliary, excluding output"
+      }
+    }
+  },
+  {
+    "structure": "Array",
+    "pattern": "Binary Search",
+    "problems": [
+      "Search a 2D Matrix",
+      "Find K Closest Elements",
+      "Kth Missing Positive Number",
+      "Time Based Key-Value Store"
+    ],
+    "problemGuides": {
+      "Binary Search": {
+        "description": "Given a sorted array of distinct integers and a target, return its index if present; otherwise return -1.",
+        "sampleInput": "nums = [-1, 0, 3, 5, 9, 12], target = 9",
+        "sampleOutput": "4",
+        "constraints": [
+          "1 <= nums.length <= 10^4",
+          "-10^4 < nums[i], target < 10^4",
+          "All values in nums are distinct and nums is sorted ascending."
+        ],
+        "notes": [
+          "Maintain a search interval and discard half after each comparison.",
+          "Use a midpoint calculation that avoids integer overflow in fixed-width languages."
+        ],
+        "timeComplexity": "O(log n)",
+        "spaceComplexity": "O(1)"
+      }
+    }
+  },
+  {
+    "structure": "Array",
+    "pattern": "Kadane",
+    "problems": [
+      "Maximum Subarray Sum with One Deletion",
+      "K-Concatenation Maximum Sum",
+      "Maximum Absolute Sum of Any Subarray"
+    ],
+    "problemGuides": {
+      "Maximum Subarray": {
+        "description": "Find the non-empty contiguous subarray with the greatest possible sum and return that sum.",
+        "sampleInput": "nums = [-2, 1, -3, 4, -1, 2, 1, -5, 4]",
+        "sampleOutput": "6",
+        "constraints": [
+          "1 <= nums.length <= 10^5",
+          "-10^4 <= nums[i] <= 10^4"
+        ],
+        "notes": [
+          "At each index, either extend the previous best-ending subarray or start a new one.",
+          "The subarray must contain at least one element."
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      }
+    }
+  },
+  {
+    "structure": "Array",
+    "pattern": "Greedy",
+    "problems": [
+      "Partition Labels",
+      "Hand of Straights",
+      "Maximum Length of Pair Chain",
+      "Minimum Number of Arrows to Burst Balloons"
+    ]
+  },
+  {
+    "structure": "Array",
+    "pattern": "Merge Intervals",
+    "problems": [
+      "Summary Ranges",
+      "Employee Free Time",
+      "Minimum Interval to Include Each Query",
+      "Minimum Number of Arrows to Burst Balloons"
+    ]
+  },
+  {
+    "structure": "Array",
+    "pattern": "Hard Array Problems",
+    "problems": [
+      "First Missing Positive",
+      "Trapping Rain Water",
+      "Count of Smaller Numbers After Self",
+      "Maximum Sum of 3 Non-Overlapping Subarrays"
+    ]
+  },
+  {
+    "structure": "String",
+    "pattern": "Frequency Counting",
+    "problems": [
+      "Find Words That Can Be Formed by Characters",
+      "Check if All Characters Have Equal Number of Occurrences",
+      "Minimum Number of Steps to Make Two Strings Anagram",
+      "Custom Sort String"
+    ]
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problems": [
+      "Valid Palindrome III",
+      "Longest Palindromic Substring",
+      "Reverse Words in a String",
+      "Reverse Words in a String III",
+      "Compare Version Numbers"
+    ]
+  },
+  {
+    "structure": "String",
+    "pattern": "Sliding Window",
+    "problems": [
+      "Longest Substring Without Repeating Characters",
+      "Minimum Window Substring",
+      "Permutation in String",
+      "Find All Anagrams in a String",
+      "Longest Repeating Character Replacement"
+    ]
+  },
+  {
+    "structure": "String",
+    "pattern": "Character Mapping",
+    "problems": [
+      "Word Pattern II",
+      "Find and Replace Pattern",
+      "Buddy Strings",
+      "Isomorphic Strings"
+    ]
+  },
+  {
+    "structure": "String",
+    "pattern": "KMP / Z / Rabin-Karp",
+    "problems": [
+      "Find the Index of the First Occurrence in a String",
+      "Repeated String Match",
+      "Shortest Palindrome",
+      "Longest Happy Prefix",
+      "Distinct Echo Substrings"
+    ]
+  },
+  {
+    "structure": "String",
+    "pattern": "Subsequence & Palindromes",
+    "problems": [
+      "Longest Palindromic Subsequence",
+      "Palindromic Substrings",
+      "Count Different Palindromic Subsequences",
+      "Longest Common Subsequence"
+    ]
+  },
+  {
+    "structure": "String",
+    "pattern": "Advanced Strings",
+    "problems": [
+      "Wildcard Matching",
+      "Regular Expression Matching",
+      "Distinct Subsequences",
+      "Interleaving String"
+    ]
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problems": [
+      "Diagonal Traverse",
+      "Diagonal Traverse II",
+      "Find Valid Matrix Given Row and Column Sums",
+      "Lucky Numbers in a Matrix"
+    ]
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Matrix Search",
+    "problems": [
+      "Search a 2D Matrix",
+      "Search a 2D Matrix II",
+      "Kth Smallest Element in a Sorted Matrix",
+      "Find a Peak Element II"
+    ]
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Islands & Regions",
+    "problems": [
+      "Number of Islands",
+      "Surrounded Regions",
+      "Flood Fill",
+      "Count Sub Islands",
+      "Number of Closed Islands"
+    ]
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Grid DP / Shortest Path",
+    "problems": [
+      "Minimum Path Sum",
+      "Unique Paths II",
+      "Minimum Falling Path Sum",
+      "Number of Increasing Paths in a Grid"
+    ]
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problems": [
+      "Find All Anagrams in a String",
+      "Group the People Given the Group Size They Belong To",
+      "Uncommon Words from Two Sentences",
+      "Find Players With Zero or One Losses"
+    ]
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Prefix Sum + HashMap",
+    "problems": [
+      "Count Number of Nice Subarrays",
+      "Make Sum Divisible by P",
+      "Contiguous Array",
+      "Subarray Sums Divisible by K"
+    ]
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Top-K Frequency",
+    "problems": [
+      "Top K Frequent Elements",
+      "K Closest Points to Origin",
+      "Frequency of the Most Frequent Element",
+      "Sort Characters By Frequency"
+    ]
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Pairs & Triplets",
+    "problems": [
+      "Four Sum",
+      "Number of Good Pairs",
+      "Pairs of Songs With Total Durations Divisible by 60",
+      "Count Pairs Whose Sum Is Less than Target"
+    ]
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Traversal & Basics",
+    "problems": [
+      "Remove Duplicates from Sorted List",
+      "Delete the Middle Node of a Linked List",
+      "Swapping Nodes in a Linked List",
+      "Split Linked List in Parts"
+    ]
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Reversal",
+    "problems": [
+      "Reverse Nodes in Even Length Groups",
+      "Reverse Linked List in Groups of Given Size",
+      "Swap Nodes in Pairs"
+    ]
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Reordering",
+    "problems": [
+      "Reorder List",
+      "Odd Even Linked List",
+      "Rotate List",
+      "Split Linked List in Parts",
+      "Maximum Twin Sum of a Linked List"
+    ]
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Circular & Doubly",
+    "problems": [
+      "Design Browser History",
+      "Design Front Middle Back Queue",
+      "Flatten a Multilevel Doubly Linked List"
+    ]
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problems": [
+      "132 Pattern",
+      "Maximum Width Ramp",
+      "Sum of Subarray Ranges",
+      "Number of Visible People in a Queue",
+      "Steps to Make Array Non-decreasing"
+    ]
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Histogram",
+    "problems": [
+      "Maximal Rectangle",
+      "Largest Rectangle in Histogram",
+      "Number of Submatrices That Sum to Target"
+    ]
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Parentheses",
+    "problems": [
+      "Minimum Remove to Make Valid Parentheses",
+      "Minimum Add to Make Parentheses Valid",
+      "Minimum Insertions to Balance a Parentheses String",
+      "Score of Parentheses"
+    ]
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Expression",
+    "problems": [
+      "Basic Calculator II",
+      "Basic Calculator III",
+      "Expression Add Operators",
+      "Parsing A Boolean Expression"
+    ]
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Multi-source BFS",
+    "problems": [
+      "Rotting Oranges",
+      "01 Matrix",
+      "As Far from Land as Possible",
+      "Shortest Bridge",
+      "Map of Highest Peak"
+    ]
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "BFS Classics",
+    "problems": [
+      "Word Ladder",
+      "Open the Lock",
+      "Minimum Knight Moves",
+      "Snakes and Ladders",
+      "Minimum Genetic Mutation"
+    ]
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Hard BFS",
+    "problems": [
+      "Shortest Path in a Grid with Obstacles Elimination",
+      "Minimum Moves to Move a Box to Their Target Location",
+      "Escape the Spreading Fire"
+    ]
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problems": [
+      "Count Good Nodes in Binary Tree",
+      "Find a Corresponding Node of a Binary Tree in a Clone",
+      "Maximum Difference Between Node and Ancestor",
+      "Binary Tree Cameras"
+    ]
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Path Problems",
+    "problems": [
+      "Sum Root to Leaf Numbers",
+      "Path Sum IV",
+      "Path Sum III",
+      "Longest Univalue Path",
+      "Binary Tree Maximum Path Sum"
+    ]
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Construction",
+    "problems": [
+      "Construct Binary Tree from Preorder and Postorder Traversal",
+      "Construct Binary Tree from String",
+      "Construct Binary Search Tree from Preorder Traversal"
+    ]
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Views & Pointers",
+    "problems": [
+      "Populating Next Right Pointers in Each Node",
+      "All Nodes Distance K in Binary Tree",
+      "Find Bottom Left Tree Value",
+      "Vertical Order Traversal"
+    ]
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Serialization / Views",
+    "problems": [
+      "Serialize and Deserialize BST",
+      "Binary Tree Vertical Order Traversal",
+      "Boundary of Binary Tree",
+      "Find Duplicate Subtrees"
+    ]
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Iterators & Queries",
+    "problems": [
+      "Closest Binary Search Tree Value",
+      "Find Mode in Binary Search Tree",
+      "Convert BST to Greater Tree",
+      "Inorder Successor in BST"
+    ]
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Construction",
+    "priority": "S",
+    "problems": [
+      "Convert Sorted Array to Binary Search Tree",
+      "Construct Binary Search Tree from Preorder Traversal",
+      "Balance a Binary Search Tree",
+      "Unique Binary Search Trees",
+      "Unique Binary Search Trees II"
+    ]
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problems": [
+      "K Closest Points to Origin",
+      "Find K Pairs with Smallest Sums",
+      "Top K Frequent Words",
+      "Kth Largest Element in an Array",
+      "Maximum Subsequence Score"
+    ]
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Merge K / Scheduling",
+    "problems": [
+      "Smallest Range Covering Elements from K Lists",
+      "Find K Pairs with Smallest Sums",
+      "Minimum Cost to Hire K Workers",
+      "IPO",
+      "Task Scheduler"
+    ]
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Heap Basics",
+    "problems": [
+      "Last Stone Weight",
+      "Kth Largest Element in a Stream",
+      "Seat Reservation Manager",
+      "Take Gifts From the Richest Pile"
+    ]
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problems": [
+      "Word Ladder",
+      "Open the Lock",
+      "Snakes and Ladders",
+      "Shortest Path Visiting All Nodes",
+      "Shortest Path with Alternating Colors"
+    ]
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problems": [
+      "Sequence Reconstruction",
+      "Parallel Courses",
+      "Parallel Courses III",
+      "Minimum Height Trees",
+      "Find All Possible Recipes from Given Supplies"
+    ]
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Dijkstra",
+    "problems": [
+      "Path With Minimum Effort",
+      "Network Delay Time",
+      "Swim in Rising Water",
+      "Minimum Cost to Make at Least One Valid Path in a Grid",
+      "The Maze III"
+    ]
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Advanced Graph",
+    "problems": [
+      "Critical Connections in a Network",
+      "Maximum Candies You Can Get from Boxes",
+      "Reachable Nodes In Subdivided Graph",
+      "Minimize Malware Spread",
+      "Bus Routes"
+    ]
+  },
+  {
+    "structure": "Graph",
+    "pattern": "MST / SCC",
+    "problems": [
+      "Connecting Cities With Minimum Cost",
+      "Optimize Water Distribution in a Village",
+      "Find Critical and Pseudo-Critical Edges in Minimum Spanning Tree",
+      "Number of Operations to Make Network Connected"
+    ]
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Prefix Search",
+    "problems": [
+      "Longest Word in Dictionary",
+      "Prefix and Suffix Search",
+      "Map Sum Pairs",
+      "Replace Words",
+      "Search Suggestions System"
+    ]
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Trie + DFS / Bitwise",
+    "problems": [
+      "Word Search II",
+      "Maximum XOR of Two Numbers in an Array",
+      "Maximum XOR With an Element From Array",
+      "Stream of Characters"
+    ]
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Autocomplete",
+    "problems": [
+      "Search Suggestions System",
+      "Design Search Autocomplete System",
+      "Typeahead Search"
+    ]
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problems": [
+      "Number of Provinces",
+      "Graph Valid Tree",
+      "Satisfiability of Equality Equations",
+      "Accounts Merge",
+      "Number of Islands"
+    ]
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Applications",
+    "problems": [
+      "Accounts Merge",
+      "Similar String Groups",
+      "Smallest String With Swaps",
+      "Number of Islands II",
+      "Maximize Distance to Closest Person"
+    ]
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Hard DSU",
+    "problems": [
+      "Bricks Falling When Hit",
+      "Number of Good Paths",
+      "Redundant Connection II",
+      "Minimize Malware Spread"
+    ]
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problems": [
+      "Bitwise ORs of Subarrays",
+      "Minimum One Bit Operations to Make Integers Zero",
+      "Find the K-th Character in String Game II",
+      "Maximum XOR for Each Query"
+    ]
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Subsets / Bitmask DP",
+    "problems": [
+      "Maximum Length of a Concatenated String with Unique Characters",
+      "Can I Win",
+      "Partition to K Equal Sum Subsets",
+      "Minimum Incompatibility"
+    ]
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bitmask DP",
+    "problems": [
+      "Minimum Cost to Connect Two Groups of Points",
+      "Find the Shortest Superstring",
+      "Smallest Sufficient Team",
+      "Maximum Students Taking Exam"
+    ]
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Subsets / Combinations",
+    "problems": [
+      "Combination Sum III",
+      "Combination Sum IV",
+      "Combinations",
+      "Letter Combinations of a Phone Number",
+      "The Number of Beautiful Subsets"
+    ]
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Constraint Backtracking",
+    "problems": [
+      "Word Search",
+      "Word Search II",
+      "N-Queens II",
+      "Restore IP Addresses"
+    ]
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Search & Partition",
+    "problems": [
+      "Palindrome Partitioning II",
+      "Split a String Into the Max Number of Unique Substrings",
+      "Maximum Length of a Concatenated String with Unique Characters",
+      "Beautiful Arrangement"
+    ]
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Hard Backtracking",
+    "problems": [
+      "N-Queens II",
+      "Robot Room Cleaner",
+      "Expression Add Operators",
+      "Word Search II",
+      "Stickers to Spell Word"
+    ]
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Fibonacci Style",
+    "problems": [
+      "House Robber II",
+      "Paint House",
+      "Min Cost Climbing Stairs",
+      "Delete and Earn",
+      "Domino and Tromino Tiling"
+    ]
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problems": [
+      "Minimum Cost For Tickets",
+      "Maximum Alternating Subsequence Sum",
+      "Longest Ideal Subsequence",
+      "Frog Jump",
+      "Integer Break"
+    ]
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "2D / Grid DP",
+    "problems": [
+      "Dungeon Game",
+      "Cherry Pickup",
+      "Minimum Falling Path Sum",
+      "Out of Boundary Paths",
+      "Number of Increasing Paths in a Grid"
+    ]
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Knapsack Variants",
+    "problems": [
+      "Tallest Billboard",
+      "Profitable Schemes",
+      "Number of Dice Rolls With Target Sum",
+      "Last Stone Weight II",
+      "Minimum Incompatibility"
+    ]
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "String DP",
+    "problems": [
+      "Distinct Subsequences",
+      "Interleaving String",
+      "Regular Expression Matching",
+      "Wildcard Matching",
+      "Longest Palindromic Subsequence"
+    ]
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Grid DP More",
+    "problems": [
+      "Cherry Pickup",
+      "Cherry Pickup II",
+      "Minimum Falling Path Sum",
+      "Longest Increasing Path in a Matrix",
+      "Maximum Non-Negative Product in a Matrix"
+    ]
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Stock Problems",
+    "problems": [
+      "Best Time to Buy and Sell Stock with Cooldown",
+      "Best Time to Buy and Sell Stock with Transaction Fee",
+      "Best Time to Buy and Sell Stock IV"
+    ]
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Interval DP",
+    "problems": [
+      "Strange Printer",
+      "Minimum Cost to Merge Stones",
+      "Minimum Cost Tree From Leaf Values",
+      "Minimum Cost to Cut a Stick",
+      "Remove Boxes"
+    ]
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Hard DP",
+    "problems": [
+      "Super Egg Drop",
+      "Burst Balloons",
+      "Regular Expression Matching",
+      "Distinct Subsequences",
+      "Cherry Pickup"
+    ]
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Fenwick Tree (BIT)",
+    "problems": [
+      "Count of Smaller Numbers After Self",
+      "Range Sum Query - Mutable",
+      "Reverse Pairs",
+      "Create Sorted Array through Instructions"
+    ]
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Segment Tree",
+    "problems": [
+      "My Calendar II",
+      "My Calendar III",
+      "Falling Squares",
+      "Count of Smaller Numbers After Self",
+      "The Skyline Problem"
+    ]
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Range Queries",
+    "problems": [
+      "Range Sum Query 2D - Mutable",
+      "Range Module",
+      "Count of Smaller Numbers After Self",
+      "Handling Sum Queries After Update"
+    ]
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Number Basics",
+    "problems": [
+      "Integer to English Words",
+      "Happy Number",
+      "Add Digits",
+      "Minimum Moves to Equal Array Elements",
+      "Count Primes"
+    ]
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "GCD / Modular",
+    "problems": [
+      "Basic Calculator",
+      "Fraction Addition and Subtraction",
+      "Multiply Strings",
+      "Greatest Common Divisor of Strings"
+    ]
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Geometry & Sampling",
+    "problems": [
+      "Max Points on a Line",
+      "Line Reflection",
+      "Erect the Fence",
+      "Minimum Area Rectangle",
+      "Detect Squares"
+    ]
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Combinatorics",
+    "problems": [
+      "Pascal's Triangle",
+      "Pascal's Triangle II",
+      "Unique Paths",
+      "Unique Paths II",
+      "Count Ways to Build Good Strings"
+    ]
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Number Theory",
+    "problems": [
+      "Super Pow",
+      "Ugly Number III",
+      "Consecutive Numbers Sum",
+      "Find the Smallest Divisor Given a Threshold",
+      "Count Primes"
+    ]
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problems": [
+      "Sort an Array",
+      "Sort Colors",
+      "Sort List",
+      "Largest Number",
+      "Maximum Gap",
+      "Maximize Expression of Three Elements"
+    ],
+    "difficultyOverrides": {
+      "Maximize Expression of Three Elements": "Easy"
+    }
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problems": [
+      "Kth Smallest Element in a Sorted Matrix",
+      "Find K Closest Elements",
+      "Kth Missing Positive Number",
+      "Search a 2D Matrix"
+    ]
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Advanced",
+    "problems": [
+      "Median of Two Sorted Arrays",
+      "Kth Smallest Number in Multiplication Table",
+      "Find in Mountain Array",
+      "Minimum Number of Days to Make m Bouquets"
+    ]
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problems": [
+      "Design Twitter",
+      "Design Authentication Manager",
+      "Design a Food Rating System",
+      "Design a Text Editor",
+      "Design Underground System"
+    ]
+  },
+  {
+    "structure": "Design",
+    "pattern": "Hard Design",
+    "problems": [
+      "LFU Cache",
+      "Design Search Autocomplete System",
+      "Design In-Memory File System",
+      "Design Excel Sum Formula",
+      "Design Skiplist"
+    ]
+  },
+  {
+    "structure": "Array",
+    "pattern": "Fast & Slow Pointers",
+    "problems": [
+      "Find the Duplicate Number",
+      "Circular Array Loop"
+    ]
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sweep Line",
+    "problems": [
+      "Meeting Rooms II",
+      "Car Pooling",
+      "The Number of Flowers in Full Bloom",
+      "The Skyline Problem",
+      "My Calendar III"
+    ]
+  },
+  {
+    "structure": "Array",
+    "pattern": "Binary Search on Answer",
+    "problems": [
+      "Minimum Speed to Arrive on Time",
+      "Find the Smallest Divisor Given a Threshold",
+      "Magnetic Force Between Two Balls",
+      "Minimized Maximum of Products Distributed to Any Store",
+      "Maximum Candies Allocated to K Children",
+      "Minimize Max Distance to Gas Station"
+    ]
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Fast & Slow Pointers",
+    "problems": [
+      "Remove Linked List Elements",
+      "Palindrome Linked List",
+      "Reorder List"
+    ]
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problems": [
+      "Sum of Subarray Minimums",
+      "Final Prices With a Special Discount in a Shop",
+      "Car Fleet"
+    ]
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Monotonic Deque",
+    "problems": [
+      "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
+      "Constrained Subsequence Sum",
+      "Maximum Number of Robots Within Budget"
+    ]
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS / DFS",
+    "problems": [
+      "Is Graph Bipartite?",
+      "Possible Bipartition",
+      "Minimum Genetic Mutation",
+      "Shortest Bridge"
+    ]
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problems": [
+      "Course Schedule",
+      "Find Eventual Safe States",
+      "Sort Items by Groups Respecting Dependencies"
+    ]
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problems": [
+      "Minimum Genetic Mutation",
+      "Shortest Bridge",
+      "Shortest Path in a Grid with Obstacles Elimination"
+    ]
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Union-Find",
+    "problems": [
+      "Accounts Merge",
+      "Most Stones Removed with Same Row or Column",
+      "Number of Operations to Make Network Connected",
+      "Satisfiability of Equality Equations"
+    ]
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Prefix Search",
+    "problems": [
+      "Longest Common Prefix",
+      "Longest Word in Dictionary",
+      "Number of Matching Subsequences"
+    ]
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problems": [
+      "Pow(x, n)",
+      "Reverse Linked List",
+      "Swap Nodes in Pairs",
+      "K-th Symbol in Grammar"
+    ]
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problems": [
+      "Maximum Product Subarray",
+      "Perfect Squares",
+      "Combination Sum IV"
+    ]
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Knapsack Variants",
+    "problems": [
+      "Partition Equal Subset Sum"
+    ]
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problems": [
+      "Kth Largest Element in a Stream",
+      "Find K Pairs with Smallest Sums",
+      "The K Weakest Rows in a Matrix"
+    ]
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Kth in Structures",
+    "problems": [
+      "Kth Largest Element in an Array",
+      "Kth Smallest Element in a Sorted Matrix",
+      "Find K-th Smallest Pair Distance"
+    ]
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problems": [
+      "Number of Operations to Make Network Connected",
+      "Most Stones Removed with Same Row or Column",
+      "Redundant Connection"
+    ]
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Divide and Conquer",
+    "problems": [
+      "Sort an Array",
+      "Sort List",
+      "Reverse Pairs",
+      "Count of Smaller Numbers After Self",
+      "The Skyline Problem",
+      "Different Ways to Add Parentheses"
+    ]
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Meet in the Middle",
+    "problems": [
+      "Closest Subsequence Sum",
+      "Split Array With Same Average",
+      "Partition Array Into Two Arrays to Minimize Sum Difference"
+    ]
+  },
+  {
+    "structure": "Design",
+    "pattern": "Reservoir Sampling & Randomization",
+    "problems": [
+      "Linked List Random Node",
+      "Random Pick Index",
+      "Random Pick with Weight"
+    ]
+  },
+  {
+    "structure": "Skip List",
+    "addStructure": true,
+    "pattern": "Search / Insert / Erase",
+    "problems": [
+      "Design Skiplist"
+    ]
+  },
+  {
+    "structure": "Array",
+    "pattern": "Traversal & Basics",
+    "problems": [
+      "Find the Highest Altitude",
+      "Maximum Number of Integers to Choose From a Range I",
+      "Find the Distinct Difference Array"
+    ]
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problems": [
+      "Valid Triangle Number",
+      "Sort Array By Parity II",
+      "Minimum Length of String After Operations"
+    ]
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problems": [
+      "Maximum Erasure Value",
+      "Maximum Sum of Distinct Subarrays With Length K",
+      "Count Subarrays Where Max Element Appears at Least K Times"
+    ]
+  },
+  {
+    "structure": "Array",
+    "pattern": "Prefix Sum",
+    "problems": [
+      "Subarray Sums Divisible by K",
+      "Range Sum Query - Immutable",
+      "Maximum Size Subarray Sum Equals k"
+    ]
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sorting",
+    "problems": [
+      "Sort an Array",
+      "Largest Perimeter Triangle",
+      "Minimum Number of Moves to Seat Everyone"
+    ]
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sweep Line",
+    "problems": [
+      "Car Pooling",
+      "My Calendar II",
+      "Divide Intervals Into Minimum Number of Groups"
+    ]
+  },
+  {
+    "structure": "String",
+    "pattern": "Frequency Counting",
+    "problems": [
+      "Find Common Characters",
+      "Minimum Number of Steps to Make Two Strings Anagram II",
+      "Check if One String Swap Can Make Strings Equal"
+    ]
+  },
+  {
+    "structure": "String",
+    "pattern": "Character Mapping",
+    "problems": [
+      "Find and Replace Pattern",
+      "Word Subsets",
+      "Determine if Two Strings Are Close"
+    ]
+  },
+  {
+    "structure": "String",
+    "pattern": "Subsequence & Palindromes",
+    "problems": [
+      "Longest Palindromic Subsequence",
+      "Minimum Insertion Steps to Make a String Palindrome",
+      "Shortest Common Supersequence"
+    ]
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "In-place Transform",
+    "problems": [
+      "Rotate Image",
+      "Set Matrix Zeroes",
+      "Game of Life"
+    ]
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "2D Prefix Sum",
+    "problems": [
+      "Range Sum Query 2D - Immutable",
+      "Matrix Block Sum",
+      "Number of Submatrices That Sum to Target"
+    ]
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Backtracking on Grid",
+    "problems": [
+      "Word Search",
+      "Unique Paths III",
+      "Path with Maximum Gold"
+    ]
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Complement Lookup",
+    "problems": [
+      "Two Sum",
+      "4Sum II",
+      "Number of Pairs of Interchangeable Rectangles"
+    ]
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Prefix Sum + HashMap",
+    "problems": [
+      "Subarray Sum Equals K",
+      "Continuous Subarray Sum",
+      "Count Number of Nice Subarrays"
+    ]
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Top-K Frequency",
+    "problems": [
+      "Top K Frequent Elements",
+      "Top K Frequent Words",
+      "Sort Characters By Frequency"
+    ]
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Reversal",
+    "problems": [
+      "Reverse Linked List II",
+      "Reverse Nodes in k-Group",
+      "Palindrome Linked List"
+    ]
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Dummy Node",
+    "problems": [
+      "Add Two Numbers",
+      "Partition List",
+      "Remove Duplicates from Sorted List II"
+    ]
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Merge K / Design",
+    "problems": [
+      "Merge Two Sorted Lists",
+      "Design Linked List",
+      "Design Browser History"
+    ]
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Expression",
+    "problems": [
+      "Evaluate Reverse Polish Notation",
+      "Basic Calculator",
+      "Basic Calculator IV"
+    ]
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Histogram",
+    "problems": [
+      "Largest Rectangle in Histogram",
+      "Maximal Rectangle",
+      "Trapping Rain Water"
+    ]
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Stack Design",
+    "problems": [
+      "Implement Stack using Queues",
+      "Min Stack",
+      "Maximum Frequency Stack"
+    ]
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Multi-source BFS",
+    "problems": [
+      "01 Matrix",
+      "As Far from Land as Possible",
+      "Map of Highest Peak"
+    ]
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Level Order",
+    "problems": [
+      "Binary Tree Level Order Traversal",
+      "Binary Tree Zigzag Level Order Traversal",
+      "Binary Tree Right Side View"
+    ]
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Deque Basics",
+    "problems": [
+      "Design Circular Deque",
+      "Design Front Middle Back Queue",
+      "Reveal Cards In Increasing Order"
+    ]
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "DFS Traversals",
+    "problems": [
+      "Binary Tree Inorder Traversal",
+      "Binary Tree Preorder Traversal",
+      "Binary Tree Postorder Traversal"
+    ]
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Diameter / LCA",
+    "problems": [
+      "Diameter of Binary Tree",
+      "Lowest Common Ancestor of a Binary Tree",
+      "Smallest Subtree with all the Deepest Nodes"
+    ]
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Serialization / Views",
+    "problems": [
+      "Serialize and Deserialize Binary Tree",
+      "Vertical Order Traversal of a Binary Tree",
+      "Find Bottom Left Tree Value"
+    ]
+  },
+  {
+    "structure": "BST",
+    "pattern": "Search / Insert / Delete",
+    "problems": [
+      "Search in a Binary Search Tree",
+      "Insert into a Binary Search Tree",
+      "Delete Node in a BST"
+    ]
+  },
+  {
+    "structure": "BST",
+    "pattern": "Kth / Range",
+    "problems": [
+      "Kth Smallest Element in a BST",
+      "Range Sum of BST",
+      "Count of Range Sum"
+    ]
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problems": [
+      "Top K Frequent Elements",
+      "Find K Pairs with Smallest Sums",
+      "Kth Largest Element in an Array"
+    ]
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Two Heaps",
+    "problems": [
+      "Find Median from Data Stream",
+      "Sliding Window Median",
+      "IPO"
+    ]
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Merge K / Scheduling",
+    "problems": [
+      "Smallest Range Covering K Lists",
+      "Meeting Rooms III",
+      "Single-Threaded CPU"
+    ]
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS / DFS",
+    "problems": [
+      "Keys and Rooms",
+      "All Paths From Source to Target",
+      "Reorder Routes to Make All Paths Lead to the City Zero"
+    ]
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problems": [
+      "Course Schedule",
+      "Course Schedule II",
+      "Parallel Courses III"
+    ]
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Dijkstra",
+    "problems": [
+      "Network Delay Time",
+      "Path With Minimum Effort",
+      "Minimum Cost to Make at Least One Valid Path in a Grid"
+    ]
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Prefix Search",
+    "problems": [
+      "Implement Trie (Prefix Tree)",
+      "Replace Words",
+      "Longest Word in Dictionary"
+    ]
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Autocomplete",
+    "problems": [
+      "Search Suggestions System",
+      "Design Search Autocomplete System",
+      "Prefix and Suffix Search"
+    ]
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problems": [
+      "Redundant Connection",
+      "Number of Provinces",
+      "Graph Valid Tree"
+    ]
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Hard DSU",
+    "problems": [
+      "Bricks Falling When Hit",
+      "Number of Good Paths",
+      "Minimize Malware Spread"
+    ]
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "XOR Patterns",
+    "problems": [
+      "Single Number",
+      "Single Number II",
+      "Maximum XOR of Two Numbers in an Array"
+    ]
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bitmask DP",
+    "problems": [
+      "Smallest Sufficient Team",
+      "Shortest Path Visiting All Nodes",
+      "Minimum Cost to Connect Two Groups of Points"
+    ]
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Subsets / Combinations",
+    "problems": [
+      "Subsets",
+      "Subsets II",
+      "Combination Sum"
+    ]
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Permutations",
+    "problems": [
+      "Permutations",
+      "Permutations II",
+      "Letter Case Permutation"
+    ]
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Fibonacci Style",
+    "problems": [
+      "House Robber",
+      "House Robber II",
+      "Min Cost Climbing Stairs"
+    ]
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Knapsack",
+    "problems": [
+      "Target Sum",
+      "Ones and Zeroes",
+      "Partition Equal Subset Sum"
+    ]
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Stock Problems",
+    "problems": [
+      "Best Time to Buy and Sell Stock",
+      "Best Time to Buy and Sell Stock III",
+      "Best Time to Buy and Sell Stock with Cooldown"
+    ]
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Fenwick Tree (BIT)",
+    "problems": [
+      "Range Sum Query - Mutable",
+      "Count of Smaller Numbers After Self",
+      "Create Sorted Array through Instructions"
+    ]
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Range Queries",
+    "problems": [
+      "Range Module",
+      "My Calendar III",
+      "Handling Sum Queries After Update"
+    ]
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problems": [
+      "Reverse Integer",
+      "Palindrome Number",
+      "Integer Break",
+      "Count the Digits That Divide a Number"
+    ],
+    "difficultyOverrides": {
+      "Count the Digits That Divide a Number": "Easy"
+    }
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Combinatorics",
+    "problems": [
+      "Pascal's Triangle",
+      "Unique Paths",
+      "Count Ways to Build Good Strings"
+    ]
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problems": [
+      "Sort an Array",
+      "Sort Colors",
+      "Wiggle Sort II"
+    ]
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Advanced",
+    "problems": [
+      "Median of Two Sorted Arrays",
+      "Kth Smallest Number in Multiplication Table",
+      "Find K-th Smallest Pair Distance"
+    ]
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problems": [
+      "LRU Cache",
+      "Design Twitter",
+      "Design Underground System"
+    ]
+  },
+  {
+    "structure": "Design",
+    "pattern": "Hard Design",
+    "problems": [
+      "LFU Cache",
+      "Design In-Memory File System",
+      "Design Search Autocomplete System"
+    ]
+  },
+  {
+    "structure": "DSU",
+    "pattern": "Union-Find Basics",
+    "problems": [
+      "Check if There is a Valid Path in a Grid",
+      "Count Islands With Total Value Divisible by K",
+      "Count Servers that Communicate",
+      "Count the Number of Complete Components",
+      "Find the Safest Path in a Grid",
+      "Lexicographically Smallest Equivalent String",
+      "Longest Uploaded Prefix"
+    ],
+    "difficultyOverrides": {
+      "Check if There is a Valid Path in a Grid": "Medium",
+      "Count Islands With Total Value Divisible by K": "Medium",
+      "Count Servers that Communicate": "Medium",
+      "Count the Number of Complete Components": "Medium",
+      "Find the Safest Path in a Grid": "Medium",
+      "Lexicographically Smallest Equivalent String": "Medium",
+      "Longest Uploaded Prefix": "Medium"
+    }
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Segment Tree",
+    "problems": [
+      "Fruits Into Baskets II",
+      "Count Subarrays With Majority Element I",
+      "Fruits Into Baskets III"
+    ],
+    "difficultyOverrides": {
+      "Fruits Into Baskets II": "Easy",
+      "Count Subarrays With Majority Element I": "Medium",
+      "Fruits Into Baskets III": "Medium"
+    }
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Fenwick Tree (BIT)",
+    "problems": [
+      "Subarrays Distinct Element Sum of Squares I",
+      "Count Number of Rectangles Containing Each Point",
+      "Count Subarrays With Even Odd Ratio I",
+      "Count Subarrays With More Ones Than Zeros",
+      "Find the Index of Permutation"
+    ],
+    "difficultyOverrides": {
+      "Subarrays Distinct Element Sum of Squares I": "Easy",
+      "Count Number of Rectangles Containing Each Point": "Medium",
+      "Count Subarrays With Even Odd Ratio I": "Medium",
+      "Count Subarrays With More Ones Than Zeros": "Medium",
+      "Find the Index of Permutation": "Medium"
+    }
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Iterators & Queries",
+    "problems": [
+      "Minimum Distance Between BST Nodes",
+      "Two Sum IV - Input is a BST",
+      "All Elements in Two Binary Search Trees",
+      "Binary Search Tree Iterator",
+      "Binary Search Tree to Greater Sum Tree",
+      "Closest Nodes Queries in a Binary Search Tree",
+      "Convert Binary Search Tree to Sorted Doubly Linked List",
+      "Convert Sorted List to Binary Search Tree",
+      "Depth of BST Given Insertion Order",
+      "Inorder Successor in BST II"
+    ],
+    "difficultyOverrides": {
+      "Minimum Distance Between BST Nodes": "Easy",
+      "Two Sum IV - Input is a BST": "Easy",
+      "All Elements in Two Binary Search Trees": "Medium",
+      "Binary Search Tree Iterator": "Medium",
+      "Binary Search Tree to Greater Sum Tree": "Medium",
+      "Closest Nodes Queries in a Binary Search Tree": "Medium",
+      "Convert Binary Search Tree to Sorted Doubly Linked List": "Medium",
+      "Convert Sorted List to Binary Search Tree": "Medium",
+      "Depth of BST Given Insertion Order": "Medium",
+      "Inorder Successor in BST II": "Medium"
+    }
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Traversal & Basics",
+    "problems": [
+      "Convert Doubly Linked List to Array I",
+      "Delete N Nodes After M Nodes of a Linked List",
+      "Linked List Frequency",
+      "Minimum Pair Removal to Sort Array I",
+      "Winner of the Linked List Game",
+      "Convert Doubly Linked List to Array II",
+      "Delete Nodes From Linked List Present in Array",
+      "Design Most Recently Used Queue",
+      "Find the Minimum and Maximum Number of Nodes Between Critical Points"
+    ],
+    "difficultyOverrides": {
+      "Convert Doubly Linked List to Array I": "Easy",
+      "Delete N Nodes After M Nodes of a Linked List": "Easy",
+      "Linked List Frequency": "Easy",
+      "Minimum Pair Removal to Sort Array I": "Easy",
+      "Winner of the Linked List Game": "Easy",
+      "Convert Doubly Linked List to Array II": "Medium",
+      "Delete Nodes From Linked List Present in Array": "Medium",
+      "Design Most Recently Used Queue": "Medium",
+      "Find the Minimum and Maximum Number of Nodes Between Critical Points": "Medium"
+    }
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Fast & Slow Pointers",
+    "problems": [
+      "Add Two Polynomials Represented as Linked Lists"
+    ],
+    "difficultyOverrides": {
+      "Add Two Polynomials Represented as Linked Lists": "Medium"
+    }
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Deque Basics",
+    "problems": [
+      "First Unique Character in a String"
+    ],
+    "difficultyOverrides": {
+      "First Unique Character in a String": "Easy"
+    }
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Monotonic Deque",
+    "problems": [
+      "Continuous Subarrays",
+      "Count Partitions With Max-Min Difference at Most K",
+      "Count Prime-Gap Balanced Subarrays",
+      "Count Subarrays With Cost Less Than or Equal to K"
+    ],
+    "difficultyOverrides": {
+      "Continuous Subarrays": "Medium",
+      "Count Partitions With Max-Min Difference at Most K": "Medium",
+      "Count Prime-Gap Balanced Subarrays": "Medium",
+      "Count Subarrays With Cost Less Than or Equal to K": "Medium"
+    }
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Hard Trie",
+    "problems": [
+      "Count Prefix and Suffix Pairs I",
+      "Add Bold Tag in String",
+      "Bold Words in String",
+      "Camelcase Matching"
+    ],
+    "difficultyOverrides": {
+      "Count Prefix and Suffix Pairs I": "Easy",
+      "Add Bold Tag in String": "Medium",
+      "Bold Words in String": "Medium",
+      "Camelcase Matching": "Medium"
+    }
+  },
+  {
+    "structure": "Trie",
+    "pattern": "Prefix Search",
+    "problems": [
+      "Maximum Strong Pair XOR I",
+      "Phone Number Prefix",
+      "Convert Number Words to Digits"
+    ],
+    "difficultyOverrides": {
+      "Maximum Strong Pair XOR I": "Easy",
+      "Phone Number Prefix": "Easy",
+      "Convert Number Words to Digits": "Medium"
+    }
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Expression",
+    "problems": [
+      "Clear Digits",
+      "Minimum String Length After Removing Substrings",
+      "N-ary Tree Postorder Traversal",
+      "N-ary Tree Preorder Traversal",
+      "Remove All Adjacent Duplicates In String",
+      "Reverse Prefix of Word",
+      "Brace Expansion",
+      "Build an Array With Stack Operations",
+      "Check If Word Is Valid After Substitutions"
+    ],
+    "difficultyOverrides": {
+      "Clear Digits": "Easy",
+      "Minimum String Length After Removing Substrings": "Easy",
+      "N-ary Tree Postorder Traversal": "Easy",
+      "N-ary Tree Preorder Traversal": "Easy",
+      "Remove All Adjacent Duplicates In String": "Easy",
+      "Reverse Prefix of Word": "Easy",
+      "Brace Expansion": "Medium",
+      "Build an Array With Stack Operations": "Medium",
+      "Check If Word Is Valid After Substitutions": "Medium"
+    }
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Matching",
+    "problems": [
+      "Maximum Nesting Depth of the Parentheses",
+      "Check if a Parentheses String Can Be Valid"
+    ],
+    "difficultyOverrides": {
+      "Maximum Nesting Depth of the Parentheses": "Easy",
+      "Check if a Parentheses String Can Be Valid": "Medium"
+    }
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problems": [
+      "Beautiful Towers I",
+      "Beautiful Towers II",
+      "Binary Searchable Numbers in an Unsorted Array",
+      "Buildings With an Ocean View"
+    ],
+    "difficultyOverrides": {
+      "Beautiful Towers I": "Medium",
+      "Beautiful Towers II": "Medium",
+      "Binary Searchable Numbers in an Unsorted Array": "Medium",
+      "Buildings With an Ocean View": "Medium"
+    }
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problems": [
+      "Delete Greatest Value in Each Row",
+      "Final Array State After K Multiplication Operations I",
+      "Find Subsequence of Length K With the Largest Sum",
+      "Find X-Sum of All K-Long Subarrays I",
+      "High Five",
+      "Largest Number After Digit Swaps by Parity",
+      "Make Array Zero by Subtracting Equal Amounts",
+      "Minimum Amount of Time to Fill Cups",
+      "Minimum Number Game",
+      "Rearrange Array by Removing Distinct Values",
+      "Average Height of Buildings in Each Segment",
+      "Avoid Flood in The City",
+      "Campus Bikes",
+      "Choose K Elements With Maximum Sum",
+      "Construct String With Repeat Limit"
+    ],
+    "difficultyOverrides": {
+      "Delete Greatest Value in Each Row": "Easy",
+      "Final Array State After K Multiplication Operations I": "Easy",
+      "Find Subsequence of Length K With the Largest Sum": "Easy",
+      "Find X-Sum of All K-Long Subarrays I": "Easy",
+      "High Five": "Easy",
+      "Largest Number After Digit Swaps by Parity": "Easy",
+      "Make Array Zero by Subtracting Equal Amounts": "Easy",
+      "Minimum Amount of Time to Fill Cups": "Easy",
+      "Minimum Number Game": "Easy",
+      "Rearrange Array by Removing Distinct Values": "Easy",
+      "Average Height of Buildings in Each Segment": "Medium",
+      "Avoid Flood in The City": "Medium",
+      "Campus Bikes": "Medium",
+      "Choose K Elements With Maximum Sum": "Medium",
+      "Construct String With Repeat Limit": "Medium"
+    }
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problems": [
+      "Design an Ordered Stream",
+      "Design Compressed String Iterator",
+      "Design Neighbor Sum Service",
+      "Apply Discount Every n Orders",
+      "Complete Binary Tree Inserter",
+      "Design a 3D Binary Matrix with Efficient Layer Tracking",
+      "Design a File Sharing System",
+      "Design A Leaderboard"
+    ],
+    "difficultyOverrides": {
+      "Design an Ordered Stream": "Easy",
+      "Design Compressed String Iterator": "Easy",
+      "Design Neighbor Sum Service": "Easy",
+      "Apply Discount Every n Orders": "Medium",
+      "Complete Binary Tree Inserter": "Medium",
+      "Design a 3D Binary Matrix with Efficient Layer Tracking": "Medium",
+      "Design a File Sharing System": "Medium",
+      "Design A Leaderboard": "Medium"
+    }
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problems": [
+      "Extract Kth Character From The Rope Tree",
+      "Root Equals Sum of Children",
+      "Second Minimum Node In a Binary Tree",
+      "Binary Tree Coloring Game",
+      "Binary Tree Upside Down",
+      "Change the Root of a Binary Tree",
+      "Check If Two Expression Trees are Equivalent",
+      "Construct Binary Tree from Inorder and Postorder Traversal",
+      "Construct Binary Tree from Preorder and Inorder Traversal",
+      "Count Dominant Nodes in a Binary Tree",
+      "Count Nodes Equal to Sum of Descendants",
+      "Create Binary Tree From Descriptions",
+      "Delete Leaves With a Given Value",
+      "Design an Expression Tree With Evaluate Function"
+    ],
+    "difficultyOverrides": {
+      "Extract Kth Character From The Rope Tree": "Easy",
+      "Root Equals Sum of Children": "Easy",
+      "Second Minimum Node In a Binary Tree": "Easy",
+      "Binary Tree Coloring Game": "Medium",
+      "Binary Tree Upside Down": "Medium",
+      "Change the Root of a Binary Tree": "Medium",
+      "Check If Two Expression Trees are Equivalent": "Medium",
+      "Construct Binary Tree from Inorder and Postorder Traversal": "Medium",
+      "Construct Binary Tree from Preorder and Inorder Traversal": "Medium",
+      "Count Dominant Nodes in a Binary Tree": "Medium",
+      "Count Nodes Equal to Sum of Descendants": "Medium",
+      "Create Binary Tree From Descriptions": "Medium",
+      "Delete Leaves With a Given Value": "Medium",
+      "Design an Expression Tree With Evaluate Function": "Medium"
+    }
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "BFS",
+    "problems": [
+      "Find a Corresponding Node of a Binary Tree in a Clone of That Tree",
+      "Find All The Lonely Nodes",
+      "Add One Row to Tree",
+      "Binary Tree Level Order Traversal II",
+      "Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree",
+      "Clone Binary Tree With Random Pointer",
+      "Clone N-ary Tree",
+      "Closest Leaf in a Binary Tree",
+      "Correct a Binary Tree",
+      "Cousins in Binary Tree II",
+      "Deepest Leaves Sum",
+      "Delete Tree Nodes"
+    ],
+    "difficultyOverrides": {
+      "Find a Corresponding Node of a Binary Tree in a Clone of That Tree": "Easy",
+      "Find All The Lonely Nodes": "Easy",
+      "Add One Row to Tree": "Medium",
+      "Binary Tree Level Order Traversal II": "Medium",
+      "Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree": "Medium",
+      "Clone Binary Tree With Random Pointer": "Medium",
+      "Clone N-ary Tree": "Medium",
+      "Closest Leaf in a Binary Tree": "Medium",
+      "Correct a Binary Tree": "Medium",
+      "Cousins in Binary Tree II": "Medium",
+      "Deepest Leaves Sum": "Medium",
+      "Delete Tree Nodes": "Medium"
+    }
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree DP",
+    "problems": [
+      "All Possible Full Binary Trees",
+      "Binary Tree Longest Consecutive Sequence",
+      "Binary Tree Longest Consecutive Sequence II",
+      "Choose Edges to Maximize Score in a Tree",
+      "Count Nodes With the Highest Score",
+      "Count Univalue Subtrees"
+    ],
+    "difficultyOverrides": {
+      "All Possible Full Binary Trees": "Medium",
+      "Binary Tree Longest Consecutive Sequence": "Medium",
+      "Binary Tree Longest Consecutive Sequence II": "Medium",
+      "Choose Edges to Maximize Score in a Tree": "Medium",
+      "Count Nodes With the Highest Score": "Medium",
+      "Count Univalue Subtrees": "Medium"
+    }
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "DFS Traversals",
+    "problems": [
+      "Construct Quad Tree",
+      "Count Pairs of Connectable Servers in a Weighted Tree Network",
+      "Count the Number of Good Nodes"
+    ],
+    "difficultyOverrides": {
+      "Construct Quad Tree": "Medium",
+      "Count Pairs of Connectable Servers in a Weighted Tree Network": "Medium",
+      "Count the Number of Good Nodes": "Medium"
+    }
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Graph Basics",
+    "problems": [
+      "Find the Degree of Each Vertex",
+      "Determine if a Simple Graph Exists",
+      "Find Champion II",
+      "Find the Celebrity"
+    ],
+    "difficultyOverrides": {
+      "Find the Degree of Each Vertex": "Easy",
+      "Determine if a Simple Graph Exists": "Medium",
+      "Find Champion II": "Medium",
+      "Find the Celebrity": "Medium"
+    }
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Topological Sort",
+    "problems": [
+      "All Ancestors of a Node in a Directed Acyclic Graph",
+      "All Paths from Source Lead to Destination",
+      "Apply Substitutions"
+    ],
+    "difficultyOverrides": {
+      "All Ancestors of a Node in a Directed Acyclic Graph": "Medium",
+      "All Paths from Source Lead to Destination": "Medium",
+      "Apply Substitutions": "Medium"
+    }
+  },
+  {
+    "structure": "Graph",
+    "pattern": "DFS Variants",
+    "problems": [
+      "Array Nesting",
+      "Battleships in a Board",
+      "Diameter of N-Ary Tree",
+      "Equal Tree Partition",
+      "Find Closest Node to Given Two Nodes",
+      "Find Leaves of Binary Tree",
+      "Find Root of N-Ary Tree",
+      "Find Subtree Sizes After Changes",
+      "Finish Time of Tasks I"
+    ],
+    "difficultyOverrides": {
+      "Array Nesting": "Medium",
+      "Battleships in a Board": "Medium",
+      "Diameter of N-Ary Tree": "Medium",
+      "Equal Tree Partition": "Medium",
+      "Find Closest Node to Given Two Nodes": "Medium",
+      "Find Leaves of Binary Tree": "Medium",
+      "Find Root of N-Ary Tree": "Medium",
+      "Find Subtree Sizes After Changes": "Medium",
+      "Finish Time of Tasks I": "Medium"
+    }
+  },
+  {
+    "structure": "Graph",
+    "pattern": "BFS Shortest Path",
+    "problems": [
+      "Bulb Switcher II",
+      "Check Knight Tour Configuration",
+      "Coloring A Border",
+      "Count the Number of Houses at a Certain Distance I",
+      "Detonate the Maximum Bombs",
+      "Disconnect Path in a Binary Matrix by at Most One Flip",
+      "Employee Importance",
+      "Even Odd Tree",
+      "Find All Groups of Farmland",
+      "Find Diameter Endpoints of a Tree",
+      "Find Distance in a Binary Tree",
+      "Find Elements in a Contaminated Binary Tree",
+      "Find Largest Value in Each Tree Row",
+      "Find Nearest Right Node in Binary Tree",
+      "Find the Level of Tree with Minimum Sum"
+    ],
+    "difficultyOverrides": {
+      "Bulb Switcher II": "Medium",
+      "Check Knight Tour Configuration": "Medium",
+      "Coloring A Border": "Medium",
+      "Count the Number of Houses at a Certain Distance I": "Medium",
+      "Detonate the Maximum Bombs": "Medium",
+      "Disconnect Path in a Binary Matrix by at Most One Flip": "Medium",
+      "Employee Importance": "Medium",
+      "Even Odd Tree": "Medium",
+      "Find All Groups of Farmland": "Medium",
+      "Find Diameter Endpoints of a Tree": "Medium",
+      "Find Distance in a Binary Tree": "Medium",
+      "Find Elements in a Contaminated Binary Tree": "Medium",
+      "Find Largest Value in Each Tree Row": "Medium",
+      "Find Nearest Right Node in Binary Tree": "Medium",
+      "Find the Level of Tree with Minimum Sum": "Medium"
+    }
+  },
+  {
+    "structure": "Graph",
+    "pattern": "Dijkstra",
+    "problems": [
+      "Digit Operations to Make Two Integers Equal",
+      "Find a Safe Walk Through a Grid",
+      "Find Minimum Time to Reach Last Room I",
+      "Find Minimum Time to Reach Last Room II",
+      "Find the City With the Smallest Number of Neighbors at a Threshold Distance",
+      "Find the Closest Marked Node"
+    ],
+    "difficultyOverrides": {
+      "Digit Operations to Make Two Integers Equal": "Medium",
+      "Find a Safe Walk Through a Grid": "Medium",
+      "Find Minimum Time to Reach Last Room I": "Medium",
+      "Find Minimum Time to Reach Last Room II": "Medium",
+      "Find the City With the Smallest Number of Neighbors at a Threshold Distance": "Medium",
+      "Find the Closest Marked Node": "Medium"
+    }
+  },
+  {
+    "structure": "Bitmask / Bitset",
+    "pattern": "Bit Manipulation",
+    "problems": [
+      "Binary Gap",
+      "Binary Prefix Divisible By 5",
+      "Binary Watch",
+      "Bitwise OR of Adjacent Elements",
+      "Bitwise OR of Even Numbers in an Array",
+      "Check ASCII Palindromic",
+      "Check if Bitwise OR Has Trailing Zeros",
+      "Complement of Base 10 Integer",
+      "Construct the Minimum Bitwise Array I",
+      "Convert a Number to Hexadecimal",
+      "Count Monobit Integers",
+      "Count Pairs Of Similar Strings",
+      "Count the Number of Consistent Strings",
+      "Count Triplets with Even XOR Set Bits I",
+      "Decode XORed Array",
+      "Divide Array Into Equal Pairs",
+      "Exactly One Consecutive Set Bits Pair",
+      "Find the K-or of an Array",
+      "Find the K-th Character in String Game I",
+      "Find the XOR of Numbers Which Appear Twice"
+    ],
+    "difficultyOverrides": {
+      "Binary Gap": "Easy",
+      "Binary Prefix Divisible By 5": "Easy",
+      "Binary Watch": "Easy",
+      "Bitwise OR of Adjacent Elements": "Easy",
+      "Bitwise OR of Even Numbers in an Array": "Easy",
+      "Check ASCII Palindromic": "Easy",
+      "Check if Bitwise OR Has Trailing Zeros": "Easy",
+      "Complement of Base 10 Integer": "Easy",
+      "Construct the Minimum Bitwise Array I": "Easy",
+      "Convert a Number to Hexadecimal": "Easy",
+      "Count Monobit Integers": "Easy",
+      "Count Pairs Of Similar Strings": "Easy",
+      "Count the Number of Consistent Strings": "Easy",
+      "Count Triplets with Even XOR Set Bits I": "Easy",
+      "Decode XORed Array": "Easy",
+      "Divide Array Into Equal Pairs": "Easy",
+      "Exactly One Consecutive Set Bits Pair": "Easy",
+      "Find the K-or of an Array": "Easy",
+      "Find the K-th Character in String Game I": "Easy",
+      "Find the XOR of Numbers Which Appear Twice": "Easy"
+    }
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Basic Recursion",
+    "problems": [
+      "Finding 3-Digit Even Numbers",
+      "Unique 3-Digit Even Numbers",
+      "Count Collisions of Monkeys on a Polygon",
+      "Count Good Numbers",
+      "Elimination Game",
+      "Find Kth Bit in Nth Binary String",
+      "Find the Winner of the Circular Game"
+    ],
+    "difficultyOverrides": {
+      "Finding 3-Digit Even Numbers": "Easy",
+      "Unique 3-Digit Even Numbers": "Easy",
+      "Count Collisions of Monkeys on a Polygon": "Medium",
+      "Count Good Numbers": "Medium",
+      "Elimination Game": "Medium",
+      "Find Kth Bit in Nth Binary String": "Medium",
+      "Find the Winner of the Circular Game": "Medium"
+    }
+  },
+  {
+    "structure": "Recursion & Backtracking",
+    "pattern": "Backtracking Problems",
+    "problems": [
+      "Sum of All Subset XOR Totals",
+      "Ambiguous Coordinates",
+      "Android Unlock Patterns",
+      "Balanced K-Factor Decomposition",
+      "Circular Permutation in Binary Representation",
+      "Closest Dessert Cost",
+      "Construct Smallest Number From DI String",
+      "Construct the Lexicographically Largest Valid Sequence",
+      "Count Number of Maximum Bitwise-OR Subsets",
+      "Factor Combinations",
+      "Find the Punishment Number of an Integer",
+      "Flip Game II",
+      "Generalized Abbreviation",
+      "Generate Binary Strings Without Adjacent Zeros",
+      "Iterator for Combination",
+      "Largest Time for Given Digits",
+      "Letter Tile Possibilities",
+      "Maximum Compatibility Score Sum"
+    ],
+    "difficultyOverrides": {
+      "Sum of All Subset XOR Totals": "Easy",
+      "Ambiguous Coordinates": "Medium",
+      "Android Unlock Patterns": "Medium",
+      "Balanced K-Factor Decomposition": "Medium",
+      "Circular Permutation in Binary Representation": "Medium",
+      "Closest Dessert Cost": "Medium",
+      "Construct Smallest Number From DI String": "Medium",
+      "Construct the Lexicographically Largest Valid Sequence": "Medium",
+      "Count Number of Maximum Bitwise-OR Subsets": "Medium",
+      "Factor Combinations": "Medium",
+      "Find the Punishment Number of an Integer": "Medium",
+      "Flip Game II": "Medium",
+      "Generalized Abbreviation": "Medium",
+      "Generate Binary Strings Without Adjacent Zeros": "Medium",
+      "Iterator for Combination": "Medium",
+      "Largest Time for Given Digits": "Medium",
+      "Letter Tile Possibilities": "Medium",
+      "Maximum Compatibility Score Sum": "Medium"
+    }
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problems": [
+      "Count Numbers With Unique Digits II",
+      "Divisor Game",
+      "Longest Unequal Adjacent Groups Subsequence I",
+      "Maximum Repeating Substring",
+      "Sum of Compatible Numbers in Range I",
+      "2 Keys Keyboard",
+      "4 Keys Keyboard",
+      "Airplane Seat Assignment Probability",
+      "Apply Operations to Make Two Strings Equal",
+      "Best Sightseeing Pair",
+      "Best Time to Buy and Sell Stock V",
+      "Best Time to Buy and Sell Stock with Cooldown II",
+      "Binary Trees With Factors",
+      "Bomb Enemy",
+      "Champagne Tower",
+      "Check if it is Possible to Split Array",
+      "Check if There is a Path With Equal Number of 0's And 1's",
+      "Check if There is a Valid Partition For The Array",
+      "Climbing Stairs II",
+      "Construct the Longest New String",
+      "Count Beautiful Splits in an Array",
+      "Count Distinct Integers After Removing Zeros",
+      "Count Number of Texts",
+      "Count Number of Ways to Place Houses",
+      "Count Paths With the Given XOR Value",
+      "Count Strictly Increasing Subarrays",
+      "Count Submatrices With All Ones",
+      "Count Substrings That Differ by One Character",
+      "Count the Number of K-Free Subsets",
+      "Count the Number of Square-Free Subsets",
+      "Decremental String Concatenation",
+      "Divisible Game",
+      "Egg Drop With 2 Eggs and N Floors",
+      "Equalize Strings by Adding or Removing Characters at Ends",
+      "Extra Characters in a String",
+      "Filling Bookcase Shelves",
+      "Find All Good Indices",
+      "Find All Possible Stable Binary Arrays I",
+      "Find Good Days to Rob the Bank",
+      "Find Maximum Number of Non Intersecting Substrings",
+      "Find Maximum Removals From Source String",
+      "Find Minimum Cost to Remove Array Elements",
+      "Find the Derangement of An Array"
+    ],
+    "difficultyOverrides": {
+      "Count Numbers With Unique Digits II": "Easy",
+      "Divisor Game": "Easy",
+      "Longest Unequal Adjacent Groups Subsequence I": "Easy",
+      "Maximum Repeating Substring": "Easy",
+      "Sum of Compatible Numbers in Range I": "Easy",
+      "2 Keys Keyboard": "Medium",
+      "4 Keys Keyboard": "Medium",
+      "Airplane Seat Assignment Probability": "Medium",
+      "Apply Operations to Make Two Strings Equal": "Medium",
+      "Best Sightseeing Pair": "Medium",
+      "Best Time to Buy and Sell Stock V": "Medium",
+      "Best Time to Buy and Sell Stock with Cooldown II": "Medium",
+      "Binary Trees With Factors": "Medium",
+      "Bomb Enemy": "Medium",
+      "Champagne Tower": "Medium",
+      "Check if it is Possible to Split Array": "Medium",
+      "Check if There is a Path With Equal Number of 0's And 1's": "Medium",
+      "Check if There is a Valid Partition For The Array": "Medium",
+      "Climbing Stairs II": "Medium",
+      "Construct the Longest New String": "Medium",
+      "Count Beautiful Splits in an Array": "Medium",
+      "Count Distinct Integers After Removing Zeros": "Medium",
+      "Count Number of Texts": "Medium",
+      "Count Number of Ways to Place Houses": "Medium",
+      "Count Paths With the Given XOR Value": "Medium",
+      "Count Strictly Increasing Subarrays": "Medium",
+      "Count Submatrices With All Ones": "Medium",
+      "Count Substrings That Differ by One Character": "Medium",
+      "Count the Number of K-Free Subsets": "Medium",
+      "Count the Number of Square-Free Subsets": "Medium",
+      "Decremental String Concatenation": "Medium",
+      "Divisible Game": "Medium",
+      "Egg Drop With 2 Eggs and N Floors": "Medium",
+      "Equalize Strings by Adding or Removing Characters at Ends": "Medium",
+      "Extra Characters in a String": "Medium",
+      "Filling Bookcase Shelves": "Medium",
+      "Find All Good Indices": "Medium",
+      "Find All Possible Stable Binary Arrays I": "Medium",
+      "Find Good Days to Rob the Bank": "Medium",
+      "Find Maximum Number of Non Intersecting Substrings": "Medium",
+      "Find Maximum Removals From Source String": "Medium",
+      "Find Minimum Cost to Remove Array Elements": "Medium",
+      "Find the Derangement of An Array": "Medium"
+    }
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "More 1D DP",
+    "problems": [
+      "Best Team With No Conflicts"
+    ],
+    "difficultyOverrides": {
+      "Best Team With No Conflicts": "Medium"
+    }
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Traversal",
+    "problems": [
+      "Available Captures for Rook",
+      "Check if Every Row and Column Contains All Numbers",
+      "Check if Grid Satisfies Conditions",
+      "Check if Matrix Is X-Matrix",
+      "Convert 1D Array Into 2D Array",
+      "Cyclically Shift Rows and Columns",
+      "Determine Whether Matrix Can Be Obtained By Rotation",
+      "Find Champion I",
+      "Find Missing and Repeated Values",
+      "Find the Width of Columns of a Grid",
+      "Find Winner on a Tic Tac Toe Game",
+      "Flip Square Submatrix Vertically",
+      "Flipping an Image",
+      "Image Smoother",
+      "Largest Local Values in a Matrix",
+      "Make a Square with the Same Color",
+      "Matrix Cells in Distance Order",
+      "Matrix Diagonal Sum",
+      "Matrix Similarity After Cyclic Shifts",
+      "Minimum Operations to Make Columns Strictly Increasing",
+      "Modify the Matrix",
+      "Prime In Diagonal",
+      "Projection Area of 3D Shapes",
+      "Richest Customer Wealth",
+      "Row With Maximum Ones",
+      "Shift 2D Grid",
+      "Special Positions in a Binary Matrix",
+      "Surface Area of 3D Shapes",
+      "Valid Word Square"
+    ],
+    "difficultyOverrides": {
+      "Available Captures for Rook": "Easy",
+      "Check if Every Row and Column Contains All Numbers": "Easy",
+      "Check if Grid Satisfies Conditions": "Easy",
+      "Check if Matrix Is X-Matrix": "Easy",
+      "Convert 1D Array Into 2D Array": "Easy",
+      "Cyclically Shift Rows and Columns": "Easy",
+      "Determine Whether Matrix Can Be Obtained By Rotation": "Easy",
+      "Find Champion I": "Easy",
+      "Find Missing and Repeated Values": "Easy",
+      "Find the Width of Columns of a Grid": "Easy",
+      "Find Winner on a Tic Tac Toe Game": "Easy",
+      "Flip Square Submatrix Vertically": "Easy",
+      "Flipping an Image": "Easy",
+      "Image Smoother": "Easy",
+      "Largest Local Values in a Matrix": "Easy",
+      "Make a Square with the Same Color": "Easy",
+      "Matrix Cells in Distance Order": "Easy",
+      "Matrix Diagonal Sum": "Easy",
+      "Matrix Similarity After Cyclic Shifts": "Easy",
+      "Minimum Operations to Make Columns Strictly Increasing": "Easy",
+      "Modify the Matrix": "Easy",
+      "Prime In Diagonal": "Easy",
+      "Projection Area of 3D Shapes": "Easy",
+      "Richest Customer Wealth": "Easy",
+      "Row With Maximum Ones": "Easy",
+      "Shift 2D Grid": "Easy",
+      "Special Positions in a Binary Matrix": "Easy",
+      "Surface Area of 3D Shapes": "Easy",
+      "Valid Word Square": "Easy"
+    }
+  },
+  {
+    "structure": "Matrix / 2D Array",
+    "pattern": "Matrix Search",
+    "problems": [
+      "Count Negative Numbers in a Sorted Matrix"
+    ],
+    "difficultyOverrides": {
+      "Count Negative Numbers in a Sorted Matrix": "Easy"
+    }
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Counting",
+    "problems": [
+      "Best Poker Hand",
+      "Check Array Formation Through Concatenation",
+      "Check if an Array Is Consecutive",
+      "Check if Any Element Has Prime Frequency",
+      "Check if Array is Good",
+      "Check if The Number is Fascinating",
+      "Count Distinct Numbers on Board",
+      "Count Integers Appearing in a Single Block",
+      "Count Largest Group",
+      "Count Number of Pairs With Absolute Difference K",
+      "Count Pairs That Form a Complete Day I",
+      "Count Special Quadruplets",
+      "Count Values With Equally Spaced Occurrences I",
+      "Counting Elements",
+      "Digit Frequency Score",
+      "Distribute Candies",
+      "Fair Candy Swap",
+      "Find Anagram Mappings",
+      "Find Common Elements Between Two Arrays",
+      "Find Lucky Integer in an Array"
+    ],
+    "difficultyOverrides": {
+      "Best Poker Hand": "Easy",
+      "Check Array Formation Through Concatenation": "Easy",
+      "Check if an Array Is Consecutive": "Easy",
+      "Check if Any Element Has Prime Frequency": "Easy",
+      "Check if Array is Good": "Easy",
+      "Check if The Number is Fascinating": "Easy",
+      "Count Distinct Numbers on Board": "Easy",
+      "Count Integers Appearing in a Single Block": "Easy",
+      "Count Largest Group": "Easy",
+      "Count Number of Pairs With Absolute Difference K": "Easy",
+      "Count Pairs That Form a Complete Day I": "Easy",
+      "Count Special Quadruplets": "Easy",
+      "Count Values With Equally Spaced Occurrences I": "Easy",
+      "Counting Elements": "Easy",
+      "Digit Frequency Score": "Easy",
+      "Distribute Candies": "Easy",
+      "Fair Candy Swap": "Easy",
+      "Find Anagram Mappings": "Easy",
+      "Find Common Elements Between Two Arrays": "Easy",
+      "Find Lucky Integer in an Array": "Easy"
+    }
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Grouping",
+    "problems": [
+      "Check Distances Between Same Letters",
+      "Check if Number Has Equal Digit Count and Digit Value",
+      "Check if the Sentence Is Pangram",
+      "Check Whether Two Strings are Almost Equivalent",
+      "Count Common Words With One Occurrence",
+      "Count Odd Letters from Number",
+      "Count Residue Prefixes",
+      "Count the Number of Special Characters I",
+      "Count Vowel Substrings of a String",
+      "Coupon Code Validator",
+      "Decode the Message",
+      "Destination City",
+      "Existence of a Substring in a String and Its Reverse",
+      "Filter Characters by Frequency"
+    ],
+    "difficultyOverrides": {
+      "Check Distances Between Same Letters": "Easy",
+      "Check if Number Has Equal Digit Count and Digit Value": "Easy",
+      "Check if the Sentence Is Pangram": "Easy",
+      "Check Whether Two Strings are Almost Equivalent": "Easy",
+      "Count Common Words With One Occurrence": "Easy",
+      "Count Odd Letters from Number": "Easy",
+      "Count Residue Prefixes": "Easy",
+      "Count the Number of Special Characters I": "Easy",
+      "Count Vowel Substrings of a String": "Easy",
+      "Coupon Code Validator": "Easy",
+      "Decode the Message": "Easy",
+      "Destination City": "Easy",
+      "Existence of a Substring in a String and Its Reverse": "Easy",
+      "Filter Characters by Frequency": "Easy"
+    }
+  },
+  {
+    "structure": "HashMap / HashSet",
+    "pattern": "Prefix Sum + HashMap",
+    "problems": [
+      "Check if All the Integers in a Range Are Covered"
+    ],
+    "difficultyOverrides": {
+      "Check if All the Integers in a Range Are Covered": "Easy"
+    }
+  },
+  {
+    "structure": "String",
+    "pattern": "Basics & Simulation",
+    "problems": [
+      "Base 7",
+      "Calculate Digit Sum of a String",
+      "Capitalize the Title",
+      "Cells in a Range on an Excel Sheet",
+      "Check Adjacent Digit Differences",
+      "Check Balanced String",
+      "Check if a String Is an Acronym of Words",
+      "Check if All A's Appears Before All B's",
+      "Check if Binary String Has at Most One Segment of Ones",
+      "Check If Digits Are Equal in String After Operations I",
+      "Check if Numbers Are Ascending in a Sentence",
+      "Check if String Is Decomposable Into Value-Equal Substrings",
+      "Check if Strings Can be Made Equal With Operations I",
+      "Check if Two Chessboard Squares Have the Same Color",
+      "Check If Two String Arrays are Equivalent",
+      "Check if Word Equals Summation of Two Words",
+      "Circular Sentence",
+      "Consecutive Characters",
+      "Convert Date to Binary",
+      "Count Asterisks",
+      "Count Days Spent Together",
+      "Count Items Matching a Rule",
+      "Count Prefixes of a Given String",
+      "Count Substrings with Only One Distinct Letter",
+      "Count the Number of Vowel Strings in Range",
+      "Count Valid Prefixes",
+      "Day of the Year",
+      "Decrypt String from Alphabet to Integer Mapping",
+      "Defanging an IP Address",
+      "Delete Characters to Make Fancy String",
+      "Delete Columns to Make Sorted",
+      "Detect Capital",
+      "Determine Color of a Chessboard Square",
+      "Determine if String Halves Are Alike",
+      "Determine if Two Events Have Conflict",
+      "Divide a String Into Groups of Size k",
+      "Equal Score Substrings",
+      "Faulty Keyboard",
+      "Final Value of Variable After Performing Operations",
+      "Find Maximum Number of String Pairs",
+      "Find Most Frequent Vowel and Consonant",
+      "Find Resultant Array After Removing Anagrams",
+      "Find Special Substring of Length K",
+      "Find the Encrypted String",
+      "Find the Longest Balanced Substring of a Binary String",
+      "Find the Original Typed String I",
+      "Find the Shortest Superstring II",
+      "Find Valid Pair of Adjacent Digits in String",
+      "Find Words Containing Character",
+      "First Letter to Appear Twice",
+      "Flip Game",
+      "Furthest Point From Origin",
+      "Generate a String With Characters That Have Odd Counts",
+      "Generate Tag for Video Caption"
+    ],
+    "difficultyOverrides": {
+      "Base 7": "Easy",
+      "Calculate Digit Sum of a String": "Easy",
+      "Capitalize the Title": "Easy",
+      "Cells in a Range on an Excel Sheet": "Easy",
+      "Check Adjacent Digit Differences": "Easy",
+      "Check Balanced String": "Easy",
+      "Check if a String Is an Acronym of Words": "Easy",
+      "Check if All A's Appears Before All B's": "Easy",
+      "Check if Binary String Has at Most One Segment of Ones": "Easy",
+      "Check If Digits Are Equal in String After Operations I": "Easy",
+      "Check if Numbers Are Ascending in a Sentence": "Easy",
+      "Check if String Is Decomposable Into Value-Equal Substrings": "Easy",
+      "Check if Strings Can be Made Equal With Operations I": "Easy",
+      "Check if Two Chessboard Squares Have the Same Color": "Easy",
+      "Check If Two String Arrays are Equivalent": "Easy",
+      "Check if Word Equals Summation of Two Words": "Easy",
+      "Circular Sentence": "Easy",
+      "Consecutive Characters": "Easy",
+      "Convert Date to Binary": "Easy",
+      "Count Asterisks": "Easy",
+      "Count Days Spent Together": "Easy",
+      "Count Items Matching a Rule": "Easy",
+      "Count Prefixes of a Given String": "Easy",
+      "Count Substrings with Only One Distinct Letter": "Easy",
+      "Count the Number of Vowel Strings in Range": "Easy",
+      "Count Valid Prefixes": "Easy",
+      "Day of the Year": "Easy",
+      "Decrypt String from Alphabet to Integer Mapping": "Easy",
+      "Defanging an IP Address": "Easy",
+      "Delete Characters to Make Fancy String": "Easy",
+      "Delete Columns to Make Sorted": "Easy",
+      "Detect Capital": "Easy",
+      "Determine Color of a Chessboard Square": "Easy",
+      "Determine if String Halves Are Alike": "Easy",
+      "Determine if Two Events Have Conflict": "Easy",
+      "Divide a String Into Groups of Size k": "Easy",
+      "Equal Score Substrings": "Easy",
+      "Faulty Keyboard": "Easy",
+      "Final Value of Variable After Performing Operations": "Easy",
+      "Find Maximum Number of String Pairs": "Easy",
+      "Find Most Frequent Vowel and Consonant": "Easy",
+      "Find Resultant Array After Removing Anagrams": "Easy",
+      "Find Special Substring of Length K": "Easy",
+      "Find the Encrypted String": "Easy",
+      "Find the Longest Balanced Substring of a Binary String": "Easy",
+      "Find the Original Typed String I": "Easy",
+      "Find the Shortest Superstring II": "Easy",
+      "Find Valid Pair of Adjacent Digits in String": "Easy",
+      "Find Words Containing Character": "Easy",
+      "First Letter to Appear Twice": "Easy",
+      "Flip Game": "Easy",
+      "Furthest Point From Origin": "Easy",
+      "Generate a String With Characters That Have Odd Counts": "Easy",
+      "Generate Tag for Video Caption": "Easy"
+    }
+  },
+  {
+    "structure": "String",
+    "pattern": "Two Pointers & Palindrome",
+    "problems": [
+      "Check If a Word Occurs As a Prefix of Any Word in a Sentence",
+      "Check If String Is a Prefix of Array",
+      "DI String Match",
+      "Find First Palindromic String in the Array",
+      "First Matching Character From Both Ends"
+    ],
+    "difficultyOverrides": {
+      "Check If a Word Occurs As a Prefix of Any Word in a Sentence": "Easy",
+      "Check If String Is a Prefix of Array": "Easy",
+      "DI String Match": "Easy",
+      "Find First Palindromic String in the Array": "Easy",
+      "First Matching Character From Both Ends": "Easy"
+    }
+  },
+  {
+    "structure": "String",
+    "pattern": "Sliding Window",
+    "problems": [
+      "Count Rotations With Exactly K Equal Adjacent Pairs",
+      "Count Substrings That Satisfy K-Constraint I",
+      "Find the K-Beauty of a Number"
+    ],
+    "difficultyOverrides": {
+      "Count Rotations With Exactly K Equal Adjacent Pairs": "Easy",
+      "Count Substrings That Satisfy K-Constraint I": "Easy",
+      "Find the K-Beauty of a Number": "Easy"
+    }
+  },
+  {
+    "structure": "String",
+    "pattern": "KMP / Z / Rabin-Karp",
+    "problems": [
+      "Counting Words With a Given Prefix"
+    ],
+    "difficultyOverrides": {
+      "Counting Words With a Given Prefix": "Easy"
+    }
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problems": [
+      "A Number After a Double Reversal",
+      "Account Balance After Rounded Purchase",
+      "Add to Array-Form of Integer",
+      "Add Two Integers",
+      "Alternating Digit Sum",
+      "Armstrong Number",
+      "Average Value of Even Numbers That Are Divisible by Three",
+      "Calculate Delayed Arrival Time",
+      "Calculate Money in Leetcode Bank",
+      "Categorize Box According to Criteria",
+      "Cells with Odd Values in a Matrix",
+      "Check Divisibility by Digit Sum and Product",
+      "Check Good Integer",
+      "Compute Decimal Representation",
+      "Concatenate Non-Zero Digits and Multiply by Sum I",
+      "Confusing Number",
+      "Construct the Rectangle",
+      "Construct Uniform Parity Array I",
+      "Convert Integer to the Sum of Two No-Zero Integers",
+      "Convert the Temperature",
+      "Count Commas in Range",
+      "Count Integers With Even Digit Sum",
+      "Count Odd Numbers in an Interval Range",
+      "Count of Matches in Tournament",
+      "Count Operations to Obtain Zero",
+      "Count Partitions with Even Sum Difference",
+      "Count Square Sum Triples"
+    ],
+    "difficultyOverrides": {
+      "A Number After a Double Reversal": "Easy",
+      "Account Balance After Rounded Purchase": "Easy",
+      "Add to Array-Form of Integer": "Easy",
+      "Add Two Integers": "Easy",
+      "Alternating Digit Sum": "Easy",
+      "Armstrong Number": "Easy",
+      "Average Value of Even Numbers That Are Divisible by Three": "Easy",
+      "Calculate Delayed Arrival Time": "Easy",
+      "Calculate Money in Leetcode Bank": "Easy",
+      "Categorize Box According to Criteria": "Easy",
+      "Cells with Odd Values in a Matrix": "Easy",
+      "Check Divisibility by Digit Sum and Product": "Easy",
+      "Check Good Integer": "Easy",
+      "Compute Decimal Representation": "Easy",
+      "Concatenate Non-Zero Digits and Multiply by Sum I": "Easy",
+      "Confusing Number": "Easy",
+      "Construct the Rectangle": "Easy",
+      "Construct Uniform Parity Array I": "Easy",
+      "Convert Integer to the Sum of Two No-Zero Integers": "Easy",
+      "Convert the Temperature": "Easy",
+      "Count Commas in Range": "Easy",
+      "Count Integers With Even Digit Sum": "Easy",
+      "Count Odd Numbers in an Interval Range": "Easy",
+      "Count of Matches in Tournament": "Easy",
+      "Count Operations to Obtain Zero": "Easy",
+      "Count Partitions with Even Sum Difference": "Easy",
+      "Count Square Sum Triples": "Easy"
+    }
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Geometry & Sampling",
+    "problems": [
+      "Check If It Is a Straight Line"
+    ],
+    "difficultyOverrides": {
+      "Check If It Is a Straight Line": "Easy"
+    }
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problems": [
+      "Absolute Difference Between Maximum and Minimum K Elements",
+      "Apple Redistribution into Boxes",
+      "Assign Cookies",
+      "Average Salary Excluding the Minimum and Maximum Salary",
+      "Buy Two Chocolates",
+      "Divide an Array Into Subarrays With Minimum Cost I",
+      "Find Missing Elements",
+      "How Many Apples Can You Put into the Basket",
+      "How Many Numbers Are Smaller Than the Current Number",
+      "Intersection of Multiple Arrays",
+      "Keep Multiplying Found Values by Two",
+      "Largest Number At Least Twice of Others",
+      "Largest Positive Integer That Exists With Its Negative",
+      "Largest Unique Number",
+      "Make Two Arrays Equal by Reversing Subarrays"
+    ],
+    "difficultyOverrides": {
+      "Absolute Difference Between Maximum and Minimum K Elements": "Easy",
+      "Apple Redistribution into Boxes": "Easy",
+      "Assign Cookies": "Easy",
+      "Average Salary Excluding the Minimum and Maximum Salary": "Easy",
+      "Buy Two Chocolates": "Easy",
+      "Divide an Array Into Subarrays With Minimum Cost I": "Easy",
+      "Find Missing Elements": "Easy",
+      "How Many Apples Can You Put into the Basket": "Easy",
+      "How Many Numbers Are Smaller Than the Current Number": "Easy",
+      "Intersection of Multiple Arrays": "Easy",
+      "Keep Multiplying Found Values by Two": "Easy",
+      "Largest Number At Least Twice of Others": "Easy",
+      "Largest Positive Integer That Exists With Its Negative": "Easy",
+      "Largest Unique Number": "Easy",
+      "Make Two Arrays Equal by Reversing Subarrays": "Easy"
+    }
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problems": [
+      "Check If a Number Is Majority Element in a Sorted Array",
+      "Count the Number of Incremovable Subarrays I",
+      "Earliest Finish Time for Land and Water Rides I",
+      "Find Target Indices After Sorting Array",
+      "Find the Distance Value Between Two Arrays",
+      "Fixed Point",
+      "Intersection of Three Sorted Arrays",
+      "Longest Subsequence With Limited Sum"
+    ],
+    "difficultyOverrides": {
+      "Check If a Number Is Majority Element in a Sorted Array": "Easy",
+      "Count the Number of Incremovable Subarrays I": "Easy",
+      "Earliest Finish Time for Land and Water Rides I": "Easy",
+      "Find Target Indices After Sorting Array": "Easy",
+      "Find the Distance Value Between Two Arrays": "Easy",
+      "Fixed Point": "Easy",
+      "Intersection of Three Sorted Arrays": "Easy",
+      "Longest Subsequence With Limited Sum": "Easy"
+    }
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Divide and Conquer",
+    "problems": [
+      "Longest Nice Substring"
+    ],
+    "difficultyOverrides": {
+      "Longest Nice Substring": "Easy"
+    }
+  },
+  {
+    "structure": "Array",
+    "pattern": "Array Basics",
+    "problems": [
+      "1-bit and 2-bit Characters",
+      "Adjacent Increasing Subarrays Detection I",
+      "Array Transformation",
+      "Build Array from Permutation",
+      "Button with Longest Push Time",
+      "Calculate Amount Paid in Taxes",
+      "Check If All 1's Are at Least Length K Places Away",
+      "Check if Array Is Sorted and Rotated",
+      "Compute Alternating Sum",
+      "Concatenate Array With Reverse",
+      "Concatenation of Array",
+      "Count Dominant Indices",
+      "Count Equal and Divisible Pairs in an Array",
+      "Count Good Triplets",
+      "Count Hills and Valleys in an Array",
+      "Count Houses in a Circular Street",
+      "Count Indices With Opposite Parity",
+      "Count Subarrays of Length Three With a Condition",
+      "Count Tested Devices After Test Operations",
+      "Create Target Array in the Given Order",
+      "Decompress Run-Length Encoded List",
+      "Detect Pattern of Length M Repeated K or More Times",
+      "Determine the Winner of a Bowling Game",
+      "Difference Between Element Sum and Digit Sum of an Array",
+      "Distance Between Bus Stops",
+      "Earliest Time to Finish One Task",
+      "Element Appearing More Than 25% In Sorted Array",
+      "Elevator Requests I",
+      "Even Number of Knight Moves",
+      "Find Closest Number to Zero",
+      "Find Greatest Common Divisor of Array",
+      "Find if Digit Game Can Be Won",
+      "Find Indices of Stable Mountains",
+      "Find Minimum Operations to Make All Elements Divisible by Three",
+      "Find N Unique Integers Sum up to Zero",
+      "Find Nearest Point That Has the Same X or Y Coordinate",
+      "Find Subarrays With Equal Sum",
+      "Find the Difference of Two Arrays",
+      "Find the Integer Added to Array I",
+      "Find the Largest Almost Missing Integer",
+      "Find The Least Frequent Digit",
+      "Find the Losers of the Circular Game",
+      "Find the Maximum Divisibility Score",
+      "Find the Number of Good Pairs I",
+      "Find the Number of Winning Players",
+      "Find the Peaks",
+      "Find the Sum of Encrypted Integers",
+      "First Unique Even Element",
+      "Form Smallest Number From Two Digit Arrays",
+      "Get Maximum in Generated Array",
+      "Keyboard Row",
+      "Kids With the Greatest Number of Candies",
+      "Kth Distinct String in an Array"
+    ],
+    "difficultyOverrides": {
+      "1-bit and 2-bit Characters": "Easy",
+      "Adjacent Increasing Subarrays Detection I": "Easy",
+      "Array Transformation": "Easy",
+      "Build Array from Permutation": "Easy",
+      "Button with Longest Push Time": "Easy",
+      "Calculate Amount Paid in Taxes": "Easy",
+      "Check If All 1's Are at Least Length K Places Away": "Easy",
+      "Check if Array Is Sorted and Rotated": "Easy",
+      "Compute Alternating Sum": "Easy",
+      "Concatenate Array With Reverse": "Easy",
+      "Concatenation of Array": "Easy",
+      "Count Dominant Indices": "Easy",
+      "Count Equal and Divisible Pairs in an Array": "Easy",
+      "Count Good Triplets": "Easy",
+      "Count Hills and Valleys in an Array": "Easy",
+      "Count Houses in a Circular Street": "Easy",
+      "Count Indices With Opposite Parity": "Easy",
+      "Count Subarrays of Length Three With a Condition": "Easy",
+      "Count Tested Devices After Test Operations": "Easy",
+      "Create Target Array in the Given Order": "Easy",
+      "Decompress Run-Length Encoded List": "Easy",
+      "Detect Pattern of Length M Repeated K or More Times": "Easy",
+      "Determine the Winner of a Bowling Game": "Easy",
+      "Difference Between Element Sum and Digit Sum of an Array": "Easy",
+      "Distance Between Bus Stops": "Easy",
+      "Earliest Time to Finish One Task": "Easy",
+      "Element Appearing More Than 25% In Sorted Array": "Easy",
+      "Elevator Requests I": "Easy",
+      "Even Number of Knight Moves": "Easy",
+      "Find Closest Number to Zero": "Easy",
+      "Find Greatest Common Divisor of Array": "Easy",
+      "Find if Digit Game Can Be Won": "Easy",
+      "Find Indices of Stable Mountains": "Easy",
+      "Find Minimum Operations to Make All Elements Divisible by Three": "Easy",
+      "Find N Unique Integers Sum up to Zero": "Easy",
+      "Find Nearest Point That Has the Same X or Y Coordinate": "Easy",
+      "Find Subarrays With Equal Sum": "Easy",
+      "Find the Difference of Two Arrays": "Easy",
+      "Find the Integer Added to Array I": "Easy",
+      "Find the Largest Almost Missing Integer": "Easy",
+      "Find The Least Frequent Digit": "Easy",
+      "Find the Losers of the Circular Game": "Easy",
+      "Find the Maximum Divisibility Score": "Easy",
+      "Find the Number of Good Pairs I": "Easy",
+      "Find the Number of Winning Players": "Easy",
+      "Find the Peaks": "Easy",
+      "Find the Sum of Encrypted Integers": "Easy",
+      "First Unique Even Element": "Easy",
+      "Form Smallest Number From Two Digit Arrays": "Easy",
+      "Get Maximum in Generated Array": "Easy",
+      "Keyboard Row": "Easy",
+      "Kids With the Greatest Number of Candies": "Easy",
+      "Kth Distinct String in an Array": "Easy"
+    },
+    "problemGuides": {
+      "Plus One": {
+        "description": "An array of digits represents a non-negative integer with no leading zeroes. Add one and return the resulting digit array.",
+        "sampleInput": "digits = [1, 2, 9]",
+        "sampleOutput": "[1, 3, 0]",
+        "constraints": [
+          "1 <= digits.length <= 100",
+          "0 <= digits[i] <= 9",
+          "The digit array has no leading zero."
+        ],
+        "notes": [
+          "Propagate carry from the least significant digit.",
+          "If every digit is nine, the result has one extra digit."
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(n) for a possible carry digit"
+      }
+    }
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problems": [
+      "Alternating Groups I",
+      "Defuse the Bomb",
+      "Diet Plan Performance"
+    ],
+    "difficultyOverrides": {
+      "Alternating Groups I": "Easy",
+      "Defuse the Bomb": "Easy",
+      "Diet Plan Performance": "Easy"
+    }
+  },
+  {
+    "structure": "Array",
+    "pattern": "Prefix Sum",
+    "problems": [
+      "Ant on the Boundary",
+      "Find the Pivot Integer"
+    ],
+    "difficultyOverrides": {
+      "Ant on the Boundary": "Easy",
+      "Find the Pivot Integer": "Easy"
+    }
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problems": [
+      "Apply Operations to an Array",
+      "Distribute Elements Into Two Arrays I",
+      "Duplicate Zeros",
+      "Faulty Sensor",
+      "Find All K-Distant Indices in an Array",
+      "Find Indices With Index and Value Difference I",
+      "Find the Array Concatenation Value"
+    ],
+    "difficultyOverrides": {
+      "Apply Operations to an Array": "Easy",
+      "Distribute Elements Into Two Arrays I": "Easy",
+      "Duplicate Zeros": "Easy",
+      "Faulty Sensor": "Easy",
+      "Find All K-Distant Indices in an Array": "Easy",
+      "Find Indices With Index and Value Difference I": "Easy",
+      "Find the Array Concatenation Value": "Easy"
+    }
+  },
+  {
+    "structure": "Array",
+    "pattern": "Greedy",
+    "problems": [
+      "Distribute Money to Maximum Children",
+      "K Items With the Maximum Sum",
+      "Largest Integer With Given Digit Sum"
+    ],
+    "difficultyOverrides": {
+      "Distribute Money to Maximum Children": "Easy",
+      "K Items With the Maximum Sum": "Easy",
+      "Largest Integer With Given Digit Sum": "Easy"
+    }
+  },
+  {
+    "structure": "Skip List",
+    "pattern": "Search / Insert / Erase",
+    "problems": [
+      "Skip List Search Operation",
+      "Skip List Insert Operation",
+      "Skip List Delete Operation",
+      "Skip List Range Query"
+    ],
+    "difficultyOverrides": {
+      "Skip List Search Operation": "Easy",
+      "Skip List Insert Operation": "Medium",
+      "Skip List Delete Operation": "Medium",
+      "Skip List Range Query": "Hard"
+    }
+  },
+  {
+    "structure": "Array",
+    "pattern": "Cyclic Sort",
+    "problems": [],
+    "problemGuides": {
+      "Missing Number": {
+        "description": "Given n distinct values chosen from the range 0 through n, return the one value in the range that is absent.",
+        "sampleInput": "nums = [3, 0, 1]",
+        "sampleOutput": "2",
+        "constraints": [
+          "n == nums.length",
+          "1 <= n <= 10^4",
+          "0 <= nums[i] <= n",
+          "All values are distinct."
+        ],
+        "notes": [
+          "The expected range contains n + 1 values.",
+          "An arithmetic sum or XOR can find the missing value in constant auxiliary space."
+        ],
+        "timeComplexity": "O(n)",
+        "spaceComplexity": "O(1)"
+      }
+    }
+  }
+]

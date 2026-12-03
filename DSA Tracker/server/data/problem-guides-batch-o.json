@@ -1,0 +1,394 @@
+[
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "Minimum Size Subarray Sum",
+    "sampleInput": "target = 7, nums = [2, 3, 1, 2, 4, 3]",
+    "sampleOutput": "2",
+    "description": "Find the shortest non-empty contiguous subarray whose sum is at least target; return its length, or 0 if none exists."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problem": "Maximum Erasure Value",
+    "sampleInput": "nums = [4, 2, 4, 5, 6]",
+    "sampleOutput": "17",
+    "description": "Choose a contiguous subarray with all distinct values and maximize the sum of its elements."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Prefix Sum",
+    "problem": "Ant on the Boundary",
+    "sampleInput": "nums = [2, 3, -5]",
+    "sampleOutput": "1",
+    "description": "Starting at coordinate zero, follow each signed step and count how many steps leave the ant back at coordinate zero."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Prefix Sum",
+    "problem": "Find the Pivot Integer",
+    "sampleInput": "n = 8",
+    "sampleOutput": "6",
+    "description": "Find an integer x such that the sum from 1 through x equals the sum from x through n; return -1 if no such x exists."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Prefix Sum",
+    "problem": "Find the Highest Altitude",
+    "sampleInput": "gain = [-5, 1, 5, 0, -7]",
+    "sampleOutput": "1",
+    "description": "Starting at altitude zero, apply each consecutive altitude change and return the highest altitude reached."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Prefix Sum",
+    "problem": "Find the Middle Index in Array",
+    "sampleInput": "nums = [2, 3, -1, 8, 4]",
+    "sampleOutput": "3",
+    "description": "Return an index whose elements strictly to the left sum to the elements strictly to the right, or -1 if none exists."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Binary Search",
+    "problem": "Search a 2D Matrix",
+    "sampleInput": "matrix = [[1, 3, 5], [7, 9, 11]], target = 9",
+    "sampleOutput": "true",
+    "description": "Determine whether target occurs in a matrix whose rows are sorted and whose first value in each row exceeds the last value of the previous row."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sorting",
+    "problem": "Merge Sorted Array",
+    "sampleInput": "nums1 = [1, 2, 3, 0, 0, 0], m = 3, nums2 = [2, 5, 6], n = 3",
+    "sampleOutput": "[1, 2, 2, 3, 5, 6]",
+    "description": "Merge the two sorted arrays into nums1 in nondecreasing order; nums1 has enough trailing space for nums2."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sorting",
+    "problem": "Meeting Rooms",
+    "sampleInput": "intervals = [[0, 30], [5, 10], [15, 20]]",
+    "sampleOutput": "false",
+    "description": "Determine whether a person can attend every meeting without any two meeting intervals overlapping."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sorting",
+    "problem": "Array Partition",
+    "sampleInput": "nums = [1, 4, 3, 2]",
+    "sampleOutput": "4",
+    "description": "Pair the numbers into n pairs to maximize the sum of the smaller number in each pair."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sorting",
+    "problem": "Height Checker",
+    "sampleInput": "heights = [1, 1, 4, 2, 1, 3]",
+    "sampleOutput": "3",
+    "description": "Count positions where the input height differs from the height at that position after sorting all heights."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sorting",
+    "problem": "Sort an Array",
+    "sampleInput": "nums = [5, 2, 3, 1]",
+    "sampleOutput": "[1, 2, 3, 5]",
+    "description": "Return the input integers sorted in ascending order."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sorting",
+    "problem": "Largest Perimeter Triangle",
+    "sampleInput": "nums = [2, 1, 2]",
+    "sampleOutput": "5",
+    "description": "Choose three lengths that form a non-degenerate triangle and return their largest possible perimeter, or zero if impossible."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Kadane",
+    "problem": "Maximum Subarray Sum with One Deletion",
+    "sampleInput": "arr = [1, -2, 0, 3]",
+    "sampleOutput": "4",
+    "description": "Find the greatest sum of a non-empty contiguous subarray after optionally deleting at most one element."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Kadane",
+    "problem": "K-Concatenation Maximum Sum",
+    "sampleInput": "arr = [1, 2], k = 3",
+    "sampleOutput": "9",
+    "description": "Concatenate arr k times and return the largest non-empty subarray sum modulo 1,000,000,007."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Kadane",
+    "problem": "Maximum Absolute Sum of Any Subarray",
+    "sampleInput": "nums = [1, -3, 2, 3, -4]",
+    "sampleOutput": "5",
+    "description": "Return the largest absolute value of the sum of any non-empty contiguous subarray."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Difference Array",
+    "problem": "Corporate Flight Bookings",
+    "sampleInput": "bookings = [[1, 2, 10], [2, 3, 20], [2, 5, 25]], n = 5",
+    "sampleOutput": "[10, 55, 45, 25, 25]",
+    "description": "Each booking adds seats to every flight in an inclusive flight-number range; return total booked seats for flights 1 through n."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Difference Array",
+    "problem": "Car Pooling",
+    "sampleInput": "trips = [[2, 1, 5], [3, 3, 7]], capacity = 4",
+    "sampleOutput": "false",
+    "description": "Each trip gives passenger count and inclusive start/exclusive end locations; determine whether the vehicle ever exceeds capacity."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Difference Array",
+    "problem": "Range Addition",
+    "sampleInput": "length = 5, updates = [[1, 3, 2], [2, 4, 3], [0, 2, -2]]",
+    "sampleOutput": "[-2, 0, 3, 5, 3]",
+    "description": "Start with a zero-filled array and apply each update by adding its value to every index in the inclusive specified range."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Cyclic Sort",
+    "problem": "Find All Duplicates in an Array",
+    "sampleInput": "nums = [4, 3, 2, 7, 8, 2, 3, 1]",
+    "sampleOutput": "[2, 3]",
+    "description": "Return every value that appears twice in an array of n integers whose values lie from 1 through n."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Cyclic Sort",
+    "problem": "Find the Duplicate Number",
+    "sampleInput": "nums = [1, 3, 4, 2, 2]",
+    "sampleOutput": "2",
+    "description": "Find the repeated value in an array of n + 1 integers in the range 1 through n."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Cyclic Sort",
+    "problem": "Set Mismatch",
+    "sampleInput": "nums = [1, 2, 2, 4]",
+    "sampleOutput": "[2, 3]",
+    "description": "An array intended to contain 1 through n has one duplicated value and one missing value; return them in that order."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Merge Intervals",
+    "problem": "Summary Ranges",
+    "sampleInput": "nums = [0, 1, 2, 4, 5, 7]",
+    "sampleOutput": "[\"0->2\", \"4->5\", \"7\"]",
+    "description": "Represent each maximal consecutive run in a sorted unique integer array as a single range string."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Merge Intervals",
+    "problem": "Merge Intervals",
+    "sampleInput": "intervals = [[1, 3], [2, 6], [8, 10], [15, 18]]",
+    "sampleOutput": "[[1, 6], [8, 10], [15, 18]]",
+    "description": "Combine all overlapping intervals and return the resulting disjoint intervals."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Merge Intervals",
+    "problem": "Insert Interval",
+    "sampleInput": "intervals = [[1, 3], [6, 9]], newInterval = [2, 5]",
+    "sampleOutput": "[[1, 5], [6, 9]]",
+    "description": "Insert a new interval into sorted, non-overlapping intervals and merge any overlaps."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Merge Intervals",
+    "problem": "Non-overlapping Intervals",
+    "sampleInput": "intervals = [[1, 2], [2, 3], [3, 4], [1, 3]]",
+    "sampleOutput": "1",
+    "description": "Remove the fewest intervals so that the remaining intervals do not overlap."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Merge Intervals",
+    "problem": "Minimum Number of Arrows to Burst Balloons",
+    "sampleInput": "points = [[10, 16], [2, 8], [1, 6], [7, 12]]",
+    "sampleOutput": "2",
+    "description": "Each interval gives the horizontal span of a balloon; return the fewest vertical arrows needed to intersect every balloon."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Greedy",
+    "problem": "Gas Station",
+    "sampleInput": "gas = [1, 2, 3, 4, 5], cost = [3, 4, 5, 1, 2]",
+    "sampleOutput": "3",
+    "description": "Return a starting station index for completing the circular route with a nonnegative fuel balance, or -1 if impossible."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Greedy",
+    "problem": "Task Scheduler",
+    "sampleInput": "tasks = [\"A\", \"A\", \"A\", \"B\", \"B\", \"B\"], n = 2",
+    "sampleOutput": "8",
+    "description": "Schedule unit-time tasks with at least n intervals between identical task types and return the minimum total intervals."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Greedy",
+    "problem": "Partition Labels",
+    "sampleInput": "s = \"ababcbacadefegdehijhklij\"",
+    "sampleOutput": "[9, 7, 8]",
+    "description": "Split the string into as many parts as possible so each letter appears in at most one part; return the part lengths."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Binary Search on Answer",
+    "problem": "Koko Eating Bananas",
+    "sampleInput": "piles = [3, 6, 7, 11], h = 8",
+    "sampleOutput": "4",
+    "description": "Find the minimum integer eating speed that lets Koko finish all banana piles within h hours."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Binary Search on Answer",
+    "problem": "Capacity To Ship Packages",
+    "sampleInput": "weights = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], days = 5",
+    "sampleOutput": "15",
+    "description": "Find the least ship capacity that delivers the weights in their given order within the allowed number of days."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Array Basics",
+    "problem": "Squares of a Sorted Array",
+    "sampleInput": "nums = [-4, -1, 0, 3, 10]",
+    "sampleOutput": "[0, 1, 9, 16, 100]",
+    "description": "Square every value in a nondecreasing array and return the squares in nondecreasing order."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Array Basics",
+    "problem": "Majority Element",
+    "sampleInput": "nums = [3, 2, 3]",
+    "sampleOutput": "3",
+    "description": "Return the value occurring more than half the time in the array; the problem guarantees that such a value exists."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Array Basics",
+    "problem": "Can Place Flowers",
+    "sampleInput": "flowerbed = [1, 0, 0, 0, 1], n = 1",
+    "sampleOutput": "true",
+    "description": "Determine whether n new flowers can be planted without placing flowers in adjacent plots."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Array Basics",
+    "problem": "Build Array from Permutation",
+    "sampleInput": "nums = [0, 2, 1, 5, 3, 4]",
+    "sampleOutput": "[0, 1, 2, 4, 5, 3]",
+    "description": "Construct an array where each output at index i is nums[nums[i]]."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Array Basics",
+    "problem": "Concatenation of Array",
+    "sampleInput": "nums = [1, 2, 1]",
+    "sampleOutput": "[1, 2, 1, 1, 2, 1]",
+    "description": "Return an array formed by appending a second copy of nums to itself."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Array Basics",
+    "problem": "Kids With the Greatest Number of Candies",
+    "sampleInput": "candies = [2, 3, 5, 1, 3], extraCandies = 3",
+    "sampleOutput": "[true, true, true, false, true]",
+    "description": "For each child, report whether giving that child all extra candies would make their total at least the current maximum."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Array Basics",
+    "problem": "Shuffle the Array",
+    "sampleInput": "nums = [2, 5, 1, 3, 4, 7], n = 3",
+    "sampleOutput": "[2, 3, 5, 4, 1, 7]",
+    "description": "Interleave the first n values and the last n values, starting with the first value of each half."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Array Basics",
+    "problem": "Increasing Triplet Subsequence",
+    "sampleInput": "nums = [1, 2, 3, 4, 5]",
+    "sampleOutput": "true",
+    "description": "Determine whether there are indices i < j < k whose values are strictly increasing."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Counting & Hashing",
+    "problem": "Find All Numbers Disappeared in an Array",
+    "sampleInput": "nums = [4, 3, 2, 7, 8, 2, 3, 1]",
+    "sampleOutput": "[5, 6]",
+    "description": "Return the values from 1 through n that do not occur in the length-n array."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Counting & Hashing",
+    "problem": "Longest Harmonious Subsequence",
+    "sampleInput": "nums = [1, 3, 2, 2, 5, 2, 3, 7]",
+    "sampleOutput": "5",
+    "description": "Find the longest subsequence whose maximum and minimum values differ by exactly one."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Counting & Hashing",
+    "problem": "Sort Array by Parity",
+    "sampleInput": "nums = [3, 1, 2, 4]",
+    "sampleOutput": "[2, 4, 3, 1]",
+    "description": "Reorder the array so that all even values precede all odd values."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Counting & Hashing",
+    "problem": "H-Index",
+    "sampleInput": "citations = [3, 0, 6, 1, 5]",
+    "sampleOutput": "3",
+    "description": "Compute the largest h such that at least h papers have at least h citations each."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Subarray Problems",
+    "problem": "Subarray Product Less Than K",
+    "sampleInput": "nums = [10, 5, 2, 6], k = 100",
+    "sampleOutput": "8",
+    "description": "Count non-empty contiguous subarrays whose product is strictly less than k."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Hard Array Problems",
+    "problem": "First Missing Positive",
+    "sampleInput": "nums = [3, 4, -1, 1]",
+    "sampleOutput": "2",
+    "description": "Return the smallest positive integer absent from the unsorted array."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Hard Array Problems",
+    "problem": "Trapping Rain Water",
+    "sampleInput": "height = [0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1]",
+    "sampleOutput": "6",
+    "description": "Given nonnegative bar heights, calculate how many units of rainwater can be trapped between them."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Intervals",
+    "problem": "Interval List Intersections",
+    "sampleInput": "firstList = [[0, 2], [5, 10], [13, 23], [24, 25]], secondList = [[1, 5], [8, 12], [15, 24], [25, 26]]",
+    "sampleOutput": "[[1, 2], [5, 5], [8, 10], [15, 23], [24, 24], [25, 25]]",
+    "description": "Return every non-empty intersection between two lists of sorted, pairwise-disjoint closed intervals."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Classic Extras",
+    "problem": "Maximum Points You Can Obtain from Cards",
+    "sampleInput": "cardPoints = [1, 2, 3, 4, 5, 6, 1], k = 3",
+    "sampleOutput": "12",
+    "description": "Take exactly k cards from either end of the row to maximize the total points."
+  }
+]

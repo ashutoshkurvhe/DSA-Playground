@@ -1,0 +1,682 @@
+[
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Fibonacci Style",
+    "problem": "Delete and Earn",
+    "sampleInput": "nums = [3, 4, 2]",
+    "sampleOutput": "6",
+    "description": "Choose numbers to earn their value times its frequency. Choosing a value removes every occurrence of the adjacent values one less and one greater; return the maximum points."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Divisor Game",
+    "sampleInput": "n = 2",
+    "sampleOutput": "true",
+    "description": "Two players alternately subtract a proper positive divisor of the current number, starting from n. Determine whether the first player can force a win when a player unable to move loses."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Minimum Cost For Tickets",
+    "sampleInput": "days = [1, 4, 6, 7, 8, 20], costs = [2, 7, 15]",
+    "sampleOutput": "11",
+    "description": "Buy 1-day, 7-day, or 30-day transit passes at the given prices so every travel day is covered, and return the least total cost."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Integer Break",
+    "sampleInput": "n = 10",
+    "sampleOutput": "36",
+    "description": "Split the integer n into at least two positive integers and return the largest product their parts can have."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Perfect Squares",
+    "sampleInput": "n = 12",
+    "sampleOutput": "3",
+    "description": "Return the fewest perfect-square numbers whose sum is n."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Maximum Product Subarray",
+    "sampleInput": "nums = [2, 3, -2, 4]",
+    "sampleOutput": "6",
+    "description": "Find a contiguous, non-empty subarray whose elements have the largest product, and return that product."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "2D / Grid DP",
+    "problem": "Maximal Square",
+    "sampleInput": "matrix = [[\"1\",\"0\",\"1\",\"0\",\"0\"],[\"1\",\"0\",\"1\",\"1\",\"1\"],[\"1\",\"1\",\"1\",\"1\",\"1\"],[\"1\",\"0\",\"0\",\"1\",\"0\"]]",
+    "sampleOutput": "4",
+    "description": "In a binary matrix, find the largest square containing only 1s and return its area."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "2D / Grid DP",
+    "problem": "Minimum Falling Path Sum",
+    "sampleInput": "matrix = [[2, 1, 3], [6, 5, 4], [7, 8, 9]]",
+    "sampleOutput": "13",
+    "description": "Choose one value from each row of a square matrix, moving to the same or an adjacent column in the next row. Return the smallest possible path sum."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "2D / Grid DP",
+    "problem": "Dungeon Game",
+    "sampleInput": "dungeon = [[-2, -3, 3], [-5, -10, 1], [10, 30, -5]]",
+    "sampleOutput": "7",
+    "description": "Find the minimum initial health needed to move from the dungeon's upper-left cell to its lower-right cell, moving only right or down and keeping health positive throughout."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Knapsack",
+    "problem": "Partition Equal Subset Sum",
+    "sampleInput": "nums = [1, 5, 11, 5]",
+    "sampleOutput": "true",
+    "description": "Determine whether the array can be split into two subsets with equal sums."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Knapsack",
+    "problem": "Coin Change II",
+    "sampleInput": "amount = 5, coins = [1, 2, 5]",
+    "sampleOutput": "4",
+    "description": "Count the distinct combinations of the supplied coin denominations that add up to amount. Coins of the same denomination may be used repeatedly, and order does not distinguish combinations."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Knapsack",
+    "problem": "Ones and Zeroes",
+    "sampleInput": "strs = [\"10\", \"0001\", \"111001\", \"1\", \"0\"], m = 5, n = 3",
+    "sampleOutput": "4",
+    "description": "Choose the largest subset of binary strings whose total number of zeroes is at most m and total number of ones is at most n."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "More 1D DP",
+    "problem": "Arithmetic Slices",
+    "sampleInput": "nums = [1, 2, 3, 4]",
+    "sampleOutput": "3",
+    "description": "Count contiguous subarrays of length at least three whose consecutive differences are all equal."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "More 1D DP",
+    "problem": "Unique Paths II",
+    "sampleInput": "obstacleGrid = [[0, 0, 0], [0, 1, 0], [0, 0, 0]]",
+    "sampleOutput": "2",
+    "description": "Count paths from the top-left to the bottom-right of a grid, moving only right or down and never entering an obstacle cell."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "String DP",
+    "problem": "Delete Operation for Two Strings",
+    "sampleInput": "word1 = \"sea\", word2 = \"eat\"",
+    "sampleOutput": "2",
+    "description": "Return the minimum total number of character deletions needed to make the two strings equal."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "String DP",
+    "problem": "Distinct Subsequences",
+    "sampleInput": "s = \"rabbbit\", t = \"rabbit\"",
+    "sampleOutput": "3",
+    "description": "Count the distinct ways to delete characters from s, without changing the order of the remaining characters, to obtain t."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Grid DP More",
+    "problem": "Count Square Submatrices with All Ones",
+    "sampleInput": "matrix = [[0, 1, 1, 1], [1, 1, 1, 1], [0, 1, 1, 1]]",
+    "sampleOutput": "15",
+    "description": "Count every square submatrix whose cells are all 1, including squares of every possible size."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Stock Problems",
+    "problem": "Best Time to Buy and Sell Stock II",
+    "sampleInput": "prices = [7, 1, 5, 3, 6, 4]",
+    "sampleOutput": "7",
+    "description": "Maximize profit by making as many non-overlapping buy-then-sell transactions as desired, with at most one share held at a time."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Interval DP",
+    "problem": "Predict the Winner",
+    "sampleInput": "nums = [1, 5, 2]",
+    "sampleOutput": "false",
+    "description": "Two players alternately take a number from either end of the array. Assuming optimal play, determine whether the first player can finish with at least as many points as the second."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Classic Extras",
+    "problem": "Counting Bits",
+    "sampleInput": "n = 5",
+    "sampleOutput": "[0, 1, 1, 2, 1, 2]",
+    "description": "For each integer from 0 through n, return the number of 1 bits in its binary representation."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problem": "Intersection of Two Arrays II",
+    "sampleInput": "nums1 = [1, 2, 2, 1], nums2 = [2, 2]",
+    "sampleOutput": "[2, 2]",
+    "description": "Return the multiset intersection of two arrays: each value appears as many times as it occurs in both arrays."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problem": "Minimum Absolute Difference",
+    "sampleInput": "arr = [4, 2, 1, 3]",
+    "sampleOutput": "[[1, 2], [2, 3], [3, 4]]",
+    "description": "Return every pair of distinct array values whose absolute difference is the smallest possible, with each pair ordered increasingly."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problem": "Height Checker",
+    "sampleInput": "heights = [1, 1, 4, 2, 1, 3]",
+    "sampleOutput": "3",
+    "description": "Compare the given height order with the order obtained by sorting it, and count the indices where the values differ."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problem": "Array Partition",
+    "sampleInput": "nums = [6, 2, 6, 5, 1, 2]",
+    "sampleOutput": "9",
+    "description": "Pair the 2n values into n pairs to maximize the sum of the smaller value in each pair."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problem": "Assign Cookies",
+    "sampleInput": "g = [1, 2, 3], s = [1, 1]",
+    "sampleOutput": "1",
+    "description": "Each child has a minimum cookie size they will accept, and each cookie can go to one child. Return the greatest number of children who can be satisfied."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problem": "How Many Numbers Are Smaller Than the Current Number",
+    "sampleInput": "nums = [8, 1, 2, 2, 3]",
+    "sampleOutput": "[4, 0, 1, 1, 3]",
+    "description": "For each array element, count how many other elements have a strictly smaller value."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problem": "Sort Colors",
+    "sampleInput": "nums = [2, 0, 2, 1, 1, 0]",
+    "sampleOutput": "[0, 0, 1, 1, 2, 2]",
+    "description": "Sort an array containing only 0, 1, and 2 in-place so equal values are grouped in ascending order."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problem": "Reorder Data in Log Files",
+    "sampleInput": "logs = [\"dig1 8 1 5 1\", \"let1 art can\", \"dig2 3 6\", \"let2 own kit dig\", \"let3 art zero\"]",
+    "sampleOutput": "[\"let1 art can\", \"let3 art zero\", \"let2 own kit dig\", \"dig1 8 1 5 1\", \"dig2 3 6\"]",
+    "description": "Place letter-logs before digit-logs, sorting letter-logs by content and then identifier while keeping digit-logs in their original relative order."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problem": "Merge Triplets to Form Target Triplet",
+    "sampleInput": "triplets = [[2, 5, 3], [1, 8, 4], [1, 7, 5]], target = [2, 7, 5]",
+    "sampleOutput": "true",
+    "description": "Determine whether a subset of triplets can be combined by taking the coordinate-wise maximum to produce the target triplet."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problem": "Intersection of Multiple Arrays",
+    "sampleInput": "nums = [[3, 1, 2, 4, 5], [1, 2, 3, 4], [3, 4, 5, 6]]",
+    "sampleOutput": "[3, 4]",
+    "description": "Return the values present in every input array, sorted in increasing order."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "Peak Index in a Mountain Array",
+    "sampleInput": "arr = [0, 1, 0]",
+    "sampleOutput": "1",
+    "description": "Given an array that strictly increases to one peak and then strictly decreases, return the peak's index."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "Valid Perfect Square",
+    "sampleInput": "num = 16",
+    "sampleOutput": "true",
+    "description": "Determine whether the non-negative integer num is the square of an integer without using a built-in square-root operation."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "Find Smallest Letter Greater Than Target",
+    "sampleInput": "letters = [\"c\", \"f\", \"j\"], target = \"c\"",
+    "sampleOutput": "\"f\"",
+    "description": "Return the smallest letter in the sorted array that is strictly greater than target, wrapping to the first letter if none is greater."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "Arranging Coins",
+    "sampleInput": "n = 5",
+    "sampleOutput": "2",
+    "description": "Arrange n coins into complete staircase rows, using one more coin in each successive row, and return the number of complete rows."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "Find K Closest Elements",
+    "sampleInput": "arr = [1, 2, 3, 4, 5], k = 4, x = 3",
+    "sampleOutput": "[1, 2, 3, 4]",
+    "description": "Return the k array values closest to x, resolving equal distances toward the smaller value, in ascending order."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "Kth Missing Positive Number",
+    "sampleInput": "arr = [2, 3, 4, 7, 11], k = 5",
+    "sampleOutput": "9",
+    "description": "Given a strictly increasing array of positive integers, return its kth missing positive value."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "Search a 2D Matrix",
+    "sampleInput": "matrix = [[1, 3, 5, 7], [10, 11, 16, 20], [23, 30, 34, 60]], target = 3",
+    "sampleOutput": "true",
+    "description": "Search for target in a matrix whose rows are sorted and whose first value in each row exceeds the last value in the previous row."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Advanced",
+    "problem": "Single Element in a Sorted Array",
+    "sampleInput": "nums = [1, 1, 2, 3, 3, 4, 4, 8, 8]",
+    "sampleOutput": "2",
+    "description": "In a sorted array where every value except one appears exactly twice, return the value that appears once."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Advanced",
+    "problem": "Smallest Divisor Given a Threshold",
+    "sampleInput": "nums = [1, 2, 5, 9], threshold = 6",
+    "sampleOutput": "5",
+    "description": "Choose the smallest positive divisor such that the sum of each array value rounded up after division does not exceed threshold."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Advanced",
+    "problem": "Heaters",
+    "sampleInput": "houses = [1, 2, 3], heaters = [2]",
+    "sampleOutput": "1",
+    "description": "Find the smallest common heater radius that ensures every house lies within the radius of at least one heater."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Advanced",
+    "problem": "Maximum Candies Allocated to K Children",
+    "sampleInput": "candies = [5, 8, 6], k = 3",
+    "sampleOutput": "5",
+    "description": "Split piles into equal-sized portions, giving each of k children one portion from a single pile. Return the greatest possible portion size."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problem": "Add Digits",
+    "sampleInput": "num = 38",
+    "sampleOutput": "2",
+    "description": "Repeatedly add the decimal digits of a non-negative integer until one digit remains, and return that digit."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problem": "Fizz Buzz",
+    "sampleInput": "n = 5",
+    "sampleOutput": "[\"1\", \"2\", \"Fizz\", \"4\", \"Buzz\"]",
+    "description": "For each integer from 1 through n, emit its decimal form, except use Fizz for multiples of 3, Buzz for multiples of 5, and FizzBuzz for multiples of both."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problem": "Count Odd Numbers in an Interval Range",
+    "sampleInput": "low = 3, high = 7",
+    "sampleOutput": "3",
+    "description": "Count the odd integers in the inclusive interval from low to high."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problem": "Reverse Integer",
+    "sampleInput": "x = 123",
+    "sampleOutput": "321",
+    "description": "Reverse the decimal digits of a signed 32-bit integer. Return 0 if the reversed value falls outside the signed 32-bit range."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problem": "Excel Sheet Column Title",
+    "sampleInput": "columnNumber = 28",
+    "sampleOutput": "\"AB\"",
+    "description": "Convert a positive column number to its spreadsheet label, where the alphabet runs from A through Z and there is no zero digit."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problem": "Convert the Temperature",
+    "sampleInput": "celsius = 36.50",
+    "sampleOutput": "[309.65, 97.7]",
+    "description": "Convert the supplied Celsius temperature to Kelvin and Fahrenheit, returning the two values in that order."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Number Basics",
+    "problem": "Sqrt(x)",
+    "sampleInput": "x = 8",
+    "sampleOutput": "2",
+    "description": "Return the non-negative integer part of the square root of x."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Number Basics",
+    "problem": "Count Primes",
+    "sampleInput": "n = 10",
+    "sampleOutput": "4",
+    "description": "Count the prime numbers strictly less than n."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Number Basics",
+    "problem": "Pow(x, n)",
+    "sampleInput": "x = 2.0, n = 10",
+    "sampleOutput": "1024.0",
+    "description": "Compute x raised to the integer power n, including negative exponents."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "GCD / Modular",
+    "problem": "Greatest Common Divisor of Strings",
+    "sampleInput": "str1 = \"ABCABC\", str2 = \"ABC\"",
+    "sampleOutput": "\"ABC\"",
+    "description": "Return the longest non-empty string that can be repeated to form both input strings, or the empty string if no such string exists."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "GCD / Modular",
+    "problem": "Water and Jug Problem",
+    "sampleInput": "x = 3, y = 5, target = 4",
+    "sampleOutput": "true",
+    "description": "Determine whether jugs of capacities x and y can be used to measure exactly target liters using fills, emptying, and transfers."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Geometry & Sampling",
+    "problem": "Rectangle Overlap",
+    "sampleInput": "rec1 = [0, 0, 2, 2], rec2 = [1, 1, 3, 3]",
+    "sampleOutput": "true",
+    "description": "Determine whether two axis-aligned rectangles with coordinates [left, bottom, right, top] have positive-area overlap."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Geometry & Sampling",
+    "problem": "Minimum Time Visiting All Points",
+    "sampleInput": "points = [[1, 1], [3, 4], [-1, 0]]",
+    "sampleOutput": "7",
+    "description": "Visit the points in the given order, moving at most one unit horizontally, vertically, or diagonally per second. Return the minimum time."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Geometry & Sampling",
+    "problem": "Check If It Is a Straight Line",
+    "sampleInput": "coordinates = [[1, 2], [2, 3], [3, 4], [4, 5], [5, 6], [6, 7]]",
+    "sampleOutput": "true",
+    "description": "Determine whether all supplied distinct points lie on one straight line."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Geometry & Sampling",
+    "problem": "Rectangle Area",
+    "sampleInput": "ax1 = -3, ay1 = 0, ax2 = 3, ay2 = 4, bx1 = 0, by1 = -1, bx2 = 9, by2 = 2",
+    "sampleOutput": "45",
+    "description": "Return the total area covered by two axis-aligned rectangles, counting any overlapping area only once."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Combinatorics",
+    "problem": "Pascal's Triangle",
+    "sampleInput": "numRows = 5",
+    "sampleOutput": "[[1], [1, 1], [1, 2, 1], [1, 3, 3, 1], [1, 4, 6, 4, 1]]",
+    "description": "Generate the first numRows of Pascal's triangle, with each interior value equal to the sum of the two values above it."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Combinatorics",
+    "problem": "Pascal's Triangle II",
+    "sampleInput": "rowIndex = 3",
+    "sampleOutput": "[1, 3, 3, 1]",
+    "description": "Return the row at the zero-based rowIndex of Pascal's triangle."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Combinatorics",
+    "problem": "Unique Paths",
+    "sampleInput": "m = 3, n = 7",
+    "sampleOutput": "28",
+    "description": "Count paths from the upper-left to the lower-right of an m-by-n grid when each move goes only right or down."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Number Theory",
+    "problem": "Consecutive Numbers Sum",
+    "sampleInput": "n = 15",
+    "sampleOutput": "4",
+    "description": "Count the ways to express positive integer n as a sum of one or more consecutive positive integers."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Number Theory",
+    "problem": "Ugly Number III",
+    "sampleInput": "n = 3, a = 2, b = 3, c = 5",
+    "sampleOutput": "4",
+    "description": "Return the nth positive integer divisible by at least one of a, b, or c."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Fenwick Tree (BIT)",
+    "problem": "Count Number of Rectangles Containing Each Point",
+    "sampleInput": "rectangles = [[1, 2], [2, 3], [2, 5]], points = [[2, 1], [1, 4]]",
+    "sampleOutput": "[2, 1]",
+    "description": "For each point, count the axis-aligned rectangles anchored at the origin whose width and height are both at least the point's coordinates."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Fenwick Tree (BIT)",
+    "problem": "Count Subarrays With More Ones Than Zeros",
+    "sampleInput": "nums = [0, 1, 1, 0]",
+    "sampleOutput": "5",
+    "description": "Count contiguous subarrays in a binary array that contain strictly more 1s than 0s."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Fenwick Tree (BIT)",
+    "problem": "Reverse Pairs",
+    "sampleInput": "nums = [1, 3, 2, 3, 1]",
+    "sampleOutput": "2",
+    "description": "Count index pairs (i, j) with i < j for which nums[i] is greater than twice nums[j]."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Fenwick Tree (BIT)",
+    "problem": "Count of Smaller Numbers After Self",
+    "sampleInput": "nums = [5, 2, 6, 1]",
+    "sampleOutput": "[2, 1, 1, 0]",
+    "description": "For each array position, count the values strictly smaller than its value that occur to its right."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Segment Tree",
+    "problem": "Fruits Into Baskets II",
+    "sampleInput": "fruits = [4, 2, 5], baskets = [3, 5, 4]",
+    "sampleOutput": "1",
+    "description": "Process fruit types in order, placing each in the leftmost unused basket with enough capacity. Return how many fruit types cannot be placed."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Segment Tree",
+    "problem": "My Calendar II",
+    "sampleInput": "bookings = [[10, 20], [50, 60], [10, 40], [5, 15], [5, 10], [25, 55]]",
+    "sampleOutput": "[true, true, true, false, true, true]",
+    "description": "Process booking intervals as half-open ranges. Accept a booking only if it would not cause any time to have three overlapping events."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Segment Tree",
+    "problem": "Fruits Into Baskets III",
+    "sampleInput": "fruits = [4, 2, 5], baskets = [3, 5, 4]",
+    "sampleOutput": "1",
+    "description": "Process fruit types in order, placing each in the leftmost remaining basket whose capacity is at least the fruit quantity. Return the number that remain unplaced."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Segment Tree",
+    "problem": "The Skyline Problem",
+    "sampleInput": "buildings = [[2, 9, 10], [3, 7, 15], [5, 12, 12], [15, 20, 10], [19, 24, 8]]",
+    "sampleOutput": "[[2, 10], [3, 15], [7, 12], [12, 0], [15, 10], [20, 8], [24, 0]]",
+    "description": "Given buildings represented by left edge, right edge, and height, return the key points of their combined skyline from left to right."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Design Parking System",
+    "sampleInput": "big = 1, medium = 1, small = 0; addCar(1), addCar(2), addCar(3), addCar(1)",
+    "sampleOutput": "[true, true, false, false]",
+    "description": "Create a parking system with fixed counts of big, medium, and small spaces. Each addCar call succeeds only if an unused space of the requested type remains."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Design an Ordered Stream",
+    "sampleInput": "n = 5; insert(3, \"ccccc\"), insert(1, \"aaaaa\"), insert(2, \"bbbbb\"), insert(5, \"eeeee\"), insert(4, \"ddddd\")",
+    "sampleOutput": "[[], [\"aaaaa\"], [\"bbbbb\", \"ccccc\"], [], [\"ddddd\", \"eeeee\"]]",
+    "description": "Store values by their 1-based IDs. Each insertion returns the longest consecutive sequence of newly available values beginning at the current pointer, then advances that pointer."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Design Authentication Manager",
+    "sampleInput": "timeToLive = 5; generate(\"aaa\", 1), countUnexpiredTokens(2), generate(\"bbb\", 6), countUnexpiredTokens(6), countUnexpiredTokens(7)",
+    "sampleOutput": "[null, 1, null, 1, 1]",
+    "description": "Maintain tokens that expire timeToLive units after generation or renewal. Count only tokens whose expiration time is later than the requested current time."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Design Snake Game",
+    "sampleInput": "width = 3, height = 2, food = [[1, 2], [0, 1]]; moves = [\"R\", \"D\", \"R\", \"U\", \"L\", \"U\"]",
+    "sampleOutput": "[0, 0, 1, 1, 2, -1]",
+    "description": "Simulate a snake on a bounded grid. Each move returns the current score, or -1 once the snake hits a wall or its body."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Design Tic-Tac-Toe",
+    "sampleInput": "n = 3; moves = [[0, 0, 1], [0, 2, 2], [2, 2, 1], [1, 1, 2], [2, 0, 1], [1, 0, 2], [2, 1, 1]]",
+    "sampleOutput": "1",
+    "description": "Implement an n-by-n tic-tac-toe board. After each move, report the player number if that move completes a row, column, or diagonal; otherwise report 0."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Design Phone Directory",
+    "sampleInput": "maxNumbers = 3; get(), get(), check(0), get(), check(0), release(0), check(0)",
+    "sampleOutput": "[0, 1, true, 2, false, null, true]",
+    "description": "Manage phone numbers from 0 through maxNumbers - 1. Support allocating an available number, checking availability, and releasing a number."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Design Leaderboard",
+    "sampleInput": "addScore(1, 73), addScore(2, 56), addScore(3, 39), addScore(4, 51), addScore(5, 4), top(1), reset(1), reset(2), addScore(2, 51), top(3)",
+    "sampleOutput": "[null, null, null, null, null, 73, null, null, null, 141]",
+    "description": "Support adding points to player scores, summing the top k scores, and resetting a player's score to zero."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Complete Binary Tree Inserter",
+    "sampleInput": "initial tree = [1, 2, 3, 4, 5, 6]; insert(7); get_root()",
+    "sampleOutput": "[3, [1, 2, 3, 4, 5, 6, 7]]",
+    "description": "Maintain a complete binary tree. Insert each new value at the next level-order position and return its parent's value; also provide the current root."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Apply Discount Every n Orders",
+    "sampleInput": "n = 3, discount = 50; getBill([1], [100]), getBill([1], [100]), getBill([1], [100]), getBill([1], [100])",
+    "sampleOutput": "[100, 100, 50, 100]",
+    "description": "For each bill, multiply the listed product prices by their quantities. Apply the given percentage discount to every nth order and return the resulting bill."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Design Text Editor",
+    "sampleInput": "addText(\"leetcode\"), cursorLeft(4), deleteText(4), cursorLeft(4), cursorRight(5)",
+    "sampleOutput": "[null, \"leet\", 4, \"\", \"leet\"]",
+    "description": "Implement a text editor with a cursor supporting insertion, deletion to the left, and left or right movement. Cursor moves return up to ten characters immediately to its left."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Hard Design",
+    "problem": "Design Add and Search Words Data Structure",
+    "sampleInput": "addWord(\"bad\"), addWord(\"dad\"), addWord(\"mad\"), search(\"pad\"), search(\"bad\"), search(\".ad\"), search(\"b..\")",
+    "sampleOutput": "[null, null, null, false, true, true, true]",
+    "description": "Store words and support searching for a pattern where a dot matches exactly one arbitrary character."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Hard Design",
+    "problem": "Design Skiplist",
+    "sampleInput": "add(1), add(2), add(3), search(0), add(4), search(1), erase(0), erase(1), search(1)",
+    "sampleOutput": "[null, null, null, false, null, true, false, true, false]",
+    "description": "Implement a skip list supporting insertion, membership search, and removal. Search and removal report whether the requested value was present."
+  },
+  {
+    "structure": "Skip List",
+    "pattern": "Search / Insert / Erase",
+    "problem": "Skip List Search Operation",
+    "sampleInput": "values = [1, 3, 5, 7], search(5), search(4)",
+    "sampleOutput": "[true, false]",
+    "description": "Search an ordered skip list for each requested value and report whether it is present, using the structure's forward links to skip ranges of nodes."
+  },
+  {
+    "structure": "Skip List",
+    "pattern": "Search / Insert / Erase",
+    "problem": "Skip List Insert Operation",
+    "sampleInput": "initial values = [1, 3, 5], insert(4), search(4)",
+    "sampleOutput": "[null, true]",
+    "description": "Insert a value into its sorted position in a skip list, maintaining its layered forward links, then return whether the inserted value can be found."
+  },
+  {
+    "structure": "Skip List",
+    "pattern": "Search / Insert / Erase",
+    "problem": "Skip List Delete Operation",
+    "sampleInput": "initial values = [1, 3, 5], erase(3), search(3)",
+    "sampleOutput": "[true, false]",
+    "description": "Remove the requested value from a skip list if present, update links at every level containing it, and report whether removal succeeded."
+  },
+  {
+    "structure": "Skip List",
+    "pattern": "Search / Insert / Erase",
+    "problem": "Skip List Range Query",
+    "sampleInput": "values = [1, 3, 5, 7], range = [3, 6]",
+    "sampleOutput": "[3, 5]",
+    "description": "Return the values in a sorted skip list that lie within the inclusive range from low to high."
+  }
+]

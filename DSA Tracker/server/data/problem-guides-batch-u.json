@@ -1,0 +1,74 @@
+[
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Range Queries",
+    "problem": "Count of Smaller Numbers After Self",
+    "sampleInput": "nums = [5,2,6,1]",
+    "sampleOutput": "[2,1,1,0]",
+    "description": "For each array position, count how many later values are strictly smaller than the value at that position."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Range Queries",
+    "problem": "Booking Concert Tickets in Groups",
+    "sampleInput": "[\"BookMyShow\",\"gather\",\"scatter\"], args = [[5,10],[4,0],[5,1]]",
+    "sampleOutput": "[null,[0,0],true]",
+    "description": "Manage seats in rows: gather reserves a consecutive block in one eligible row, while scatter reserves a total number of seats across eligible rows; report each operation's result."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problem": "Concatenate Non-Zero Digits and Multiply by Sum I",
+    "sampleInput": "n = 10203",
+    "sampleOutput": "738",
+    "description": "Remove zero digits from the number while preserving order, interpret the remaining digits as an integer, and multiply it by the sum of those digits."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problem": "Confusing Number",
+    "sampleInput": "n = 6",
+    "sampleOutput": "true",
+    "description": "Rotate every digit by 180 degrees (only 0, 1, 6, 8, and 9 are valid), reverse their order, and determine whether the resulting number differs from the original."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Geometry & Sampling",
+    "problem": "Erect the Fence",
+    "sampleInput": "trees = [[0,0],[1,0],[0,1]]",
+    "sampleOutput": "[[0,0],[1,0],[0,1]]",
+    "description": "Return the coordinates of every tree on the boundary of the smallest convex fence enclosing all trees."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Combinatorics",
+    "problem": "Number of Ways to Form a Target String Given a Dictionary",
+    "sampleInput": "words = [\"acca\",\"bbbb\",\"caca\"], target = \"aba\"",
+    "sampleOutput": "6",
+    "description": "Count ways to build the target from left to right by choosing matching characters from dictionary columns with strictly increasing column indices; return the count modulo 1,000,000,007."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Combinatorics",
+    "problem": "Count Ways to Build Good Strings",
+    "sampleInput": "low = 3, high = 3, zero = 1, one = 1",
+    "sampleOutput": "8",
+    "description": "Count binary strings whose lengths are between low and high, inclusive, when each construction step appends zero zeroes or one ones; return the count modulo 1,000,000,007."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Sorting Problems",
+    "problem": "Wiggle Sort",
+    "sampleInput": "nums = [3,5,2,1,6,4]",
+    "sampleOutput": "[3,5,2,6,1,4]",
+    "description": "Reorder the values in place so adjacent entries alternate between less-than and greater-than, beginning with nums[0] < nums[1] > nums[2]."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Divide and Conquer",
+    "problem": "Sort List",
+    "sampleInput": "head = [4,2,1,3]",
+    "sampleOutput": "[1,2,3,4]",
+    "description": "Sort a singly linked list in ascending order with O(n log n) time and constant extra space."
+  }
+]

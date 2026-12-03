@@ -1,0 +1,642 @@
+[
+  {
+    "structure": "Linked List",
+    "pattern": "Traversal & Basics",
+    "problem": "Delete Node in a Linked List",
+    "sampleInput": "head = [4,5,1,9], node = 5",
+    "sampleOutput": "[4,1,9]",
+    "description": "Delete the given node from the linked list without changing any other nodes and return the updated list head."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Traversal & Basics",
+    "problem": "Remove Duplicates from Sorted List",
+    "sampleInput": "head = [1,1,2]",
+    "sampleOutput": "[1,2]",
+    "description": "Delete duplicate values from a sorted singly linked list while keeping only one copy of each distinct number."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Traversal & Basics",
+    "problem": "Delete N Nodes After M Nodes of a Linked List",
+    "sampleInput": "head = [1,2,3,4,5,6,7,8,9,10,11,12,13], m = 2, n = 3",
+    "sampleOutput": "[1,2,6,7,11,12]",
+    "description": "After every block of m nodes, remove the next n nodes and keep the remaining list in order."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Traversal & Basics",
+    "problem": "Delete the Middle Node of a Linked List",
+    "sampleInput": "head = [1,2,3,4]",
+    "sampleOutput": "[1,2,4]",
+    "description": "Remove the middle node of a singly linked list, using the second middle node when the list length is even."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Traversal & Basics",
+    "problem": "Swapping Nodes in a Linked List",
+    "sampleInput": "head = [1,2,3,4,5], k = 2",
+    "sampleOutput": "[1,4,3,2,5]",
+    "description": "Swap the kth node from the start with the kth node from the end, counting from one."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Traversal & Basics",
+    "problem": "Split Linked List in Parts",
+    "sampleInput": "head = [1,2,3], k = 5",
+    "sampleOutput": "[[1],[2],[3],[],[]]",
+    "description": "Split the list into k nearly equal parts while preserving node order and leaving empty parts at the end."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Traversal & Basics",
+    "problem": "Delete Nodes From Linked List Present in Array",
+    "sampleInput": "head = [1,2,3,4,5,6], toDelete = [1,3,5]",
+    "sampleOutput": "[2,4,6]",
+    "description": "Remove every node whose value appears in the deletion array while preserving the order of the remaining nodes."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Reordering",
+    "problem": "Odd Even Linked List",
+    "sampleInput": "head = [1,2,3,4,5,6,7,8,9]",
+    "sampleOutput": "[1,3,5,7,9,2,4,6,8]",
+    "description": "Rearrange the list so that all odd-indexed nodes come first, then all even-indexed nodes, while preserving order within each group."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Reordering",
+    "problem": "Rotate List",
+    "sampleInput": "head = [1,2,3,4,5], k = 2",
+    "sampleOutput": "[4,5,1,2,3]",
+    "description": "Rotate the linked list to the right by k positions and return its new head."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Sort & Copy",
+    "problem": "Sort List",
+    "sampleInput": "head = [4,2,1,3]",
+    "sampleOutput": "[1,2,3,4]",
+    "description": "Sort the linked list using a comparison-based strategy with O(n log n) time and O(1) extra space."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Matching",
+    "problem": "Maximum Nesting Depth of the Parentheses",
+    "sampleInput": "s = \"(1+(2*3)+((8)/4))+1\"",
+    "sampleOutput": "3",
+    "description": "Return the maximum depth of nested parentheses in the string."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Matching",
+    "problem": "Minimum Remove to Make Valid Parentheses",
+    "sampleInput": "s = \"a)b(c)d\"",
+    "sampleOutput": "\"ab(c)d\"",
+    "description": "Remove the minimum number of parentheses so the remaining string is balanced."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Matching",
+    "problem": "Check if a Parentheses String Can Be Valid",
+    "sampleInput": "s = \"())()\", locked = \"010100\"",
+    "sampleOutput": "true",
+    "description": "Determine whether the parentheses string can be made valid by flipping some locked bracket positions."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Matching",
+    "problem": "Longest Valid Parentheses",
+    "sampleInput": "s = \")()())\"",
+    "sampleOutput": "4",
+    "description": "Find the length of the longest contiguous substring that forms a valid parentheses sequence."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Expression",
+    "problem": "Clear Digits",
+    "sampleInput": "s = \"cb34\"",
+    "sampleOutput": "\"c\"",
+    "description": "Repeatedly remove a digit and the nearest preceding letter until all digits disappear."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Expression",
+    "problem": "N-ary Tree Postorder Traversal",
+    "sampleInput": "root = [1,null,3,2,4,null,5,6]",
+    "sampleOutput": "[5,6,3,2,4,1]",
+    "description": "Return the node values in postorder traversal order for an n-ary tree."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Expression",
+    "problem": "N-ary Tree Preorder Traversal",
+    "sampleInput": "root = [1,null,3,2,4,null,5,6]",
+    "sampleOutput": "[1,3,5,6,2,4]",
+    "description": "Return the node values in preorder traversal order for an n-ary tree."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Expression",
+    "problem": "Remove All Adjacent Duplicates In String",
+    "sampleInput": "s = \"abbaca\"",
+    "sampleOutput": "\"ca\"",
+    "description": "Repeatedly delete adjacent duplicate characters until no such pair remains."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Expression",
+    "problem": "Reverse Prefix of Word",
+    "sampleInput": "word = \"abcdefd\", ch = \"d\"",
+    "sampleOutput": "\"dcbaefd\"",
+    "description": "Reverse the prefix of the word up to and including the first occurrence of the given character."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Expression",
+    "problem": "Simplify Path",
+    "sampleInput": "path = \"/a/./b/../../c/\"",
+    "sampleOutput": "\"/c\"",
+    "description": "Canonicalize a Unix-style path by resolving . and .. references and removing redundant separators."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "FIFO / BFS",
+    "problem": "Perfect Squares",
+    "sampleInput": "n = 12",
+    "sampleOutput": "3",
+    "description": "Find the minimum number of perfect-square values whose sum equals the target integer."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Level Order",
+    "problem": "Zigzag Level Order Traversal",
+    "sampleInput": "root = [3,9,20,null,null,15,7]",
+    "sampleOutput": "[[3],[20,9],[15,7]]",
+    "description": "Traverse the tree level by level, alternating direction between consecutive levels."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Level Order",
+    "problem": "Binary Tree Right Side View",
+    "sampleInput": "root = [1,2,3,null,5,null,4]",
+    "sampleOutput": "[1,3,4]",
+    "description": "Return the values visible from the right side of a binary tree, one per depth."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Level Order",
+    "problem": "Binary Tree Zigzag Level Order Traversal",
+    "sampleInput": "root = [3,9,20,null,null,15,7]",
+    "sampleOutput": "[[3],[20,9],[15,7]]",
+    "description": "Visit the binary tree in zigzag order, switching left-to-right and right-to-left per level."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Monotonic Deque",
+    "problem": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
+    "sampleInput": "nums = [8,2,4,7], limit = 4",
+    "sampleOutput": "2",
+    "description": "Find the longest subarray whose maximum and minimum differ by at most the given limit."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Monotonic Deque",
+    "problem": "Continuous Subarrays",
+    "sampleInput": "nums = [1,2,3]",
+    "sampleOutput": "6",
+    "description": "Count all contiguous subarrays whose maximum and minimum difference is at most 2."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Monotonic Deque",
+    "problem": "Count Prime-Gap Balanced Subarrays",
+    "sampleInput": "nums = [2,3,5,1,4]",
+    "sampleOutput": "2",
+    "description": "Count the subarrays where the absolute difference between the largest prime and the smallest prime is within the allowed gap constraints."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Monotonic Deque",
+    "problem": "Count Subarrays With Cost Less Than or Equal to K",
+    "sampleInput": "nums = [1,2,3], k = 3",
+    "sampleOutput": "3",
+    "description": "Count subarrays whose sum of absolute differences from a chosen target is at most k."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Monotonic Deque",
+    "problem": "Shortest Subarray with Sum at Least K",
+    "sampleInput": "nums = [2,-1,2], k = 3",
+    "sampleOutput": "3",
+    "description": "Find the shortest subarray whose sum is at least k or report -1 if it does not exist."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Multi-source BFS",
+    "problem": "Walls and Gates",
+    "sampleInput": "rooms = [[2147483647,-1,0,2147483647],[2147483647,2147483647,2147483647,-1],[2147483647,-1,2147483647,-1],[0,-1,2147483647,2147483647]]",
+    "sampleOutput": "[[3,-1,0,1],[2,2,1,-1],[1,-1,2,-1],[0,-1,3,4]]",
+    "description": "Fill each empty room with the shortest distance to the nearest gate using multi-source breadth-first search."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Multi-source BFS",
+    "problem": "01 Matrix",
+    "sampleInput": "mat = [[0,0,0],[0,1,0],[0,0,0]]",
+    "sampleOutput": "[[0,0,0],[0,1,0],[0,0,0]]",
+    "description": "Return the distance from each cell to the nearest zero in a matrix of zeros and ones."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Multi-source BFS",
+    "problem": "As Far from Land as Possible",
+    "sampleInput": "grid = [[1,0,1],[0,0,0],[1,0,1]]",
+    "sampleOutput": "2",
+    "description": "Find the maximum distance from any water cell to the nearest land cell."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "0-1 BFS / Scheduling",
+    "problem": "Design Hit Counter",
+    "sampleInput": "operations = [\"HitCounter\",\"hit\",\"hit\",\"hit\",\"getHits\",\"hit\",\"getHits\"]",
+    "sampleOutput": "[null,1,2,3,3,4,4]",
+    "description": "Maintain a counter of hits from the past 300 seconds and report recent-hit counts."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "BFS Classics",
+    "problem": "Minimum Jumps to Reach Home",
+    "sampleInput": "forbidden = [14,4,18,1,15], a = 3, b = 2, x = 5",
+    "sampleOutput": "3",
+    "description": "Find the minimum number of jumps to reach position x while respecting forbidden positions and the forward-backward jump rules."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "BFS Classics",
+    "problem": "Bus Routes",
+    "sampleInput": "routes = [[1,2,7],[3,6,7]], source = 1, target = 6",
+    "sampleOutput": "2",
+    "description": "Find the fewest bus rides needed to get from source to target, given routes that each contain a sequence of stops."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "DFS Traversals",
+    "problem": "Binary Tree Postorder Traversal",
+    "sampleInput": "root = [1,null,2,3]",
+    "sampleOutput": "[3,2,1]",
+    "description": "Return the postorder traversal of a binary tree, processing the left subtree, right subtree, and node in order."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "DFS Traversals",
+    "problem": "Same Tree",
+    "sampleInput": "p = [1,2,3], q = [1,2,3]",
+    "sampleOutput": "true",
+    "description": "Check whether two binary trees have the same structure and values at every node."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "DFS Traversals",
+    "problem": "Binary Tree Inorder Traversal",
+    "sampleInput": "root = [1,null,2,3]",
+    "sampleOutput": "[1,3,2]",
+    "description": "Return the inorder traversal of a binary tree by visiting the left subtree, node, and right subtree."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "DFS Traversals",
+    "problem": "Construct Quad Tree",
+    "sampleInput": "grid = [[0,1],[1,0],[1,1],[1,1]]",
+    "sampleOutput": "[[0,1],[1,0],[1,1],[1,1]]",
+    "description": "Construct a quadtree representing a region with uniform or mixed values."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "DFS Traversals",
+    "problem": "Count Pairs of Connectable Servers in a Weighted Tree Network",
+    "sampleInput": "n = 3, edges = [[0,1,1],[0,2,1]], signal = 1",
+    "sampleOutput": "1",
+    "description": "Count connected server pairs in a weighted tree that can communicate using a path whose total weight is divisible by the signal value."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "DFS Traversals",
+    "problem": "Count the Number of Good Nodes",
+    "sampleInput": "root = [3,1,4,3,null,1,5]",
+    "sampleOutput": "4",
+    "description": "Count nodes for which the value is at least the maximum value seen on the path from the root."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "BFS",
+    "problem": "Minimum Depth of Binary Tree",
+    "sampleInput": "root = [3,9,20,null,null,15,7]",
+    "sampleOutput": "2",
+    "description": "Return the minimum number of nodes from the root to any leaf in the tree."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "BFS",
+    "problem": "Find All The Lonely Nodes",
+    "sampleInput": "root = [1,2,3,null,4]",
+    "sampleOutput": "[4,3]",
+    "description": "Return the values of leaves whose parent has a sibling node and is therefore not lonely."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "BFS",
+    "problem": "Level Order Traversal II",
+    "sampleInput": "root = [3,9,20,null,null,15,7]",
+    "sampleOutput": "[[15,7],[9,20],[3]]",
+    "description": "Traverse the tree level by level from bottom to top and collect each depth as a list."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problem": "Balanced Binary Tree",
+    "sampleInput": "root = [3,9,20,null,null,15,7]",
+    "sampleOutput": "true",
+    "description": "Check whether the height difference between left and right subtrees is at most one for every node."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problem": "Subtree of Another Tree",
+    "sampleInput": "root = [3,4,5,1,2], subRoot = [4,1,2]",
+    "sampleOutput": "true",
+    "description": "Determine whether the smaller tree appears as a subtree within the larger tree."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Path Problems",
+    "problem": "Binary Tree Maximum Path Sum",
+    "sampleInput": "root = [1,2,3]",
+    "sampleOutput": "6",
+    "description": "Compute the maximum possible path sum in the tree, where a path can pass through any nodes."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Diameter / LCA",
+    "problem": "Lowest Common Ancestor of a Binary Tree",
+    "sampleInput": "root = [3,5,1,6,2,0,8,null,null,7,4], p = 5, q = 1",
+    "sampleOutput": "3",
+    "description": "Find the lowest common ancestor of two nodes in a binary tree."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Construction",
+    "problem": "Flatten Binary Tree to Linked List",
+    "sampleInput": "root = [1,2,5,3,4,null,6]",
+    "sampleOutput": "[1,null,2,null,3,null,4,null,5,null,6]",
+    "description": "Rearrange the tree into a flattened linked list by using the left subtree as the next pointer."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Views & Pointers",
+    "problem": "Populating Next Right Pointers in Each Node",
+    "sampleInput": "root = [1,2,3,4,5,6,7]",
+    "sampleOutput": "[1,#,2,3,#,4,5,6,7,#]",
+    "description": "Connect each node to its next right neighbor at the same depth."
+  },
+  {
+    "structure": "BST",
+    "pattern": "Search / Insert / Delete",
+    "problem": "Insert into a BST",
+    "sampleInput": "root = [4,2,7,1,3], val = 5",
+    "sampleOutput": "[4,2,7,1,3,5]",
+    "description": "Insert a value into a binary search tree while preserving all BST ordering constraints."
+  },
+  {
+    "structure": "BST",
+    "pattern": "Search / Insert / Delete",
+    "problem": "Delete Node in a BST",
+    "sampleInput": "root = [5,3,6,2,4,null,7], key = 3",
+    "sampleOutput": "[5,4,6,2,null,null,7]",
+    "description": "Delete a node from a BST while keeping the remaining values in sorted order."
+  },
+  {
+    "structure": "BST",
+    "pattern": "Search / Insert / Delete",
+    "problem": "Search in a Binary Search Tree",
+    "sampleInput": "root = [4,2,7,1,3], val = 2",
+    "sampleOutput": "[2,1,3]",
+    "description": "Search for a value in a binary search tree and return the matching subtree."
+  },
+  {
+    "structure": "BST",
+    "pattern": "Validation & Inorder",
+    "problem": "Two Sum IV - BST",
+    "sampleInput": "root = [5,3,6,2,4,null,7], k = 9",
+    "sampleOutput": "true",
+    "description": "Check whether two nodes in the BST have values that sum to the target."
+  },
+  {
+    "structure": "BST",
+    "pattern": "Kth / Range",
+    "problem": "Trim a BST",
+    "sampleInput": "root = [1,0,2], low = 1, high = 2",
+    "sampleOutput": "[1,null,2]",
+    "description": "Remove any node whose value is outside the inclusive range while keeping the BST valid."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Iterators & Queries",
+    "problem": "Find Mode in Binary Search Tree",
+    "sampleInput": "root = [1,null,2,2]",
+    "sampleOutput": "[2]",
+    "description": "Return all values that occur with the greatest frequency in a BST."
+  },
+  {
+    "structure": "BST",
+    "pattern": "LCA / Successor",
+    "problem": "Inorder Successor in BST",
+    "sampleInput": "root = [2,1,3], p = 1",
+    "sampleOutput": "2",
+    "description": "Return the next larger node in inorder traversal order for the given node in a BST."
+  },
+  {
+    "structure": "BST",
+    "pattern": "Balanced / Augmented",
+    "problem": "Balance a BST",
+    "sampleInput": "root = [1,null,2,null,3,null,4,null,null]",
+    "sampleOutput": "[2,1,3,4]",
+    "description": "Rebuild the BST so it becomes height-balanced while preserving every value."
+  },
+  {
+    "structure": "BST",
+    "pattern": "Balanced / Augmented",
+    "problem": "Convert Sorted List to BST",
+    "sampleInput": "head = [-10,-3,0,5,9]",
+    "sampleOutput": "[0,-3,9,-10,null,5]",
+    "description": "Construct a height-balanced BST from a sorted singly linked list."
+  },
+  {
+    "structure": "BST",
+    "pattern": "BST Iterators & Queries",
+    "problem": "Binary Search Tree Iterator",
+    "sampleInput": "root = [7,3,15,null,null,9,20]",
+    "sampleOutput": "[3,7,9,15,20]",
+    "description": "Design an iterator that yields the values in a BST in sorted order without flattening the tree."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Kth Largest Element in a Stream",
+    "sampleInput": "nums = [4,5,8,2], k = 3",
+    "sampleOutput": "[4,5,5,5]",
+    "description": "As values are added, return the kth largest element seen so far after each insertion."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "The K Weakest Rows in a Matrix",
+    "sampleInput": "mat = [[1,1,0,0,0],[1,1,1,1,0],[1,0,0,0,0],[1,1,0,0,0],[1,1,1,1,1]], k = 3",
+    "sampleOutput": "[0,2,3]",
+    "description": "Return the indices of the k rows with the fewest soldiers, breaking ties by smaller row index."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Delete Greatest Value in Each Row",
+    "sampleInput": "grid = [[1,2,4],[3,3,1]]",
+    "sampleOutput": "8",
+    "description": "Remove the largest value from each row and sum the remaining row maxima."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Final Array State After K Multiplication Operations I",
+    "sampleInput": "nums = [2,3,3,1,2], k = 3",
+    "sampleOutput": "[1,1,2,2,3]",
+    "description": "Repeatedly multiply the smallest element by 2 until k operations are performed."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Find Subsequence of Length K With the Largest Sum",
+    "sampleInput": "nums = [2,1,3,4], k = 3",
+    "sampleOutput": "[2,3,4]",
+    "description": "Choose a subsequence of length k whose sum is as large as possible while preserving original order."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Find X-Sum of All K-Long Subarrays I",
+    "sampleInput": "nums = [1,2,3,4,5], k = 2, x = 3",
+    "sampleOutput": "28",
+    "description": "For each window of length k, compute the sum of the largest x values and return the total across all windows."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "High Five",
+    "sampleInput": "items = [[1,95],[1,91],[1,93],[1,60],[2,75],[2,70],[2,55]], k = 5",
+    "sampleOutput": "[[1,92],[2,70]]",
+    "description": "For each student, keep the top five scores and return the average score for each student."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Largest Number After Digit Swaps by Parity",
+    "sampleInput": "num = 1234",
+    "sampleOutput": "3412",
+    "description": "Swap digits of even and odd parity to build the largest possible number while preserving the original digit multiset."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Make Array Zero by Subtracting Equal Amounts",
+    "sampleInput": "nums = [1,5,0,3,5]",
+    "sampleOutput": "3",
+    "description": "Repeat the operation of subtracting the minimum positive element from every positive value until the array becomes all zeros."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Minimum Amount of Time to Fill Cups",
+    "sampleInput": "amount = [1,3,4]",
+    "sampleOutput": "7",
+    "description": "Find the minimum time needed to fill all cups when one fill operation works on only one cup at a time."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Minimum Number Game",
+    "sampleInput": "nums = [5,4,2,3]",
+    "sampleOutput": "[3,2,5,4]",
+    "description": "Repeatedly take the two smallest numbers, append their sum to the answer, and then pair them in a game-like transformation."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Rearrange Array by Removing Distinct Values",
+    "sampleInput": "nums = [2,3,1,6,5]",
+    "sampleOutput": "[1,2,3,5,6]",
+    "description": "Rearrange the array by repeatedly choosing the smallest remaining value after removing the distinct set of values at each step."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Find K Pairs with Smallest Sums",
+    "sampleInput": "nums1 = [1,7,11], nums2 = [2,4,6], k = 3",
+    "sampleOutput": "[[1,2],[1,4],[1,6]]",
+    "description": "Return the k pairs with the smallest sums formed by taking one number from each array."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Maximum Subsequence Score",
+    "sampleInput": "nums1 = [1,3,3,4], nums2 = [2,1,3,4], k = 2",
+    "sampleOutput": "19",
+    "description": "Pick k indices to maximize the sum of selected values from nums1 multiplied by the minimum selected value from nums2."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Average Height of Buildings in Each Segment",
+    "sampleInput": "heights = [5,3,4,1,6], k = 2",
+    "sampleOutput": "[4,3,5]",
+    "description": "Average the height of buildings in each contiguous segment after removing the outliers, then return the resulting per-segment averages."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Avoid Flood in The City",
+    "sampleInput": "rains = [1,2,3,4]",
+    "sampleOutput": "[0,0,0,0]",
+    "description": "Use dry days strategically to avoid flooding by scheduling draining events between rain days."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Campus Bikes",
+    "sampleInput": "workers = [[0,0],[2,1]], bikes = [[1,2],[3,3]]",
+    "sampleOutput": "[1,0]",
+    "description": "Assign each worker to a bike to minimize total travel distance while respecting a one-to-one pairing."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Choose K Elements With Maximum Sum",
+    "sampleInput": "nums = [1,2,3,4,5], k = 3",
+    "sampleOutput": "12",
+    "description": "Choose k values from the array whose sum is as large as possible while keeping the original selection process simple."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Construct String With Repeat Limit",
+    "sampleInput": "s = \"cczazcc\"",
+    "sampleOutput": "\"zzccac\"",
+    "description": "Build the lexicographically largest string using all characters while limiting how many times the same character can repeat consecutively."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Frequency & Greedy",
+    "problem": "Seat Reservation Manager",
+    "sampleInput": "operations = [\"SeatManager\",\"reserve\",\"reserve\",\"unreserve\",\"reserve\"], values = [[5],[2],[3],[2],[5]]",
+    "sampleOutput": "[2,3,5]",
+    "description": "Manage seat reservations by always allocating the smallest available seat and allowing unreservation when needed."
+  }
+]

@@ -1,0 +1,435 @@
+[
+  {
+    "structure": "Array",
+    "pattern": "Traversal & Basics",
+    "problem": "Rotate Array",
+    "sampleInput": "nums = [1, 2, 3, 4, 5, 6, 7], k = 3",
+    "sampleOutput": "[5, 6, 7, 1, 2, 3, 4]",
+    "description": "Rotate the array to the right by k positions.",
+    "notes": ["Values shifted past the end wrap around to the beginning."]
+  },
+  {
+    "structure": "Array",
+    "pattern": "Traversal & Basics",
+    "problem": "Find Numbers with Even Number of Digits",
+    "sampleInput": "nums = [12, 345, 2, 6, 7896]",
+    "sampleOutput": "2",
+    "description": "Count how many values in the array contain an even number of decimal digits."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Traversal & Basics",
+    "problem": "Check If N and Its Double Exist",
+    "sampleInput": "arr = [10, 2, 5, 3]",
+    "sampleOutput": "true",
+    "description": "Determine whether the array contains two distinct positions where one value is twice the other."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Traversal & Basics",
+    "problem": "Can Make Arithmetic Progression From Sequence",
+    "sampleInput": "arr = [3, 5, 1]",
+    "sampleOutput": "true",
+    "description": "Determine whether the values can be rearranged to form an arithmetic progression."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Traversal & Basics",
+    "problem": "Find the Original Array of Prefix Xor",
+    "sampleInput": "pref = [5, 2, 0, 3, 1]",
+    "sampleOutput": "[5, 7, 2, 3, 2]",
+    "description": "Recover the original array from its prefix-XOR values."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Traversal & Basics",
+    "problem": "Find the Highest Altitude",
+    "sampleInput": "gain = [-5, 1, 5, 0, -7]",
+    "sampleOutput": "1",
+    "description": "Starting at altitude zero, return the highest altitude reached after applying each change."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Traversal & Basics",
+    "problem": "Maximum Number of Integers to Choose From a Range I",
+    "sampleInput": "banned = [1, 6, 5], n = 5, maxSum = 6",
+    "sampleOutput": "2",
+    "description": "Choose the greatest number of distinct positive integers at most n, avoiding banned values and keeping their sum within maxSum."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Traversal & Basics",
+    "problem": "Find the Distinct Difference Array",
+    "sampleInput": "nums = [1, 2, 3, 4, 5]",
+    "sampleOutput": "[-3, -1, 1, 3, 5]",
+    "description": "For each index, subtract the number of distinct values to its right from the number of distinct values to its left."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "Apply Operations to an Array",
+    "sampleInput": "nums = [1, 2, 2, 1, 1, 0]",
+    "sampleOutput": "[1, 4, 2, 0, 0, 0]",
+    "description": "Combine equal adjacent nonzero values using the problem's left-to-right operation, then move all zeros to the end."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "Distribute Elements Into Two Arrays I",
+    "sampleInput": "nums = [2, 1, 3]",
+    "sampleOutput": "[2, 3, 1]",
+    "description": "Place the first value in the first result array and the second in the second, then append each later value to the array whose last value is greater; concatenate both arrays."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "Duplicate Zeros",
+    "sampleInput": "arr = [1, 0, 2, 3, 0, 4, 5, 0]",
+    "sampleOutput": "[1, 0, 0, 2, 3, 0, 0, 4]",
+    "description": "Duplicate each zero in place, shifting the remaining values left as needed so the array keeps its original length."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "Find All K-Distant Indices in an Array",
+    "sampleInput": "nums = [3, 4, 9, 1, 3, 9, 5], key = 9, k = 1",
+    "sampleOutput": "[1, 2, 3, 4, 5, 6]",
+    "description": "Return the sorted indices whose distance from at least one index containing key is at most k."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "Find Indices With Index and Value Difference I",
+    "sampleInput": "nums = [5, 1, 4, 1], indexDifference = 2, valueDifference = 4",
+    "sampleOutput": "[0, 3]",
+    "description": "Return a pair of indices whose distance is at least indexDifference and whose values differ by at least valueDifference; return [-1, -1] if none exists."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "Find the Array Concatenation Value",
+    "sampleInput": "nums = [7, 52, 2, 4]",
+    "sampleOutput": "596",
+    "description": "Repeatedly concatenate the first and last remaining values as decimal strings, add the resulting numbers, and add the middle value once if one remains."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "Sort Array By Parity II",
+    "sampleInput": "nums = [4, 2, 5, 7]",
+    "sampleOutput": "[4, 5, 2, 7]",
+    "description": "Rearrange the array so values at even indices are even and values at odd indices are odd."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "Minimum Length of String After Operations",
+    "sampleInput": "s = \"abaacbcbb\"",
+    "sampleOutput": "5",
+    "description": "For each character that appears at least three times, remove two matching occurrences from opposite sides of a retained occurrence; return the minimum possible final length."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "Trapping Rain Water",
+    "sampleInput": "height = [0, 1, 0, 2, 1, 0, 1, 3, 2, 1, 2, 1]",
+    "sampleOutput": "6",
+    "description": "Given bar heights, calculate the total water that can be trapped after raining."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Traversal & Basics",
+    "problem": "Array With Elements Not Equal to Average of Neighbors",
+    "sampleInput": "nums = [1, 2, 3, 4, 5]",
+    "sampleOutput": "[1, 3, 2, 5, 4]",
+    "description": "Rearrange the values so no interior value equals the average of its two adjacent values."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "4Sum",
+    "sampleInput": "nums = [1, 0, -1, 0, -2, 2], target = 0",
+    "sampleOutput": "[[-2, -1, 1, 2], [-2, 0, 0, 2], [-1, 0, 0, 1]]",
+    "description": "Return all unique quadruplets of distinct array positions whose values sum to target."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "3Sum Closest",
+    "sampleInput": "nums = [-1, 2, 1, -4], target = 1",
+    "sampleOutput": "2",
+    "description": "Find the sum of three values whose distance from target is smallest."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "Remove Duplicates from Sorted Array II",
+    "sampleInput": "nums = [1, 1, 1, 2, 2, 3]",
+    "sampleOutput": "length = 5, nums prefix = [1, 1, 2, 2, 3]",
+    "description": "Modify the sorted array in place so each distinct value appears at most twice, and return the new valid-prefix length."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "Boats to Save People",
+    "sampleInput": "people = [3, 2, 2, 1], limit = 3",
+    "sampleOutput": "3",
+    "description": "Find the fewest boats needed when each boat carries at most two people and cannot exceed the weight limit."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Two Pointers",
+    "problem": "Valid Triangle Number",
+    "sampleInput": "nums = [2, 2, 3, 4]",
+    "sampleOutput": "3",
+    "description": "Count index triplets that can form a triangle with positive side lengths."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problem": "Alternating Groups I",
+    "sampleInput": "colors = [0, 1, 0, 1, 0], k = 3",
+    "sampleOutput": "3",
+    "description": "Count circular contiguous groups of length k in which every neighboring pair has different colors."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problem": "Defuse the Bomb",
+    "sampleInput": "code = [5, 7, 1, 4], k = 3",
+    "sampleOutput": "[12, 10, 16, 13]",
+    "description": "Replace each value with the sum of the next k circular values; negative k selects preceding values and zero produces zeros."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problem": "Diet Plan Performance",
+    "sampleInput": "calories = [1, 2, 3, 4, 5], k = 1, lower = 3, upper = 3",
+    "sampleOutput": "0",
+    "description": "Score each length-k window by adding one when its sum exceeds upper, subtracting one when below lower, and adding zero otherwise."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problem": "Max Consecutive Ones III",
+    "sampleInput": "nums = [1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 0], k = 2",
+    "sampleOutput": "6",
+    "description": "Return the longest subarray of ones obtainable by flipping at most k zeros."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problem": "Fruit Into Baskets",
+    "sampleInput": "fruits = [1, 2, 1]",
+    "sampleOutput": "3",
+    "description": "Find the longest contiguous section containing at most two distinct fruit types."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problem": "Number of Sub-arrays of Size K and Average",
+    "sampleInput": "arr = [2, 2, 2, 2, 5, 5, 5, 8], k = 3, threshold = 4",
+    "sampleOutput": "3",
+    "description": "Count length-k subarrays whose average is at least threshold."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problem": "Maximum Number of Vowels in a Substring of Given Length",
+    "sampleInput": "s = \"abciiidef\", k = 3",
+    "sampleOutput": "3",
+    "description": "Return the largest number of vowels in any substring of length k."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problem": "Longest Subarray of 1's After Deleting One Element",
+    "sampleInput": "nums = [1, 1, 0, 1]",
+    "sampleOutput": "3",
+    "description": "Delete exactly one element and return the longest remaining contiguous run of ones."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problem": "Minimum Operations to Reduce X to Zero",
+    "sampleInput": "nums = [1, 1, 4, 2, 3], x = 5",
+    "sampleOutput": "2",
+    "description": "Remove values from either end until their sum is x; return the minimum number removed, or -1 if impossible."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problem": "Maximum Sum of Distinct Subarrays With Length K",
+    "sampleInput": "nums = [1, 5, 4, 2, 9, 9, 9], k = 3",
+    "sampleOutput": "15",
+    "description": "Find the largest sum among length-k subarrays whose values are all distinct; return zero if no such subarray exists."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sliding Window",
+    "problem": "Count Subarrays Where Max Element Appears at Least K Times",
+    "sampleInput": "nums = [1, 3, 2, 3, 3], k = 2",
+    "sampleOutput": "6",
+    "description": "Count subarrays in which the maximum value of the whole array appears at least k times."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Prefix Sum",
+    "problem": "Subarray Sum Equals K",
+    "sampleInput": "nums = [1, 1, 1], k = 2",
+    "sampleOutput": "2",
+    "description": "Count contiguous subarrays whose elements sum to k."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Prefix Sum",
+    "problem": "Contiguous Array",
+    "sampleInput": "nums = [0, 1, 0]",
+    "sampleOutput": "2",
+    "description": "Find the maximum length of a contiguous subarray containing an equal number of zeroes and ones."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Prefix Sum",
+    "problem": "Maximum Points You Can Obtain from Cards",
+    "sampleInput": "cardPoints = [1, 2, 3, 4, 5, 6, 1], k = 3",
+    "sampleOutput": "12",
+    "description": "Take exactly k cards from either end and maximize the sum of their points."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Prefix Sum",
+    "problem": "Subarray Sums Divisible by K",
+    "sampleInput": "nums = [4, 5, 0, -2, -3, 1], k = 5",
+    "sampleOutput": "7",
+    "description": "Count contiguous subarrays whose sum is divisible by k."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Binary Search",
+    "problem": "Search in Rotated Sorted Array",
+    "sampleInput": "nums = [4, 5, 6, 7, 0, 1, 2], target = 0",
+    "sampleOutput": "4",
+    "description": "Search for target in a sorted array rotated at an unknown pivot and return its index, or -1 if absent."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Binary Search",
+    "problem": "Find Minimum in Rotated Sorted Array",
+    "sampleInput": "nums = [3, 4, 5, 1, 2]",
+    "sampleOutput": "1",
+    "description": "Return the minimum value in a rotated ascending array with distinct values."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Binary Search",
+    "problem": "Find First and Last Position",
+    "sampleInput": "nums = [5, 7, 7, 8, 8, 10], target = 8",
+    "sampleOutput": "[3, 4]",
+    "description": "Return the first and last indices of target in a sorted array, or [-1, -1] when it is absent."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Binary Search",
+    "problem": "Find K Closest Elements",
+    "sampleInput": "arr = [1, 2, 3, 4, 5], k = 4, x = 3",
+    "sampleOutput": "[1, 2, 3, 4]",
+    "description": "Return the k values closest to x in ascending order, preferring smaller values when distances tie."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Binary Search",
+    "problem": "Kth Missing Positive Number",
+    "sampleInput": "arr = [2, 3, 4, 7, 11], k = 5",
+    "sampleOutput": "9",
+    "description": "Find the kth positive integer missing from the strictly increasing array."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sorting",
+    "problem": "Sort Colors",
+    "sampleInput": "nums = [2, 0, 2, 1, 1, 0]",
+    "sampleOutput": "[0, 0, 1, 1, 2, 2]",
+    "description": "Sort an array containing only 0, 1, and 2 in place without using a library sort."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Sorting",
+    "problem": "Largest Number",
+    "sampleInput": "nums = [3, 30, 34, 5, 9]",
+    "sampleOutput": "\"9534330\"",
+    "description": "Arrange non-negative integers so their concatenation forms the largest possible number."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Kadane",
+    "problem": "Maximum Product Subarray",
+    "sampleInput": "nums = [2, 3, -2, 4]",
+    "sampleOutput": "6",
+    "description": "Find the contiguous subarray with the largest product and return that product."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Kadane",
+    "problem": "Maximum Sum Circular Subarray",
+    "sampleInput": "nums = [1, -2, 3, -2]",
+    "sampleOutput": "3",
+    "description": "Find the maximum sum of a non-empty subarray, allowing the chosen segment to wrap around the end."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Cyclic Sort",
+    "problem": "Missing Number",
+    "sampleInput": "nums = [3, 0, 1]",
+    "sampleOutput": "2",
+    "description": "Given n distinct values from the range 0 through n, return the one value missing from the array."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Cyclic Sort",
+    "problem": "Find All Numbers Disappeared in an Array",
+    "sampleInput": "nums = [4, 3, 2, 7, 8, 2, 3, 1]",
+    "sampleOutput": "[5, 6]",
+    "description": "Return all values in the range 1 through n that do not appear in the length-n array."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Cyclic Sort",
+    "problem": "First Missing Positive",
+    "sampleInput": "nums = [3, 4, -1, 1]",
+    "sampleOutput": "2",
+    "description": "Return the smallest positive integer absent from an unsorted integer array."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Greedy",
+    "problem": "Jump Game",
+    "sampleInput": "nums = [2, 3, 1, 1, 4]",
+    "sampleOutput": "true",
+    "description": "Determine whether repeated jumps, each no longer than the value at the current index, can reach the final index."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Greedy",
+    "problem": "Jump Game II",
+    "sampleInput": "nums = [2, 3, 1, 1, 4]",
+    "sampleOutput": "2",
+    "description": "Return the minimum number of jumps needed to reach the final index; the input guarantees it is reachable."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Array Basics",
+    "problem": "Remove Element",
+    "sampleInput": "nums = [3, 2, 2, 3], val = 3",
+    "sampleOutput": "length = 2, nums prefix = [2, 2]",
+    "description": "Remove every occurrence of val in place and return the length of the remaining valid prefix."
+  },
+  {
+    "structure": "Array",
+    "pattern": "Array Basics",
+    "problem": "Plus One",
+    "sampleInput": "digits = [1, 2, 9]",
+    "sampleOutput": "[1, 3, 0]",
+    "description": "The array stores a non-negative integer from most significant to least significant digit; add one and return the resulting digits."
+  }
+]

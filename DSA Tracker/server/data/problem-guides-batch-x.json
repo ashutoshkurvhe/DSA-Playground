@@ -1,0 +1,26 @@
+[
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Interval / Stock DP",
+    "problem": "Palindrome Partitioning II",
+    "sampleInput": "s = \"aab\"",
+    "sampleOutput": "1",
+    "description": "Split the string into palindromic substrings using the fewest possible cuts, and return that minimum number of cuts."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Knapsack Variants",
+    "problem": "Minimum Incompatibility",
+    "sampleInput": "nums = [1,2,1,4], k = 2",
+    "sampleOutput": "4",
+    "description": "Partition the array into k equal-sized groups with no repeated value within a group. The incompatibility of a group is its maximum minus minimum; return the smallest total incompatibility, or -1 if no valid partition exists."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Grid DP More",
+    "problem": "Longest Increasing Path in a Matrix",
+    "sampleInput": "matrix = [[9,9,4],[6,6,8],[2,1,1]]",
+    "sampleOutput": "4",
+    "description": "Find the length of the longest path through the matrix by moving between horizontally or vertically adjacent cells, with each successive value strictly larger."
+  }
+]

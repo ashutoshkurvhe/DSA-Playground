@@ -1,0 +1,26 @@
+[
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "2D / Grid DP",
+    "problem": "Cherry Pickup",
+    "sampleInput": "grid = [[0,1,-1],[1,0,-1],[1,1,1]]",
+    "sampleOutput": "5",
+    "description": "Find the maximum cherries collected on a valid top-left-to-bottom-right trip and its return along valid grid moves; blocked cells cannot be entered."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Grid DP More",
+    "problem": "Cherry Pickup",
+    "sampleInput": "grid = [[0,1,-1],[1,0,-1],[1,1,1]]",
+    "sampleOutput": "5",
+    "description": "Find the maximum cherries collected on a valid top-left-to-bottom-right trip and its return along valid grid moves; blocked cells cannot be entered."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Hard DP",
+    "problem": "Minimum Cost to Cut a Stick",
+    "sampleInput": "n = 7, cuts = [1, 3, 4, 5]",
+    "sampleOutput": "16",
+    "description": "Make every listed cut, paying the current segment length per cut, at minimum total cost."
+  }
+]

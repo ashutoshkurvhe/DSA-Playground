@@ -1,0 +1,482 @@
+[
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Fibonacci Style",
+    "problem": "N-th Tribonacci Number",
+    "sampleInput": "n = 4",
+    "sampleOutput": "4",
+    "description": "Return the n-th value in a sequence where each term after the first three sums the previous three."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Fibonacci Style",
+    "problem": "House Robber II",
+    "sampleInput": "nums = [2,3,2]",
+    "sampleOutput": "3",
+    "description": "Choose nonadjacent houses for the largest total; the first and last houses also count as adjacent."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Fibonacci Style",
+    "problem": "Paint House",
+    "sampleInput": "costs = [[17,2,17],[16,16,5],[14,3,19]]",
+    "sampleOutput": "10",
+    "description": "Paint each house one of three colors at the lowest total cost, with neighboring houses assigned different colors."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Fibonacci Style",
+    "problem": "Paint Fence",
+    "sampleInput": "n = 3, k = 2",
+    "sampleOutput": "6",
+    "description": "Count fence colorings in which no three consecutive posts share one color."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Fibonacci Style",
+    "problem": "Domino and Tromino Tiling",
+    "sampleInput": "n = 3",
+    "sampleOutput": "5",
+    "description": "Count ways to cover a 2-by-n board using dominoes and L-shaped trominoes."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Climbing Stairs",
+    "sampleInput": "n = 5",
+    "sampleOutput": "8",
+    "description": "Count distinct ways to reach the top when each move advances one or two steps."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Fibonacci Style",
+    "problem": "Min Cost Climbing Stairs",
+    "sampleInput": "cost = [10,15,20]",
+    "sampleOutput": "15",
+    "description": "Reach the top by paying the listed cost when stepping on each stair, moving one or two stairs at a time."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Coin Change",
+    "sampleInput": "coins = [1,2,5], amount = 11",
+    "sampleOutput": "3",
+    "description": "Find the fewest coins needed to form the amount, or report that it cannot be formed."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Decode Ways",
+    "sampleInput": "s = \"226\"",
+    "sampleOutput": "3",
+    "description": "Count interpretations of a digit string when 1 through 26 map to letters."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Longest Increasing Subsequence",
+    "sampleInput": "nums = [10,9,2,5,3,7,101,18]",
+    "sampleOutput": "4",
+    "description": "Return the length of the longest strictly increasing subsequence."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "1D DP",
+    "problem": "Word Break",
+    "sampleInput": "s = \"leetcode\", wordDict = [\"leet\",\"code\"]",
+    "sampleOutput": "true",
+    "description": "Determine whether dictionary words can be concatenated to form the entire string."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Knapsack Variants",
+    "problem": "Minimum Cost For Tickets",
+    "sampleInput": "days = [1,4,6,7,8,20], costs = [2,7,15]",
+    "sampleOutput": "11",
+    "description": "Cover all travel days with one-day, seven-day, or thirty-day passes at minimum expense."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Classic Extras",
+    "problem": "Maximum Alternating Subsequence Sum",
+    "sampleInput": "nums = [4,2,5,3]",
+    "sampleOutput": "7",
+    "description": "Select a subsequence maximizing its alternating sum, starting with addition."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "2D / Grid DP",
+    "problem": "Longest Common Subsequence",
+    "sampleInput": "text1 = \"abcde\", text2 = \"ace\"",
+    "sampleOutput": "3",
+    "description": "Find the greatest length of a sequence appearing in order within both strings."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Knapsack Variants",
+    "problem": "Partition Equal Subset Sum",
+    "sampleInput": "nums = [1,5,11,5]",
+    "sampleOutput": "true",
+    "description": "Check whether the numbers can be split into two groups with equal totals."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Knapsack",
+    "problem": "Target Sum",
+    "sampleInput": "nums = [1,1,1,1,1], target = 3",
+    "sampleOutput": "5",
+    "description": "Count assignments of plus and minus signs that produce the requested total."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Knapsack Variants",
+    "problem": "Combination Sum IV",
+    "sampleInput": "nums = [1,2,3], target = 4",
+    "sampleOutput": "7",
+    "description": "Count ordered sequences of the given positive numbers whose sum is the target."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Stock Problems",
+    "problem": "Best Time to Buy and Sell Stock with Cooldown",
+    "sampleInput": "prices = [1,2,3,0,2]",
+    "sampleOutput": "3",
+    "description": "Maximize trading profit when selling a share requires one day of cooldown before buying again."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "2D / Grid DP",
+    "problem": "Edit Distance",
+    "sampleInput": "word1 = \"horse\", word2 = \"ros\"",
+    "sampleOutput": "3",
+    "description": "Find the fewest insertions, deletions, or substitutions that transform one word into the other."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "String DP",
+    "problem": "Interleaving String",
+    "sampleInput": "s1 = \"aabcc\", s2 = \"dbbca\", s3 = \"aadbbcbcac\"",
+    "sampleOutput": "true",
+    "description": "Check whether a third string preserves the character order of both source strings as they are interwoven."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "String DP",
+    "problem": "Longest Palindromic Subsequence",
+    "sampleInput": "s = \"bbbab\"",
+    "sampleOutput": "4",
+    "description": "Return the maximum length of a subsequence that reads the same forward and backward."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "Hard DP",
+    "problem": "Burst Balloons",
+    "sampleInput": "nums = [3,1,5,8]",
+    "sampleOutput": "167",
+    "description": "Choose an order for bursting balloons to maximize the coins earned from each burst."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "More 1D DP",
+    "problem": "Number of Longest Increasing Subsequence",
+    "sampleInput": "nums = [1,3,5,4,7]",
+    "sampleOutput": "2",
+    "description": "Count how many subsequences attain the maximum strictly increasing length."
+  },
+  {
+    "structure": "Dynamic Programming",
+    "pattern": "2D / Grid DP",
+    "problem": "Triangle",
+    "sampleInput": "triangle = [[2],[3,4],[6,5,7],[4,1,8,3]]",
+    "sampleOutput": "11",
+    "description": "Find the smallest top-to-bottom path sum, moving to an adjacent entry in the next row."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Fenwick Tree (BIT)",
+    "problem": "Range Sum Query - Mutable",
+    "sampleInput": "operations = [\"NumArray\",\"sumRange\",\"update\",\"sumRange\"], arguments = [[[1,3,5]],[0,2],[1,2],[0,2]]",
+    "sampleOutput": "[null,9,null,8]",
+    "description": "Support point updates on an integer array and return sums over requested inclusive ranges."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Fenwick Tree (BIT)",
+    "problem": "Count of Range Sum",
+    "sampleInput": "nums = [-2,5,-1], lower = -2, upper = 2",
+    "sampleOutput": "3",
+    "description": "Count contiguous subarrays whose sums fall within the inclusive lower and upper bounds."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Range Queries",
+    "problem": "Range Sum Query 2D - Mutable",
+    "sampleInput": "matrix = [[3,0,1],[5,6,3],[1,2,0]], operations = [\"NumMatrix\",\"sumRegion\",\"update\",\"sumRegion\"], arguments = [[matrix],[0,0,1,2],[0,1,2],[0,0,1,2]]",
+    "sampleOutput": "[null,18,null,20]",
+    "description": "Maintain a matrix under cell changes and compute sums within inclusive rectangular regions."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Fenwick Tree (BIT)",
+    "problem": "Create Sorted Array through Instructions",
+    "sampleInput": "instructions = [1,5,6,2]",
+    "sampleOutput": "1",
+    "description": "Insert each value in order and sum, modulo 1,000,000,007, the smaller of prior lower and higher counts."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Range Queries",
+    "problem": "My Calendar III",
+    "sampleInput": "bookings = [[10,20],[50,60],[10,40],[5,15],[5,10],[25,55]]",
+    "sampleOutput": "[1,1,2,3,3,3]",
+    "description": "After each booking, report the greatest number of events overlapping at one time."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Range Queries",
+    "problem": "Range Module",
+    "sampleInput": "operations = [\"RangeModule\",\"addRange\",\"removeRange\",\"queryRange\",\"queryRange\",\"queryRange\"], arguments = [[],[10,20],[14,16],[10,14],[13,15],[16,17]]",
+    "sampleOutput": "[null,null,null,true,false,true]",
+    "description": "Track covered half-open intervals while supporting additions, removals, and coverage checks."
+  },
+  {
+    "structure": "Segment Tree / Fenwick",
+    "pattern": "Segment Tree",
+    "problem": "Falling Squares",
+    "sampleInput": "positions = [[1,2],[2,3],[6,1]]",
+    "sampleOutput": "[2,5,5]",
+    "description": "Drop squares onto a horizontal line and report the maximum stack height after each drop."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Number Basics",
+    "problem": "Happy Number",
+    "sampleInput": "n = 19",
+    "sampleOutput": "true",
+    "description": "Repeatedly replace a number by the sum of the squares of its digits and determine whether the process reaches one."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Number Basics",
+    "problem": "Factorial Trailing Zeroes",
+    "sampleInput": "n = 25",
+    "sampleOutput": "6",
+    "description": "Count the zero digits at the end of n factorial."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Number Basics",
+    "problem": "Excel Sheet Column Number",
+    "sampleInput": "columnTitle = \"ZY\"",
+    "sampleOutput": "701",
+    "description": "Convert an uppercase spreadsheet column label into its one-based numeric index."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Number Theory",
+    "problem": "Count Primes",
+    "sampleInput": "n = 10",
+    "sampleOutput": "4",
+    "description": "Count prime numbers strictly smaller than the given bound."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problem": "Integer Break",
+    "sampleInput": "n = 10",
+    "sampleOutput": "36",
+    "description": "Split an integer into at least two positive parts to maximize their product."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problem": "Bulb Switcher",
+    "sampleInput": "n = 10",
+    "sampleOutput": "3",
+    "description": "After n rounds of toggling bulbs by round divisibility, return how many remain on."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "GCD / Modular",
+    "problem": "Fraction to Recurring Decimal",
+    "sampleInput": "numerator = 1, denominator = 6",
+    "sampleOutput": "\"0.1(6)\"",
+    "description": "Convert a fraction to decimal notation, enclosing any repeating digit cycle in parentheses."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Number Theory",
+    "problem": "Super Pow",
+    "sampleInput": "a = 2, b = [1,0]",
+    "sampleOutput": "1024",
+    "description": "Compute a raised to the power represented by the digit array, modulo 1337."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Number Theory",
+    "problem": "Nth Digit",
+    "sampleInput": "n = 11",
+    "sampleOutput": "0",
+    "description": "Find the digit at one-based position n in the concatenation of positive integers."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Basic Math",
+    "problem": "Palindrome Number",
+    "sampleInput": "x = 121",
+    "sampleOutput": "true",
+    "description": "Determine whether an integer reads identically from either direction."
+  },
+  {
+    "structure": "Math & Number Theory",
+    "pattern": "Number Basics",
+    "problem": "Add Digits",
+    "sampleInput": "num = 38",
+    "sampleOutput": "2",
+    "description": "Repeatedly sum a number?s decimal digits until only one digit remains."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "Sqrt(x)",
+    "sampleInput": "x = 8",
+    "sampleOutput": "2",
+    "description": "Return the integer square root, rounding down rather than returning a fractional value."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "Find Peak Element",
+    "sampleInput": "nums = [1,2,3,1]",
+    "sampleOutput": "2",
+    "description": "Return an index whose value is greater than its neighboring values."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Advanced",
+    "problem": "Median of Two Sorted Arrays",
+    "sampleInput": "nums1 = [1,3], nums2 = [2]",
+    "sampleOutput": "2.0",
+    "description": "Find the median of two individually sorted arrays without merging them first."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "Search Insert Position",
+    "sampleInput": "nums = [1,3,5,6], target = 2",
+    "sampleOutput": "1",
+    "description": "Return the target?s index in a sorted array or the position where it belongs."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "First Bad Version",
+    "sampleInput": "n = 5, firstBad = 4",
+    "sampleOutput": "4",
+    "description": "Find the earliest failing version using an oracle that identifies whether a version is bad."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "Guess Number Higher or Lower",
+    "sampleInput": "n = 10, pick = 6",
+    "sampleOutput": "6",
+    "description": "Identify the chosen number by binary searching a range with higher-or-lower feedback."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Advanced",
+    "problem": "Minimum Number of Days to Make m Bouquets",
+    "sampleInput": "bloomDay = [1,10,3,10,2], m = 3, k = 1",
+    "sampleOutput": "3",
+    "description": "Find the earliest day enough adjacent flowers have bloomed to make the required bouquets."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Advanced",
+    "problem": "Magnetic Force Between Two Balls",
+    "sampleInput": "position = [1,2,3,4,7], m = 3",
+    "sampleOutput": "3",
+    "description": "Place m balls at given positions to maximize the minimum distance between any pair."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "Search in Rotated Sorted Array II",
+    "sampleInput": "nums = [2,5,6,0,0,1,2], target = 0",
+    "sampleOutput": "true",
+    "description": "Determine whether a target occurs in a rotated sorted array that may contain duplicates."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Advanced",
+    "problem": "Find K-th Smallest Pair Distance",
+    "sampleInput": "nums = [1,3,1], k = 1",
+    "sampleOutput": "0",
+    "description": "Return the k-th smallest absolute difference among all pairs of array entries."
+  },
+  {
+    "structure": "Sorting & Binary Search",
+    "pattern": "Binary Search Basics",
+    "problem": "Kth Smallest Element in a Sorted Matrix",
+    "sampleInput": "matrix = [[1,5,9],[10,11,13],[12,13,15]], k = 8",
+    "sampleOutput": "13",
+    "description": "Select the k-th smallest value from a matrix sorted across rows and columns."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "LRU Cache",
+    "sampleInput": "operations = [\"LRUCache\",\"put\",\"put\",\"get\",\"put\",\"get\",\"put\",\"get\",\"get\",\"get\"], arguments = [[2],[1,1],[2,2],[1],[3,3],[2],[4,4],[1],[3],[4]]",
+    "sampleOutput": "[null,null,null,1,null,-1,null,-1,3,4]",
+    "description": "Build a fixed-capacity key-value cache that evicts the least recently accessed entry."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Hard Design",
+    "problem": "LFU Cache",
+    "sampleInput": "operations = [\"LFUCache\",\"put\",\"put\",\"get\",\"put\",\"get\",\"get\",\"put\",\"get\",\"get\",\"get\"], arguments = [[2],[1,1],[2,2],[1],[3,3],[2],[3],[4,4],[1],[3],[4]]",
+    "sampleOutput": "[null,null,null,1,null,-1,3,null,-1,3,4]",
+    "description": "Maintain a bounded cache that evicts the least frequently used key, breaking ties by recency."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Design Underground System",
+    "sampleInput": "operations = [\"UndergroundSystem\",\"checkIn\",\"checkIn\",\"checkOut\",\"checkOut\",\"getAverageTime\"], arguments = [[],[45,\"Leyton\",3],[32,\"Paradise\",8],[45,\"Waterloo\",15],[32,\"Cambridge\",22],[\"Paradise\",\"Cambridge\"]]",
+    "sampleOutput": "[null,null,null,null,null,14.0]",
+    "description": "Record passenger check-ins and check-outs, then return average travel durations between station pairs."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Design Twitter",
+    "sampleInput": "operations = [\"Twitter\",\"postTweet\",\"getNewsFeed\",\"follow\",\"postTweet\",\"getNewsFeed\",\"unfollow\",\"getNewsFeed\"], arguments = [[],[1,5],[1],[1,2],[2,6],[1],[1,2],[1]]",
+    "sampleOutput": "[null,null,[5],null,null,[6,5],null,[5]]",
+    "description": "Support posting, following, and unfollowing while returning up to ten recent tweets for a user."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Design a Food Rating System",
+    "sampleInput": "operations = [\"FoodRatings\",\"highestRated\",\"highestRated\",\"changeRating\",\"highestRated\",\"highestRated\"], arguments = [[[\"kimchi\",\"miso\",\"sushi\",\"moussaka\",\"ramen\",\"bulgogi\"],[9,12,8,15,14,7],[\"korean\",\"japanese\",\"japanese\",\"greek\",\"japanese\",\"korean\"]],[\"korean\"],[\"japanese\"],[\"sushi\",16],[\"japanese\"],[\"korean\"]]",
+    "sampleOutput": "[null,\"kimchi\",\"ramen\",null,\"sushi\",\"kimchi\"]",
+    "description": "Maintain food ratings by cuisine and return the highest-rated item, using name order to break ties."
+  },
+  {
+    "structure": "Design",
+    "pattern": "Design Problems",
+    "problem": "Design a Text Editor",
+    "sampleInput": "operations = [\"TextEditor\",\"addText\",\"deleteText\",\"cursorLeft\",\"cursorRight\"], arguments = [[],[\"leetcode\"],[4],[2],[6]]",
+    "sampleOutput": "[null,null,4,\"le\",\"leet\"]",
+    "description": "Edit text at a movable cursor and return the nearby text after cursor movements."
+  },
+  {
+    "structure": "Skip List",
+    "pattern": "Search / Insert / Erase",
+    "problem": "Design Skiplist",
+    "sampleInput": "operations = [\"Skiplist\",\"search\",\"add\",\"search\",\"erase\",\"search\"], arguments = [[],[1],[1],[1],[1],[1]]",
+    "sampleOutput": "[null,false,null,true,true,false]",
+    "description": "Implement an ordered set with search, insertion, and removal using layered forward links."
+  }
+]

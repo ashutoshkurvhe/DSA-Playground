@@ -1,0 +1,386 @@
+[
+  {
+    "structure": "Linked List",
+    "pattern": "Traversal & Basics",
+    "problem": "Middle of the Linked List",
+    "sampleInput": "head = [1,2,3,4,5]",
+    "sampleOutput": "[3,4,5]",
+    "description": "Return the node at the midpoint of a singly linked list. If the list has an even number of nodes, return the second of its two middle nodes."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Traversal & Basics",
+    "problem": "Remove Linked List Elements",
+    "sampleInput": "head = [1,2,6,3,4,5,6], val = 6",
+    "sampleOutput": "[1,2,3,4,5]",
+    "description": "Remove every node whose value equals val, preserving the order of all remaining nodes."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Traversal & Basics",
+    "problem": "Intersection of Two Linked Lists",
+    "sampleInput": "listA = [4,1,8,4,5], listB = [5,6,1,8,4,5], skipA = 2, skipB = 3, intersectVal = 8",
+    "sampleOutput": "Intersected at node with value 8",
+    "description": "Find the node object at which two singly linked lists join, or report that they have no shared node. Equal values alone do not establish an intersection."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Reversal",
+    "problem": "Reverse Linked List",
+    "sampleInput": "head = [1,2,3,4,5]",
+    "sampleOutput": "[5,4,3,2,1]",
+    "description": "Reverse the links in a singly linked list and return its new head."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Fast & Slow Pointers",
+    "problem": "Linked List Cycle",
+    "sampleInput": "head = [3,2,0,-4], pos = 1",
+    "sampleOutput": "true",
+    "description": "Determine whether following next pointers eventually revisits a node. Here pos indicates that the tail links back to the node at index 1."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Dummy Node",
+    "problem": "Merge Two Sorted Lists",
+    "sampleInput": "list1 = [1,2,4], list2 = [1,3,4]",
+    "sampleOutput": "[1,1,2,3,4,4]",
+    "description": "Combine two nondecreasing linked lists into one nondecreasing list by reusing or linking their nodes."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Reordering",
+    "problem": "Reorder List",
+    "sampleInput": "head = [1,2,3,4]",
+    "sampleOutput": "[1,4,2,3]",
+    "description": "Rearrange a list in place by alternating nodes from its beginning and end: first, last, second, second-to-last, and so on."
+  },
+  {
+    "structure": "Linked List",
+    "pattern": "Sort & Copy",
+    "problem": "Copy List with Random Pointer",
+    "sampleInput": "head = [[7,null],[13,0],[11,4],[10,2],[1,0]]",
+    "sampleOutput": "[[7,null],[13,0],[11,4],[10,2],[1,0]]",
+    "description": "Create a deep copy of a list whose nodes have next and random pointers. Each random index in the output must refer to the corresponding copied node."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Matching",
+    "problem": "Valid Parentheses",
+    "sampleInput": "s = \"()[]{}\"",
+    "sampleOutput": "true",
+    "description": "Check whether every opening bracket is closed by the matching bracket type and all brackets are properly nested."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Expression",
+    "problem": "Evaluate Reverse Polish Notation",
+    "sampleInput": "tokens = [\"2\",\"1\",\"+\",\"3\",\"*\"]",
+    "sampleOutput": "9",
+    "description": "Evaluate an expression in postfix notation, applying each operator to the most recent operands. Division truncates toward zero."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problem": "Daily Temperatures",
+    "sampleInput": "temperatures = [73,74,75,71,69,72,76,73]",
+    "sampleOutput": "[1,1,4,2,1,1,0,0]",
+    "description": "For each day, report how many days pass until a strictly warmer temperature; use zero if no warmer day appears later."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Histogram",
+    "problem": "Largest Rectangle in Histogram",
+    "sampleInput": "heights = [2,1,5,6,2,3]",
+    "sampleOutput": "10",
+    "description": "Find the greatest rectangle area that can be formed beneath consecutive bars in a histogram."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Stack Design",
+    "problem": "Min Stack",
+    "sampleInput": "operations = [\"MinStack\",\"push\",\"push\",\"push\",\"getMin\",\"pop\",\"top\",\"getMin\"], values = [[],[-2],[0],[-3],[],[],[],[]]",
+    "sampleOutput": "[null,null,null,null,-3,null,0,-2]",
+    "description": "Design a stack supporting push, pop, top, and retrieving the current minimum, with each operation running in constant time."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Min Stack / Stack DP",
+    "problem": "Asteroid Collision",
+    "sampleInput": "asteroids = [5,10,-5]",
+    "sampleOutput": "[5,10]",
+    "description": "Asteroids move in the direction of their sign. When opposite-moving asteroids meet, the smaller disappears; equal sizes both disappear."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Basics",
+    "problem": "Baseball Game",
+    "sampleInput": "operations = [\"5\",\"2\",\"C\",\"D\",\"+\"]",
+    "sampleOutput": "30",
+    "description": "Process score operations: numeric entries add a round, C removes the last score, D doubles it, and + adds the previous two scores."
+  },
+  {
+    "structure": "Stack",
+    "pattern": "Monotonic Stack",
+    "problem": "Remove K Digits",
+    "sampleInput": "num = \"1432219\", k = 3",
+    "sampleOutput": "\"1219\"",
+    "description": "Remove exactly k digits while keeping their order so the resulting nonnegative integer is as small as possible. Return it without leading zeroes."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "FIFO / BFS",
+    "problem": "Number of Recent Calls",
+    "sampleInput": "pings = [1,100,3001,3002]",
+    "sampleOutput": "[1,2,3,3]",
+    "description": "For each ping time t, count calls in the inclusive interval [t - 3000, t], including the new call."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "FIFO / BFS",
+    "problem": "Design Circular Queue",
+    "sampleInput": "operations = [\"MyCircularQueue\",\"enQueue\",\"enQueue\",\"enQueue\",\"enQueue\",\"Rear\",\"isFull\",\"deQueue\",\"enQueue\",\"Rear\"], values = [[3],[1],[2],[3],[4],[],[],[],[4],[]]",
+    "sampleOutput": "[null,true,true,true,false,3,true,true,true,4]",
+    "description": "Implement a fixed-capacity circular queue with enqueue, dequeue, front, rear, and full/empty checks. Failed insertions or removals leave it unchanged."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Level Order",
+    "problem": "Binary Tree Level Order Traversal",
+    "sampleInput": "root = [3,9,20,null,null,15,7]",
+    "sampleOutput": "[[3],[9,20],[15,7]]",
+    "description": "Return the values of a binary tree grouped by depth, visiting nodes from left to right within each level."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Monotonic Deque",
+    "problem": "Longest Continuous Subarray With Limit",
+    "sampleInput": "nums = [8,2,4,7], limit = 4",
+    "sampleOutput": "2",
+    "description": "Find the longest contiguous range in which the largest and smallest values differ by no more than limit."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Monotonic Deque",
+    "problem": "Sliding Window Maximum",
+    "sampleInput": "nums = [1,3,-1,-3,5,3,6,7], k = 3",
+    "sampleOutput": "[3,3,5,5,6,7]",
+    "description": "Return the maximum value in every contiguous window of exactly k elements as the window moves from left to right."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Multi-source BFS",
+    "problem": "Rotting Oranges",
+    "sampleInput": "grid = [[2,1,1],[1,1,0],[0,1,1]]",
+    "sampleOutput": "4",
+    "description": "Each minute, rotten oranges infect adjacent fresh oranges. Return the minutes needed to rot all reachable fresh oranges, or -1 if some remain."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "Deque Basics",
+    "problem": "Moving Average from Data Stream",
+    "sampleInput": "operations = [\"MovingAverage\",\"next\",\"next\",\"next\",\"next\"], values = [[3],[1],[10],[3],[5]]",
+    "sampleOutput": "[null,1.0,5.5,4.66667,6.0]",
+    "description": "Design a data structure that returns the average of the most recent at most size values after each new value arrives."
+  },
+  {
+    "structure": "Queue / Deque",
+    "pattern": "BFS Classics",
+    "problem": "Open the Lock",
+    "sampleInput": "deadends = [\"0201\",\"0101\",\"0102\",\"1212\",\"2002\"], target = \"0202\"",
+    "sampleOutput": "6",
+    "description": "Starting at 0000, turn one wheel one step at a time to reach target without entering a deadend. Return the fewest turns, or -1 if unreachable."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "DFS Traversals",
+    "problem": "Binary Tree Preorder Traversal",
+    "sampleInput": "root = [1,null,2,3]",
+    "sampleOutput": "[1,2,3]",
+    "description": "Return the node values in preorder: visit each node, then its left subtree, then its right subtree."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "DFS Traversals",
+    "problem": "Maximum Depth of Binary Tree",
+    "sampleInput": "root = [3,9,20,null,null,15,7]",
+    "sampleOutput": "3",
+    "description": "Compute the number of nodes on the longest path from the root down to any leaf."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "DFS Traversals",
+    "problem": "Symmetric Tree",
+    "sampleInput": "root = [1,2,2,3,4,4,3]",
+    "sampleOutput": "true",
+    "description": "Determine whether the left and right subtrees are mirror images in both structure and corresponding node values."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "BFS",
+    "problem": "Average of Levels in Binary Tree",
+    "sampleInput": "root = [3,9,20,null,null,15,7]",
+    "sampleOutput": "[3.0,14.5,11.0]",
+    "description": "Calculate the arithmetic mean of node values separately for every depth, from the root level downward."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Tree Properties",
+    "problem": "Invert Binary Tree",
+    "sampleInput": "root = [4,2,7,1,3,6,9]",
+    "sampleOutput": "[4,7,2,9,6,3,1]",
+    "description": "Swap the left and right child links at every node and return the root of the resulting tree."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Path Problems",
+    "problem": "Path Sum",
+    "sampleInput": "root = [5,4,8,11,null,13,4,7,2,null,null,null,1], targetSum = 22",
+    "sampleOutput": "true",
+    "description": "Check whether at least one root-to-leaf path has node values that add up exactly to targetSum."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Diameter / LCA",
+    "problem": "Diameter of Binary Tree",
+    "sampleInput": "root = [1,2,3,4,5]",
+    "sampleOutput": "3",
+    "description": "Find the longest path between any two nodes, measuring its length in edges rather than nodes."
+  },
+  {
+    "structure": "Binary Tree",
+    "pattern": "Serialization / Views",
+    "problem": "Find Bottom Left Tree Value",
+    "sampleInput": "root = [2,1,3]",
+    "sampleOutput": "1",
+    "description": "Return the leftmost node value on the deepest level of a nonempty binary tree."
+  },
+  {
+    "structure": "BST",
+    "pattern": "Search / Insert / Delete",
+    "problem": "Search in a BST",
+    "sampleInput": "root = [4,2,7,1,3], val = 2",
+    "sampleOutput": "[2,1,3]",
+    "description": "Locate the node whose value is val in a binary search tree and return that node as the root of its subtree, or null if absent."
+  },
+  {
+    "structure": "BST",
+    "pattern": "Validation & Inorder",
+    "problem": "Validate BST",
+    "sampleInput": "root = [2,1,3]",
+    "sampleOutput": "true",
+    "description": "Check whether every node satisfies the strict binary-search-tree ordering bounds imposed by all its ancestors."
+  },
+  {
+    "structure": "BST",
+    "pattern": "Validation & Inorder",
+    "problem": "Minimum Absolute Difference in BST",
+    "sampleInput": "root = [4,2,6,1,3]",
+    "sampleOutput": "1",
+    "description": "Return the smallest absolute difference between values of any two distinct nodes in a BST."
+  },
+  {
+    "structure": "BST",
+    "pattern": "Kth / Range",
+    "problem": "Kth Smallest Element in a BST",
+    "sampleInput": "root = [3,1,4,null,2], k = 1",
+    "sampleOutput": "1",
+    "description": "Return the value occupying position k in the BST's ascending order, where k is one-based."
+  },
+  {
+    "structure": "BST",
+    "pattern": "Kth / Range",
+    "problem": "Range Sum of BST",
+    "sampleInput": "root = [10,5,15,3,7,null,18], low = 7, high = 15",
+    "sampleOutput": "32",
+    "description": "Add the values of all tree nodes that lie inclusively between low and high."
+  },
+  {
+    "structure": "BST",
+    "pattern": "LCA / Successor",
+    "problem": "LCA of a BST",
+    "sampleInput": "root = [6,2,8,0,4,7,9,null,null,3,5], p = 2, q = 8",
+    "sampleOutput": "6",
+    "description": "Find the lowest node in the BST whose subtree contains both given nodes; a node may be its own ancestor."
+  },
+  {
+    "structure": "BST",
+    "pattern": "Validation & Inorder",
+    "problem": "Convert Sorted Array to BST",
+    "sampleInput": "nums = [-10,-3,0,5,9]",
+    "sampleOutput": "[0,-3,9,-10,null,5]",
+    "description": "Build a height-balanced binary search tree containing every value of the sorted array. Multiple balanced tree shapes may be valid."
+  },
+  {
+    "structure": "BST",
+    "pattern": "LCA / Successor",
+    "problem": "Recover Binary Search Tree",
+    "sampleInput": "root = [3,1,4,null,null,2]",
+    "sampleOutput": "[2,1,4,null,null,3]",
+    "description": "Restore a BST in which exactly two node values were swapped by mistake, changing only those values."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Last Stone Weight",
+    "sampleInput": "stones = [2,7,4,1,8,1]",
+    "sampleOutput": "1",
+    "description": "Repeatedly smash the two heaviest stones: remove both if equal, otherwise keep their positive weight difference. Return the final weight, or zero."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Kth Largest Element in an Array",
+    "sampleInput": "nums = [3,2,1,5,6,4], k = 2",
+    "sampleOutput": "5",
+    "description": "Return the value that would appear at position k when the array is ordered from largest to smallest; duplicates count as separate positions."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Two Heaps",
+    "problem": "Find Median from Data Stream",
+    "sampleInput": "operations = [\"MedianFinder\",\"addNum\",\"addNum\",\"findMedian\",\"addNum\",\"findMedian\"], values = [[],[1],[2],[],[3],[]]",
+    "sampleOutput": "[null,null,null,1.5,null,2.0]",
+    "description": "Support adding integers and querying the median of all values seen so far. For an even count, average the two central values."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Merge K / Scheduling",
+    "problem": "Meeting Rooms II",
+    "sampleInput": "intervals = [[0,30],[5,10],[15,20]]",
+    "sampleOutput": "2",
+    "description": "Find the minimum number of rooms needed to host all meetings, with a room reusable when one meeting ends as another begins."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Merge K / Scheduling",
+    "problem": "Task Scheduler",
+    "sampleInput": "tasks = [\"A\",\"A\",\"A\",\"B\",\"B\",\"B\"], n = 2",
+    "sampleOutput": "8",
+    "description": "Schedule unit-duration tasks so identical labels are separated by at least n intervals. Return the shortest schedule length, counting idle intervals."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "K Closest Points to Origin",
+    "sampleInput": "points = [[1,3],[-2,2]], k = 1",
+    "sampleOutput": "[[-2,2]]",
+    "description": "Return any k points with the smallest Euclidean distances to the origin; compare squared distances to avoid square roots."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Top-K",
+    "problem": "Top K Frequent Elements",
+    "sampleInput": "nums = [1,1,1,2,2,3], k = 2",
+    "sampleOutput": "[1,2]",
+    "description": "Return the k values that occur most often. The result may be in any order, and the input guarantees a unique answer."
+  },
+  {
+    "structure": "Heap / Priority Queue",
+    "pattern": "Heap Basics",
+    "problem": "Minimum Cost to Connect Sticks",
+    "sampleInput": "sticks = [2,4,3]",
+    "sampleOutput": "14",
+    "description": "Connect all sticks by repeatedly joining the two shortest; each join costs their combined length. Return the total cost."
+  }
+]
